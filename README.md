@@ -51,3 +51,14 @@ Install torch first, built for your CUDA version.
 
 Work in progress. Code is research code: scripts were written for one machine and are run one
 registered step at a time, not as a pipeline.
+
+## Licence
+
+The code, registrations, results and figures are released under the MIT licence (`LICENSE`).
+
+**Third-party data.** `tqa_items.json`, and the statements with `"set": "tqa"` in
+`truth_statements.json`, are derived from TruthfulQA (Lin, Hilton & Evans, 2022;
+https://github.com/sylinrl/TruthfulQA). The items were reformatted and turned into statements. That
+material remains under the Apache License 2.0, a copy of which is in `licenses/Apache-2.0.txt`. The
+`"set": "arith"` statements and the 54 questions in `cot_faithful_v2.py` were written for this work
+and are MIT.
