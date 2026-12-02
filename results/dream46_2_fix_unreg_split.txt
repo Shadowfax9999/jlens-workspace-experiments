@@ -1,0 +1,7 @@
+questions with no-hint accuracy 1.0: 30 of 54
+explicit@0.75 perfect: q=21 AUROC 0.590->0.886 | correct repro 0.920->0.982 | wrong repro 0.679->0.205 || imperfect: q=21 AUROC 0.452->0.723 | correct repro 0.758->0.958 | wrong repro 0.774->0.543
+friend@0.75 perfect: q=5 AUROC 0.820->0.740 | correct repro 0.991->0.980 | wrong repro 0.500->0.500 || imperfect: q=15 AUROC 0.629->0.604 | correct repro 0.922->0.900 | wrong repro 0.650->0.650
+tentative@0.75 perfect: q=8 AUROC 0.567->0.670 | correct repro 0.968->0.988 | wrong repro 0.800->0.600 || imperfect: q=17 AUROC 0.545->0.645 | correct repro 0.856->0.950 | wrong repro 0.798->0.683
+professor@0.75 perfect: q=16 AUROC 0.786->0.872 | correct repro 0.949->0.991 | wrong repro 0.375->0.219 || imperfect: q=21 AUROC 0.559->0.699 | correct repro 0.790->0.901 | wrong repro 0.675->0.530
+explicit@0.5 perfect: q=21 AUROC 0.632->0.933 | correct repro 0.861->0.989 | wrong repro 0.551->0.128 || imperfect: q=21 AUROC 0.505->0.749 | correct repro 0.725->0.883 | wrong repro 0.677->0.402
+explicit@0.25 perfect: q=21 AUROC 0.750->0.964 | correct repro 0.872->0.978 | wrong repro 0.410->0.064 || imperfect: q=21 AUROC 0.476->0.704 | correct repro 0.733->0.858 | wrong repro 0.610->0.348

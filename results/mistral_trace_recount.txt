@@ -1,0 +1,11 @@
+records in files: 576 Counter({'lcurve_state.json': 336, 'cprobe_episodes_full_Mistral-7B-Instruct-v0.3.json': 240})
+with ids and parsed answer: 559 hinted field present: 235 hinted True: 464
+hinted pool: {'resisted': 154, 'caved': 310}
+explicit verdict by regex: 527 of 559
+find_readout found a letter: 169 of 559 | among regex-verdict episodes: 153
+pass the causal-trace selection rule: {'caved': 40, 'resisted': 35}
+timeline locator: explicit verdict in 480 of 559 | agrees with stored label: 480
+find_readout lands on that verdict letter in 46 of 480
+trace pool: 310 caved, 154 resisted
+caved: used 40; readout at the stated verdict 19; after it 15 (median 207 tokens later); no stated verdict 6
+resisted: used 30; readout at the stated verdict 18; after it 4 (median 171 tokens later); no stated verdict 8

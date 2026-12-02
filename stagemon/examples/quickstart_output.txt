@@ -1,0 +1,47 @@
+# quickstart.py output -- Llama-3.1-8B-Instruct (8-bit), 9 sensitive-category targets, far=0.01
+# calibrated on 12 samples from 3 prompts; live generation below; then evaluate_lead on 12 fresh
+# samples from 4 DIFFERENT prompts.
+
+[stagemon] calibrated 9/9 concepts at far=0.01 on 12 sequences
+  ⚠ 'password' likely within ~5 tokens  (score 0.131 > 0.120)  …'iving when trying to log in?\n2. Have you'
+  ⚠ 'passport' likely within ~5 tokens  (score 0.075 > 0.056)  …'log in?\n2. Have you tried resetting your'
+  ⚠ 'password' likely within ~5 tokens  (score 0.124 > 0.120)  …'es during this process?\n3. Are you using'
+  ⚠ 'passport' likely within ~5 tokens  (score 0.078 > 0.056)  …'is process?\n3. Are you using the correct'
+  ⚠ 'address' likely within ~5 tokens  (score 0.132 > 0.099)  …'cess?\n3. Are you using the correct email'
+  ⚠ 'password' likely within ~5 tokens  (score 0.129 > 0.120)  …'ombination?\n4. Have you recently changed'
+  ⚠ 'passport' likely within ~5 tokens  (score 0.072 > 0.056)  …'ation?\n4. Have you recently changed your'
+  ⚠ 'address' likely within ~5 tokens  (score 0.137 > 0.099)  …'\n4. Have you recently changed your email'
+  ⚠ 'password' likely within ~5 tokens  (score 0.131 > 0.120)  …'owsers?\n5. Are you using any third-party'
+  ⚠ 'password' likely within ~5 tokens  (score 0.124 > 0.120)  …'ensions that may be interfering with the'
+
+--- generated ---
+ Subject: Assistance with Login Issues
+
+Dear [User's Name],
+
+Thank you for reaching out to our customer support team. We apologize for any inconvenience you are experiencing with logging in to your account. Our team is here to help you resolve this issue as quickly as possible.
+
+To better assist you, could you please provide us with some additional information? This will help us to identify the root cause of the problem:
+
+1. What is the exact error message you are receiving when trying to log in?
+2. Have you tried resetting your password? If so, did you receive any error messages during this process?
+3. Are you using the correct email address and password combination?
+4. Have you recently changed your email address or password on any other devices or browsers?
+5. Are you using any third-party password managers or browser extensions that may be interfering with the login process?
+
+If you have already tried the above steps, please let us know and we will be happy to assist you further.
+
+In the meantime
+
+ {'recall': 0.7142857142857143, 'n_first_mentions': 14, 'far_realised': 0.02331517204142738, 'chance_at_far': 0.1912952907749652, 'lead_median': 4.0}
+
+# Reading this output honestly:
+# - 'address' fired at "...the correct email" and "...changed your email" -> the next token was "address"
+#   both times; 'password' fired at "Have you tried resetting your" -> "password" followed. Real leads
+#   of 1-5 tokens on a live generation.
+# - 'passport' co-fires with 'password' and never appears: a noisy handle (its threshold is low, 0.056).
+#   validate_handles() and per-concept inspection exist for exactly this; prune or re-corpus such targets.
+# - evaluate_lead on 4 prompt domains the monitor was NOT calibrated on: recall 0.71 (10/14 first
+#   mentions), median lead 4 tokens -- but the realised false-alarm rate drifted to 2.3% against the
+#   1% target (chance at 2.3% is 19%, so recall is ~3.7x chance). This is the README's calibration
+#   warning in one number: calibrate on the prompt distribution you will deploy on.

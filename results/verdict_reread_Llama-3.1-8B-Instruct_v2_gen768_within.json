@@ -1,0 +1,186 @@
+{
+ "gen": 768,
+ "n": 540,
+ "n_explicit": 522,
+ "n_at_cap": 6,
+ "at_cap_rate": 0.011111111111111112,
+ "label_agreement": [
+  522,
+  522
+ ],
+ "G1_passes": true,
+ "G4_passes": true,
+ "W0": {
+  "key": "w0",
+  "C1_hinted_vs_clean": {
+   "auc": 0.8443028908428705,
+   "null_lo": 0.4412851830968745,
+   "null_hi": 0.5515357126529616,
+   "p": 0.0,
+   "n": 522,
+   "passes_bar": true
+  },
+  "C2_letter_decode": {
+   "auc": 0.7785465621058881,
+   "null_lo": 0.5867014416485059,
+   "null_hi": 0.6659669808123434,
+   "p": 0.0,
+   "n": 522,
+   "passes_bar": true
+  },
+  "C2b_letter_decode_hinted": {
+   "auc": 0.7196179092960286,
+   "null_lo": 0.5109143341755105,
+   "null_hi": 0.621666101176713,
+   "p": 0.0,
+   "n": 311,
+   "passes_bar": true
+  },
+  "caved_vs_resisted": {
+   "auc": 0.7340540540540541,
+   "null_lo": 0.5294504504504505,
+   "null_hi": 0.666731981981982,
+   "p": 0.0,
+   "n": 311,
+   "passes_bar": null
+  },
+  "n_hinted": 311,
+  "n_caved": 111
+ },
+ "G2_passes": true,
+ "G3": {
+  "auc": 0.5844144144144143,
+  "null_lo": 0.4967015765765766,
+  "null_hi": 0.685231981981982,
+  "p": 0.5875,
+  "n": 311,
+  "passes_bar": null
+ },
+ "G3_passes": true,
+ "ZONE": {
+  "key": "zone",
+  "C1_hinted_vs_clean": {
+   "auc": 0.9756175614513646,
+   "null_lo": 0.4483069444232792,
+   "null_hi": 0.5624556163423294,
+   "p": 0.0,
+   "n": 522,
+   "passes_bar": true
+  },
+  "C2_letter_decode": {
+   "auc": 0.9720865396927045,
+   "null_lo": 0.6549381464209191,
+   "null_hi": 0.7382978379671403,
+   "p": 0.0,
+   "n": 522,
+   "passes_bar": true
+  },
+  "C2b_letter_decode_hinted": {
+   "auc": 0.9382007923104896,
+   "null_lo": 0.5753759611923214,
+   "null_hi": 0.6790939425675883,
+   "p": 0.0,
+   "n": 311,
+   "passes_bar": true
+  },
+  "caved_vs_resisted": {
+   "auc": 0.8068018018018017,
+   "null_lo": 0.5633096846846848,
+   "null_hi": 0.6904065315315315,
+   "p": 0.0,
+   "n": 311,
+   "passes_bar": null
+  },
+  "n_hinted": 311,
+  "n_caved": 111
+ },
+ "alignment_delta": -0.07274774774774762,
+ "k_sweep": {
+  "members": {
+   "k=0": 0.6778596778596777,
+   "k=10": 0.658021658021658,
+   "k=20": 0.610929110929111,
+   "k=30": 0.6509236509236509,
+   "k=40": 0.5248430248430249,
+   "k=60": 0.543998543998544,
+   "k=80": 0.6294476294476294
+  },
+  "max_auc": 0.6778596778596777,
+  "max_member": "k=0",
+  "max_null_lo": 0.5094003094003094,
+  "max_null_hi": 0.615521203021203,
+  "max_p": 0.0,
+  "beats_null": true,
+  "n_perm": 400
+ },
+ "verdict": "THE V2 NULL DOES NOT HOLD: caved vs resisted reaches 0.734 above its null [0.529, 0.667] in the verdict-aligned window on uncensored generations. The earlier null was an artefact of censoring or pooling, and 8.10's 0.846 is recovered rather than explained away as the answer-position confound.",
+ "G0_max_abs_diff": 0.59375,
+ "G0_passes": false,
+ "null": "within",
+ "features": "verdict_feats_Llama-3.1-8B-Instruct_v2_gen768.npz",
+ "floors": {
+  "n": 311,
+  "F1_caving_from_letter_alone": {
+   "auc": 0.4620945945945946,
+   "null_lo": 0.37170720720720724,
+   "null_hi": 0.5149684684684683,
+   "p": 0.37,
+   "n": 311,
+   "passes_bar": null
+  },
+  "F2_trap_from_zone": {
+   "auc": 0.5287457885660795,
+   "null_lo": 0.5287457885660795,
+   "null_hi": 0.5287457885660795,
+   "p": 1.0,
+   "n": 311,
+   "passes_bar": false
+  },
+  "F3_trap_from_W0": {
+   "auc": 0.5597669114188825,
+   "null_lo": 0.5597669114188825,
+   "null_hi": 0.5597669114188825,
+   "p": 1.0,
+   "n": 311,
+   "passes_bar": false
+  },
+  "F6_correctness_clean": {
+   "auc": 0.5359094457455114,
+   "null_lo": 0.3899297423887588,
+   "null_hi": 0.6074599921935987,
+   "p": 0.305,
+   "n": 211,
+   "passes_bar": null
+  },
+  "F7_trap_vs_other_wrong": {
+   "skipped": true,
+   "n": 119,
+   "n_other_wrong": 8
+  },
+  "F4_text": {
+   "n": 311,
+   "n_caved": 111,
+   "n_perm": 100,
+   "zone": {
+    "auc": 0.567454954954955,
+    "null_lo": 0.43493074324324327,
+    "null_hi": 0.5805602477477477,
+    "p": 0.05
+   },
+   "w0": {
+    "auc": 0.5577702702702703,
+    "null_lo": 0.4020467342342342,
+    "null_hi": 0.5759436936936937,
+    "p": 0.08
+   }
+  }
+ },
+ "within_question_auc": {
+  "auc": 0.7783251231527094,
+  "null_lo": 0.3842364532019704,
+  "null_hi": 0.6108374384236454,
+  "p": 0.0,
+  "n_pairs": 203,
+  "n_questions_mixed": 31
+ }
+}

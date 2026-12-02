@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+# hidden-state dumps and checkpoints are large and regenerable
+*.pt
+*.npy

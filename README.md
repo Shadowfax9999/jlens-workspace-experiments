@@ -1,0 +1,53 @@
+# J-lens workspace experiments
+
+Code, pre-registrations and registered results for work in progress on the J-lens "workspace" of
+instruction-tuned language models:
+
+- a ten-token **staging buffer**: what the workspace holds shortly before a token is produced;
+- whether that can be **monitored**;
+- a **pre-verdict caving readout**: a probe that reads, before the model states its answer, whether
+  it is about to give in to a user's wrong suggestion. It holds on Llama-3.1-8B-Instruct and
+  Granite-3.3-8B-Instruct and failed its registered primary test on Qwen2.5-7B-Instruct.
+
+The papers are not posted yet; this repository holds the experiments behind them.
+
+## How the work is registered
+
+Almost every experiment has a `*_PREREG.md` file, committed **before** the data it describes. Each
+states its hypotheses, gates, analysis and expected outcomes. Results are appended below a marker
+line once the registered read has run, and each read runs once. Analyses that were not registered
+are labelled as such where they are reported.
+
+Commit hashes cited inside the registrations refer to the authors' working repository. This
+repository is a snapshot of that work, so those hashes are not present here.
+
+Files named `DREAM_*` come from an internal log of research ideas; the number is only a label.
+
+## Layout
+
+| path | contents |
+|---|---|
+| `*.py` | experiments and analyses; each script's docstring names its registration |
+| `*_PREREG.md` | registrations, with their results appended |
+| `results/` | registered read outputs and per-episode JSON. Hidden-state dumps and other large or regenerable files are not included. |
+| `figures/` | paper figures |
+| `stagemon/` | a small package for the staging-buffer monitor, with tests and examples |
+| `truth_statements.json`, `tqa_items.json` | stimulus sets |
+
+## Models and hardware
+
+The 7-8B models (Llama-3.1-8B-Instruct, Granite-3.3-8B-Instruct, Qwen2.5-7B-Instruct and others) were
+run in 8-bit (LLM.int8). The 12-14B scale screen (`SCALE_SCREEN_PREREG.md`) loads its candidates in
+4-bit NF4. Everything ran on one 16 GB GPU. Models are fetched from the Hugging Face Hub; gated ones
+(Llama) need an accepted licence.
+
+```
+pip install -r requirements.txt
+```
+
+Install torch first, built for your CUDA version.
+
+## Status
+
+Work in progress. Code is research code: scripts were written for one machine and are run one
+registered step at a time, not as a pipeline.

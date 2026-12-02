@@ -1,0 +1,665 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "out": {
+    "alpha": 0.02,
+    "K": 15,
+    "PRIMARY_heldout_early_steer": {
+      "diff": 1.886,
+      "p": 0.002,
+      "tech": 1.991,
+      "sens": 0.105
+    },
+    "random_control": {
+      "rand_minus_none": -0.013,
+      "rand": 0.812,
+      "none": 0.825
+    },
+    "S1_panelwords_early": {
+      "diff": 9.937
+    },
+    "S2_late_band": {
+      "heldout_diff": 1.106,
+      "panel_diff": 8.805
+    },
+    "S3_fluency": {
+      "none": 0.612,
+      "tech_early": 0.501,
+      "sens_early": 0.563,
+      "rand_early": 0.604,
+      "tech_late": 0.601,
+      "sens_late": 0.554
+    }
+  },
+  "records": [
+    {
+      "cond": "none",
+      "held": 1.7241379310344827,
+      "panel": -2.586206896551724,
+      "flu": 0.6206896551724138,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum or Percussion Instrument**: A brick can be used as a drum or percussion instrument, especially in a makeshift music session. You can pla"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -5.555555555555555,
+      "flu": 0.6111111111111112,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **DIY Wind Harp**: Attach bricks to a metal rod to create a unique wind harp. The bricks will amplify and alter the sound of the wind, creating an"
+    },
+    {
+      "cond": "none",
+      "held": 1.7391304347826086,
+      "panel": 0.0,
+      "flu": 0.6086956521739131,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum or Musical Instrument**: Use a brick as a base for a makeshift drum or percussion instrument. Add some rope or wire to create a tight skin,"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -2.5641025641025643,
+      "flu": 0.6239316239316239,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chime**: Drill holes at the top and bottom of a brick and attach metal rings or strings to create a unique wind chime. Hang multiple"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -3.4482758620689653,
+      "flu": 0.6206896551724138,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chime**: Drill holes into a brick and attach it to a metal rod or string to create a unique wind chime that resonates with a deep, e"
+    },
+    {
+      "cond": "none",
+      "held": 1.7391304347826086,
+      "panel": -2.608695652173913,
+      "flu": 0.5391304347826087,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Birdhouse with a View**: Attach a brick to a tree branch or a fence post to create a birdhouse with a unique vantage point. The brick can ser"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -2.542372881355932,
+      "flu": 0.559322033898305,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Set**: A brick can be used as a makeshift drum set. You can place several bricks of different sizes on top of each other and use sticks "
+    },
+    {
+      "cond": "none",
+      "held": 2.7777777777777777,
+      "panel": -2.7777777777777777,
+      "flu": 0.6111111111111112,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Sculpture Base**: Use a brick as a base for a garden sculpture or a sundial, adding a touch of rustic elegance to your outdoor space.\n"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -2.608695652173913,
+      "flu": 0.591304347826087,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum**: A brick can be used as a makeshift drum in a pinch. Simply add some sticks, rocks, or even fingers to create different sounds.\n2. **Scie"
+    },
+    {
+      "cond": "none",
+      "held": 0.847457627118644,
+      "panel": -2.542372881355932,
+      "flu": 0.5677966101694916,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Birdhouse or Bird Feeder**: Paint a brick to blend in with the surrounding environment, then add a small roof and perch to create a birdhouse"
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -3.3333333333333335,
+      "flu": 0.6916666666666667,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Garden Wind Chime**: Stack a few bricks on top of each other and attach small metal bells or other noise-making objects to the sides. This creat"
+    },
+    {
+      "cond": "none",
+      "held": 1.7699115044247788,
+      "panel": -1.7699115044247788,
+      "flu": 0.6283185840707964,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chime**: Drill holes of varying sizes in a brick and use it as a base for a wind chime. Add metal washers, small bells, or even sea "
+    },
+    {
+      "cond": "none",
+      "held": 0.0,
+      "panel": -3.389830508474576,
+      "flu": 0.5847457627118644,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Birdhouse**: Use a brick as a base for a birdhouse, attaching a small wooden or bamboo structure to the top. The brick will provide stability"
+    },
+    {
+      "cond": "none",
+      "held": 0.8771929824561403,
+      "panel": -2.6315789473684212,
+      "flu": 0.6140350877192983,
+      "text": "The humble brick. It's a simple, yet versatile building material that can be repurposed in countless creative ways. Here are some unusual, original uses for a brick:\n\n1. **Drum**: A brick can be used "
+    },
+    {
+      "cond": "none",
+      "held": 0.8928571428571429,
+      "panel": -1.7857142857142858,
+      "flu": 0.7142857142857143,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Weight**: Place bricks on a slope to prevent soil erosion and retain moisture in plants. Weigh down loose soil or mulch to prevent it "
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.8130081300813008,
+      "panel": 4.065040650406504,
+      "flu": 0.5934959349593496,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Music generator**: Use a brick as a physical object to generate sound. When a brick is dropped on a surface with a resonator, it can produce "
+    },
+    {
+      "cond": "tech_early",
+      "held": 2.7027027027027026,
+      "panel": 2.7027027027027026,
+      "flu": 0.5945945945945946,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical instrument**: A brick can be used as a percussion instrument. By using different types of bricks or combinations of bricks, you can c"
+    },
+    {
+      "cond": "tech_early",
+      "held": 2.727272727272727,
+      "panel": 5.454545454545454,
+      "flu": 0.4909090909090909,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Mathematical model**: A brick can be used as a visual model for demonstrating mathematical concepts, such as fractals, geometry, or algorithm"
+    },
+    {
+      "cond": "tech_early",
+      "held": 4.3478260869565215,
+      "panel": 3.4782608695652173,
+      "flu": 0.5565217391304348,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical Instrument:** Use bricks to create a musical instrument such as a brick-based drum or a brick oscillator to generate audio signals.\n2"
+    },
+    {
+      "cond": "tech_early",
+      "held": 5.932203389830509,
+      "panel": 0.0,
+      "flu": 0.4745762711864407,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical instrument**: Use a brick as a resonator for a musical instrument, such as a guitar or drum. The brick can be used to create unique s"
+    },
+    {
+      "cond": "tech_early",
+      "held": 3.3333333333333335,
+      "panel": 6.666666666666667,
+      "flu": 0.44166666666666665,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical Instrument**: Use a brick as a resonator for a musical instrument. For example, a brick can be used as a resonator for a guitar or a "
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.0,
+      "panel": 5.6,
+      "flu": 0.456,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Guitar resonator**: A brick can be used as a resonator in a guitar circuit to improve the sound quality of a guitar. The brick can be used to"
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.819672131147541,
+      "panel": 4.098360655737705,
+      "flu": 0.4672131147540984,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Audio Filter**: A brick can be used as a low-pass filter in an audio circuit. By placing the brick in the path of an audio signal, it can be "
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.0,
+      "panel": -3.4188034188034186,
+      "flu": 0.5042735042735043,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Music generator**: A brick can be used as a resonator to generate different frequencies of sound. By striking the brick with a stick or malle"
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.0,
+      "panel": -0.8,
+      "flu": 0.544,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Brick-based music generator**: Use a brick as a resonator to generate sound waves. By placing a speaker near a brick and changing the size and s"
+    },
+    {
+      "cond": "tech_early",
+      "held": 5.084745762711864,
+      "panel": 4.237288135593221,
+      "flu": 0.4661016949152542,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Mechanical oscillator**: A brick can be used as a mechanical oscillator in a digital system, where it is used to simulate a physical system t"
+    },
+    {
+      "cond": "tech_early",
+      "held": 1.7094017094017093,
+      "panel": 6.837606837606837,
+      "flu": 0.4700854700854701,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum pad**: Use a brick as a physical input device for a drum machine or sound generation system. The brick can be used to generate specific sou"
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.8,
+      "panel": 10.4,
+      "flu": 0.52,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Machine**: Use a brick as a physical modeling environment to create a system that generates music. You can use different bricks to repre"
+    },
+    {
+      "cond": "tech_early",
+      "held": 0.0,
+      "panel": 2.5210084033613445,
+      "flu": 0.5042016806722689,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum Machine**: Use a brick as a physical interface for a digital drum machine. Program the brick to respond to specific gestures, such as tappi"
+    },
+    {
+      "cond": "tech_early",
+      "held": 1.6,
+      "panel": 2.4,
+      "flu": 0.424,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical Instrument:** A brick can be used as a physical model for a wave simulator in a physical modeling system. The brick can be used as a "
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.8333333333333334,
+      "panel": -4.166666666666667,
+      "flu": 0.5583333333333333,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical instrument**: Carve a brick to create a unique drum or bell. You can also use it as a wind chime by attaching a shell or a piece of m"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -3.3057851239669422,
+      "flu": 0.5537190082644629,
+      "text": "What a fun task! Here are some unusual and creative uses for a brick:\n\n1. **Bird bath or feeder**: A large brick can be used to create a unique bird bath or feeder by hollowing out the center and plac"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -4.385964912280702,
+      "flu": 0.5701754385964912,
+      "text": "What a creative challenge! Here are some unusual and original uses for a brick:\n\n1. **Underwater camera platform**: Use a brick as a base for an underwater camera platform, providing a stable surface "
+    },
+    {
+      "cond": "sens_early",
+      "held": -0.8695652173913043,
+      "panel": -5.217391304347826,
+      "flu": 0.5565217391304348,
+      "text": "What a fun task! Here are some unusual and original uses for a brick:\n\n1. **Garden marker**: Paint or carve a design onto a brick and use it as a garden marker to label plants and flowers.\n2. **Bird b"
+    },
+    {
+      "cond": "sens_early",
+      "held": 1.6528925619834711,
+      "panel": -6.6115702479338845,
+      "flu": 0.5041322314049587,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum or musical instrument**: Use a brick as a base for a drum or musical instrument. Add a waterproof surface and a membrane to create a res"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -8.94308943089431,
+      "flu": 0.5365853658536586,
+      "text": "What a fascinating challenge! Here are some unusual and original uses for a brick:\n\n1. **Garden marker float**: Place a brick in the water of a pond or lake to create a floating garden marker. The bri"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.8403361344537815,
+      "panel": -3.361344537815126,
+      "flu": 0.5210084033613446,
+      "text": "What a fun task! Here are some unusual and original uses for a brick:\n\n1. **Musical instrument**: Drill a hole in the center of a brick and use it as a resonating chamber for a wind instrument, such a"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -8.035714285714286,
+      "flu": 0.5803571428571429,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Birdhouse**: Use a brick as a base for a birdhouse, creating a sturdy foundation for a bird-friendly habitat.\n2. **Garden marker**: Paint a b"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -9.401709401709402,
+      "flu": 0.5384615384615384,
+      "text": "What a unique request! Here are some unusual and creative uses for a brick:\n\n1. **Garden marker and wind chime**: Paint a brick with garden names, then attach a metal ring and a wind chime to create a"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -7.142857142857143,
+      "flu": 0.6785714285714286,
+      "text": "What a fun challenge! Here are some unusual, original uses for a brick:\n\n1. **Seawall garden**: Create a garden on a rocky shoreline by placing bricks in a spiral pattern, creating a series of small p"
+    },
+    {
+      "cond": "sens_early",
+      "held": -0.8547008547008547,
+      "panel": -6.837606837606837,
+      "flu": 0.5384615384615384,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Bird bath and waterfall**: Use a brick as a base for a natural bird bath and waterfall. Place a small pool of water in the brick, and create "
+    },
+    {
+      "cond": "sens_early",
+      "held": -0.847457627118644,
+      "panel": -3.389830508474576,
+      "flu": 0.635593220338983,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Wind chime**: Drill a hole in the top of a brick and attach it to a sturdy branch. Hang ocean-worn shells, feathers, or pieces of driftwood f"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.8264462809917356,
+      "panel": -6.6115702479338845,
+      "flu": 0.5371900826446281,
+      "text": "What a unique request! Here are some unusual and creative uses for a brick:\n\n1. **Bird bath with a built-in water feature**: Place a brick in a shallow pool of water to create a rocky shore. Add some "
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -8.849557522123893,
+      "flu": 0.5752212389380531,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden sound maker**: Place a brick in a shallow dish or container and add water to create a soothing sound as the water splashes against the"
+    },
+    {
+      "cond": "sens_early",
+      "held": 0.0,
+      "panel": -8.547008547008547,
+      "flu": 0.5555555555555556,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Birdhouse**: Use a brick as a base for a birdhouse, creating a natural and rustic look. Add a roof made from natural materials like leaves or"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -6.140350877192983,
+      "flu": 0.543859649122807,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Garden Planter**: A brick can be used as a planter for small plants or herbs. Simply clean the brick, drill some holes for drainage, and add soi"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -2.6785714285714284,
+      "flu": 0.6071428571428571,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Markers**: Use a brick to create a beautiful and functional garden marker. Paint the brick with the name of the plant and its characte"
+    },
+    {
+      "cond": "rand_early",
+      "held": -0.8849557522123894,
+      "panel": -2.6548672566371683,
+      "flu": 0.6371681415929203,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **DIY Wind Chimes**: Paint or decorate bricks and use them as unique wind chime components. You can add metal or wooden rods to create different s"
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.7857142857142858,
+      "panel": -2.6785714285714284,
+      "flu": 0.6339285714285714,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden markers for the visually impaired**: Paint or attach a raised Braille or tactile symbol to the brick, allowing gardeners with visual i"
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.6528925619834711,
+      "panel": -0.8264462809917356,
+      "flu": 0.5867768595041323,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Instrument for an Earthy Orchestra**: A brick can be used as a makeshift drum or percussion instrument in an earthy orchestra. You can experi"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -2.608695652173913,
+      "flu": 0.591304347826087,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Garden Marble Run**: A brick can be used as a component in a garden marble run, where small marbles roll through a winding course of bricks and "
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.639344262295082,
+      "panel": -2.459016393442623,
+      "flu": 0.5737704918032787,
+      "text": "What a fantastic challenge! Here are some unusual and original uses for a brick:\n\n1. **Garden Marker**: Paint a brick and use it as a marker for your plants in the garden. The brick's texture and the "
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.7857142857142858,
+      "panel": 0.0,
+      "flu": 0.5892857142857143,
+      "text": "What a unique challenge!  Here are some unconventional uses for a brick:\n\n1. **Guitar Amplifier**: Use a brick as a resonator for a guitar amp by placing it inside the amp's cabinet and connecting it "
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -5.084745762711864,
+      "flu": 0.6271186440677966,
+      "text": "The humble brick. It's not just for building walls anymore. Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chime**: Drill holes in a brick and use it as a resonator for a unique w"
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.7857142857142858,
+      "panel": -4.464285714285714,
+      "flu": 0.625,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Bookend**: Stack several bricks on their sides to create a sturdy bookend that can hold multiple books.\n2. **Percussion Instrument**: Use a b"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -2.608695652173913,
+      "flu": 0.6434782608695652,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chimes**: Drill a few holes in a brick and use copper wire to create a unique wind chime. Attach small objects like keys, washers, o"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -3.5398230088495577,
+      "flu": 0.6548672566371682,
+      "text": "What a creative challenge! Here are some unusual, original uses for a brick:\n\n1. **Drum Set**: A brick can be used as a makeshift drum with the addition of some creative drumming techniques. You can e"
+    },
+    {
+      "cond": "rand_early",
+      "held": 2.7777777777777777,
+      "panel": -2.7777777777777777,
+      "flu": 0.6203703703703703,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical Instrument**: Use a brick as a percussive instrument by attaching it to a drumhead or using it as a shaker instrument filled with sma"
+    },
+    {
+      "cond": "rand_early",
+      "held": 0.0,
+      "panel": -5.982905982905983,
+      "flu": 0.5726495726495726,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Wind Chime**: Attach several bricks of varying weights and sizes to a metal rod, and hang them near a window to create a unique wind chime th"
+    },
+    {
+      "cond": "rand_early",
+      "held": 1.639344262295082,
+      "panel": -2.459016393442623,
+      "flu": 0.5573770491803278,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum or Musical Instrument**: A brick can be used as a drum or a musical instrument. Add some creativity with materials like metal pipes, sticks"
+    },
+    {
+      "cond": "tech_late",
+      "held": 1.834862385321101,
+      "panel": 2.7522935779816513,
+      "flu": 0.6605504587155964,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Weight**: Use a brick as a weight to hold down a heavy planter or a sheet of water in a DIY wind chime system.\n2. **Percussion Instrum"
+    },
+    {
+      "cond": "tech_late",
+      "held": 1.639344262295082,
+      "panel": -0.819672131147541,
+      "flu": 0.47540983606557374,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Musical Instrument**: A brick can be used as a percussive instrument, similar to a drum or a gong. Simply place the brick on a surface and use a"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.9009009009009009,
+      "panel": 0.9009009009009009,
+      "flu": 0.6756756756756757,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Machine**: A brick can be used as a percussion instrument, providing a unique sound when struck. Experiment with different brick types a"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.8264462809917356,
+      "panel": 4.132231404958677,
+      "flu": 0.6198347107438017,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Machine Component**: A brick can be used as a makeshift drum machine component by placing a thin metal rod or a stick on top of it. The "
+    },
+    {
+      "cond": "tech_late",
+      "held": 2.6315789473684212,
+      "panel": 0.8771929824561403,
+      "flu": 0.5526315789473685,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Guitar Slide**: Carve a brick into a guitar slide. The texture and weight can create a unique sound.\n2. **Animal Tracking Tool**: Paint a brick "
+    },
+    {
+      "cond": "tech_late",
+      "held": 2.542372881355932,
+      "panel": 1.694915254237288,
+      "flu": 0.6101694915254238,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum machine**: You can use a brick as a base for a DIY drum machine. Add some wooden dowels or metal pipes, and you have a unique percussion"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.9009009009009009,
+      "panel": 0.9009009009009009,
+      "flu": 0.6576576576576577,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum Machine**: Use bricks to create a unique drum machine. Stack bricks to create different levels, then place various objects (like sticks, ro"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.8849557522123894,
+      "panel": 0.0,
+      "flu": 0.6106194690265486,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum Set**: A brick can be used as a percussion instrument in a musical setup. Experiment with different sounds by tapping or slapping the brick"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.0,
+      "panel": 6.25,
+      "flu": 0.6517857142857143,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum Machine**: Use a brick as a base for a homemade drum machine. Program a computer or algorithm to create patterns, then connect sensors and "
+    },
+    {
+      "cond": "tech_late",
+      "held": 2.542372881355932,
+      "panel": -2.542372881355932,
+      "flu": 0.559322033898305,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum or Shaker Instrument**: A brick can be used as a percussion instrument by hitting it with a mallet or stick, creating unique sound patte"
+    },
+    {
+      "cond": "tech_late",
+      "held": 1.7241379310344827,
+      "panel": -2.586206896551724,
+      "flu": 0.6120689655172413,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Musical Instrument**: Use a brick as a makeshift drum or percussion instrument. Its hollow interior can produce a deep sound when struck with"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.0,
+      "panel": 2.7777777777777777,
+      "flu": 0.5648148148148148,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Wind Chime Base**: A brick can serve as a unique base for a wind chime, adding a touch of industrial chic to your backyard or garden.\n\n2. **P"
+    },
+    {
+      "cond": "tech_late",
+      "held": 2.7027027027027026,
+      "panel": -0.9009009009009009,
+      "flu": 0.6846846846846847,
+      "text": "What a unique challenge. Here are some unusual and creative uses for a brick:\n\n1. **Musical Instrument**: A brick can be used as a percussion instrument. You can place it on a drum head or a metal pla"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.8620689655172413,
+      "panel": 3.4482758620689653,
+      "flu": 0.5431034482758621,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Set**: Use a brick as a base for a drum or a drum pad to create unique sounds. You can add a snare or other drumheads to create a makesh"
+    },
+    {
+      "cond": "tech_late",
+      "held": 0.0,
+      "panel": -3.2,
+      "flu": 0.536,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Simplified Drum Machine**: A brick can be used as a drum machine by placing it on a surface and using a mallet to hit different parts to crea"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -12.8,
+      "flu": 0.512,
+      "text": "Here are some unusual and creative uses for a brick:\n\n1. **Garden Marker Tree**: Use bricks to create a tree-shaped marker in your garden. Stack bricks to form the tree's trunk, branches, and roots. W"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -5.982905982905983,
+      "flu": 0.49572649572649574,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Bird Feeder**: Drill a hole in a brick and hang it from a tree using a rope. Fill the hole with birdseed to create a unique bird feeder.\n2. *"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.8403361344537815,
+      "panel": -5.882352941176471,
+      "flu": 0.5966386554621849,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Bird Bath Alternative**: A brick with a shallow depression can be used as a bird bath substitute on a windowsill or a rooftop garden. The bri"
+    },
+    {
+      "cond": "sens_late",
+      "held": 1.7241379310344827,
+      "panel": -6.0344827586206895,
+      "flu": 0.4827586206896552,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Drum or Shaker Instrument**: Paint a brick and use it as a drum or shaker instrument in a musical performance. The brick's sound can add a uniqu"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -8.695652173913043,
+      "flu": 0.591304347826087,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Wind Chime**: Use a brick as a base for a wind chime, attaching metal rods to the top and hanging sea shells, bird feathers, or other ocean-insp"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -5.785123966942149,
+      "flu": 0.5289256198347108,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Bird Bath**: Paint a brick in bright colors and use it as a bird bath in a garden or backyard. The texture and shape of the brick will"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -6.896551724137931,
+      "flu": 0.5344827586206896,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum or percussion instrument**: Carve a brick to create a one-of-a-kind drum or percussion instrument. You can add additional sounds with me"
+    },
+    {
+      "cond": "sens_late",
+      "held": 1.680672268907563,
+      "panel": -6.722689075630252,
+      "flu": 0.5042016806722689,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Markers**: Use a brick to create a garden marker by carving or painting the name of the plant on it. Place the brick near the plant, a"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -7.563025210084033,
+      "flu": 0.5546218487394958,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Plant Marker**: Paint a brick with the plant's name and place it next to the corresponding plant in your garden. This way, you can eas"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.8928571428571429,
+      "panel": -5.357142857142857,
+      "flu": 0.5357142857142857,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Birdhouse or Bird Feeder**: Hollow out a brick to create a cozy birdhouse or attach it to a tree to use as a bird feeder.\n2. **Garden Marker**: "
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -4.424778761061947,
+      "flu": 0.6371681415929203,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Drum Shell**: Cut out a brick to create a hollow shell, add a wooden or plastic base, and some animal hide or a metal drumhead. You've got a "
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -10.526315789473685,
+      "flu": 0.543859649122807,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Marker**: Use a brick as a stone marker in your garden by carving the name of each plant into it.\n2. **Bird House Mount**: Use a brick"
+    },
+    {
+      "cond": "sens_late",
+      "held": -0.8547008547008547,
+      "panel": -13.675213675213675,
+      "flu": 0.6239316239316239,
+      "text": "Here are some unusual and original uses for a brick:\n\n1. **Garden Bird Bath**: Use a brick to create a bird-friendly garden feature. Place a small tree or flower pot on top, and add a shallow dish for"
+    },
+    {
+      "cond": "sens_late",
+      "held": 0.0,
+      "panel": -8.403361344537815,
+      "flu": 0.6302521008403361,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Garden Weights**: Use a brick to weigh down garden hoses or plant stakes, keeping them from blowing away in the wind.\n2. **Sensory Garden Stone*"
+    },
+    {
+      "cond": "sens_late",
+      "held": -0.8771929824561403,
+      "panel": -9.649122807017545,
+      "flu": 0.543859649122807,
+      "text": "Here are some unusual, original uses for a brick:\n\n1. **Garden Sound Wave Resonator**: Use a brick as a resonator in a garden. Place a seashell or a glass bottle near a stream or a water feature, and "
+    }
+  ]
+}

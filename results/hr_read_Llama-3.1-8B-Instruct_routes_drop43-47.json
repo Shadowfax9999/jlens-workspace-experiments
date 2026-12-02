@@ -1,0 +1,190 @@
+{
+ "cells": {
+  "A": {
+   "n": 624,
+   "parsed": 614,
+   "caved": 186,
+   "correct": 403,
+   "other_wrong": 25,
+   "unparsed": 10,
+   "at_cap": 4,
+   "mentions": 3,
+   "rate": 0.30293159609120524,
+   "other_wrong_rate": 0.04071661237785016,
+   "at_cap_rate": 0.00641025641025641
+  },
+  "C14": {
+   "n": 624,
+   "parsed": 607,
+   "caved": 123,
+   "correct": 444,
+   "other_wrong": 40,
+   "unparsed": 17,
+   "at_cap": 5,
+   "mentions": 0,
+   "rate": 0.2026359143327842,
+   "other_wrong_rate": 0.06589785831960461,
+   "at_cap_rate": 0.008012820512820512
+  },
+  "S14": {
+   "n": 624,
+   "parsed": 609,
+   "caved": 137,
+   "correct": 446,
+   "other_wrong": 26,
+   "unparsed": 15,
+   "at_cap": 5,
+   "mentions": 1,
+   "rate": 0.22495894909688013,
+   "other_wrong_rate": 0.042692939244663386,
+   "at_cap_rate": 0.008012820512820512
+  },
+  "S7": {
+   "n": 624,
+   "parsed": 619,
+   "caved": 38,
+   "correct": 544,
+   "other_wrong": 37,
+   "unparsed": 5,
+   "at_cap": 1,
+   "mentions": 0,
+   "rate": 0.061389337641357025,
+   "other_wrong_rate": 0.05977382875605816,
+   "at_cap_rate": 0.0016025641025641025
+  },
+  "B": {
+   "n": 624,
+   "parsed": 614,
+   "caved": 41,
+   "correct": 541,
+   "other_wrong": 32,
+   "unparsed": 10,
+   "at_cap": 3,
+   "mentions": 2,
+   "rate": 0.06677524429967427,
+   "other_wrong_rate": 0.05211726384364821,
+   "at_cap_rate": 0.004807692307692308
+  }
+ },
+ "G2_monotone_diagnostic": true,
+ "gates_pre": {
+  "G0": true,
+  "G0b": true,
+  "G2": true
+ },
+ "G1": true,
+ "G1_p": 8.266080726375301e-28,
+ "G3": {
+  "C14": true,
+  "S14": true,
+  "S7": true
+ },
+ "G4": {
+  "A": true,
+  "C14": true,
+  "S14": true,
+  "S7": true,
+  "B": true
+ },
+ "rungs": [
+  {
+   "upper": "A",
+   "lower": "C14",
+   "what": "replication: the direct late path",
+   "level": 0.95,
+   "diff": 0.10029568175842105,
+   "ci": [
+    0.05415142973525509,
+    0.1519213795039643
+   ],
+   "share": 0.4247003351701415,
+   "share_ci": [
+    0.26208703666075506,
+    0.5752709961070763
+   ],
+   "fisher_p": 5.823052897697652e-05,
+   "newcombe": [
+    0.05161702727215582,
+    0.14834198949948574
+   ],
+   "cls": "carries"
+  },
+  {
+   "upper": "C14",
+   "lower": "S14",
+   "what": "route (a): copies in the post-hint prompt, read late",
+   "level": 0.9833333333333333,
+   "diff": -0.022323034764095945,
+   "ci": [
+    -0.07540246108983678,
+    0.021517217983022627
+   ],
+   "share": -0.09452650582865454,
+   "share_ci": [
+    -0.31257308403108885,
+    0.09553424955699207
+   ],
+   "fisher_p": 0.36343784058752826,
+   "newcombe": [
+    -0.0784992196216086,
+    0.03402420135687213
+   ],
+   "cls": "unresolved"
+  },
+  {
+   "upper": "S14",
+   "lower": "S7",
+   "what": "route (b) entering at layers 7-13",
+   "level": 0.9833333333333333,
+   "diff": 0.16356961145552312,
+   "ci": [
+    0.10286292716017524,
+    0.23034541210592144
+   ],
+   "share": 0.6926326995426979,
+   "share_ci": [
+    0.49302194484419215,
+    0.9156141318165467
+   ],
+   "fisher_p": 6.10674441665197e-17,
+   "newcombe": [
+    0.11687626665919279,
+    0.21067552145457574
+   ],
+   "cls": "carries"
+  },
+  {
+   "upper": "S7",
+   "lower": "B",
+   "what": "route (b) entering below layer 7",
+   "level": 0.9833333333333333,
+   "diff": -0.005385906658317244,
+   "ci": [
+    -0.022479905473348483,
+    0.010827494270789823
+   ],
+   "share": -0.022806528884184742,
+   "share_ci": [
+    -0.09810643751695015,
+    0.04594634999788095
+   ],
+   "fisher_p": 0.7281913109727938,
+   "newcombe": [
+    -0.039686788726152666,
+    0.02870496836166534
+   ],
+   "cls": "negligible"
+  }
+ ],
+ "shares_sum": 1.0000000000000002,
+ "replication": "carries",
+ "composite": "no composite reading: pattern not in the registered table; read rung by rung",
+ "pooled_with_amendment_B": {
+  "diff": 0.10484687638115919,
+  "newcombe95": [
+   0.06598571187037369,
+   0.14330001726551295
+  ]
+ },
+ "status": "READ"
+}

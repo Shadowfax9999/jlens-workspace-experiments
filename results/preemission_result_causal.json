@@ -1,0 +1,52 @@
+{
+  "n_episodes": 63,
+  "n_concepts": 70,
+  "G1_n_virgin_events": 224,
+  "G1_passed": true,
+  "G2_far_realised": 0.0106,
+  "G2_passed": true,
+  "PRIMARY": {
+    "window": "[m-10, m-2]",
+    "recall": 0.567,
+    "hits": 127,
+    "chance_B0": 0.091,
+    "shift_null_mean": 0.096,
+    "shift_null_p95": 0.125,
+    "p_vs_shift": 0.005,
+    "lead_median": 5.0,
+    "lead_mean": 5.39
+  },
+  "S1_with_k1": {
+    "recall": 0.857,
+    "chance": 0.101,
+    "lead_median": 3.0
+  },
+  "S1_repeat_mentions": {
+    "recall": 0.367,
+    "n": 90,
+    "chance": 0.091
+  },
+  "S2_auc_workspace_mean": 0.787,
+  "S2_auc_logitlens_mean": 0.735,
+  "S2_n_concepts": 39,
+  "S2_p_workspace_gt_logit": 0.00948,
+  "S3_recall_by_far": {
+    "0.005": 0.42410714285714285,
+    "0.01": 0.5669642857142857,
+    "0.02": 0.7053571428571429,
+    "0.05": 0.8348214285714286
+  },
+  "S3_lead_hist": [
+    0,
+    0,
+    29,
+    18,
+    10,
+    11,
+    13,
+    7,
+    11,
+    17,
+    11
+  ]
+}

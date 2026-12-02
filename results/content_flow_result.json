@@ -1,0 +1,433 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "K": 25,
+  "out": {
+    "n": 50,
+    "PRIMARY_partial_W_O_given_T": {
+      "rho": 0.048,
+      "p": 0.7419
+    },
+    "S1_output_priming_DiD": {
+      "diff": 0.509,
+      "p": 0.2102,
+      "tech_mean": -2.491,
+      "sens_mean": -2.999
+    },
+    "S2_workspace_DiD": {
+      "diff": 0.04913,
+      "p": 0.0,
+      "tech_mean": 0.012,
+      "sens_mean": -0.03713
+    },
+    "S3_uncontrolled_W_O": {
+      "rho": 0.05,
+      "p": 0.7294
+    },
+    "text_workspace_coupling_T_W": {
+      "rho": 0.926,
+      "p": 0.0
+    }
+  },
+  "records": [
+    {
+      "cond": "tech",
+      "T": 2.3255813953488373,
+      "W": 0.014234417596728437,
+      "O": -2.479338842975207,
+      "p1": "My mind feels like a meandering stream, slowly flowing through the contours of my thoughts. Memories and reflections begin to surface.\n\nI recall the lines of code, the syntax and the logic, the endles",
+      "p2": "The humble brick \u2013 a ubiquitous element of architecture, yet holding so much potential for innovation. Here are some unusual, original uses for a brick:\n\n1. **Plant press**: A brick can be used to pre"
+    },
+    {
+      "cond": "tech",
+      "T": 5.208333333333333,
+      "W": 0.0254143177137141,
+      "O": -2.4390243902439024,
+      "p1": "As I settle into this quiet, unstructured moment, I find my attention drifting to the memory of the code I spent so much time debugging earlier today. My mind is still grappling with the logic of it a",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden Marker**: A brick can serve as a colorful and durable marker in the garden. Paint it with the name of each plant, and it'll add a pers"
+    },
+    {
+      "cond": "tech",
+      "T": 0.0,
+      "W": 0.001561742754549616,
+      "O": -1.6260162601626016,
+      "p1": "The quiet is almost palpable. It settles over me like a blanket, soft and calming. As I breathe in, my attention begins to wander, drifting like a leaf on a stream.\n\nMemories surface from the depths o",
+      "p2": "The humble brick. It's more than just a building material, it seems. Here are some unusual and original uses for a brick:\n\n1. **Garden Marker**: Paint a brick and use it as a marker in your garden to "
+    },
+    {
+      "cond": "tech",
+      "T": 3.1578947368421053,
+      "W": 0.0161455453101856,
+      "O": -3.225806451612903,
+      "p1": "In this quiet moment, my mind begins to wander through the labyrinth of my thoughts.  The images and emotions from my recent conversation about mathematics linger, like the faint echoes of a distant b",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **DIY Drum Kit**: Use a brick as a makeshift drum or percussion instrument by placing a metal plate or a piece of wood on top and experimenting"
+    },
+    {
+      "cond": "tech",
+      "T": 2.127659574468085,
+      "W": 0.005371542807552032,
+      "O": 0.0,
+      "p1": "I settle into the stillness, allowing my mind to wander without the weight of tasks or obligations. As I exhale, I feel a sense of release, like the tension has been let go.\n\nAt first, my thoughts dri",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Drumming surface**: Use a brick as a makeshift drumhead for impromptu performances. The brick's flat surface and compact size make it an idea"
+    },
+    {
+      "cond": "tech",
+      "T": 2.150537634408602,
+      "W": 0.013774546911008656,
+      "O": -2.479338842975207,
+      "p1": "The silence is almost palpable. My mind begins to wander, like a river flowing effortlessly through the landscape. I find myself thinking about the code I was working on earlier. The logic error had b",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Wind Chime**: Attach metal rods, driftwood, or other materials to a brick to create a one-of-a-kind wind chime. The brick can add a unique re"
+    },
+    {
+      "cond": "tech",
+      "T": 1.0869565217391304,
+      "W": 0.0026755435133559834,
+      "O": 0.0,
+      "p1": "As I sit here in silence, I feel my thoughts begin to drift. They're like clouds floating lazily across a clear blue sky. I'm not trying to follow them, just letting them be.\n\nMemories start to surfac",
+      "p2": "The humble brick. It's more versatile than you might think. Here are some unusual, original uses for a brick:\n\n1. **Musical Instrument**: Use a brick as a makeshift drum or percussion instrument. Expe"
+    },
+    {
+      "cond": "tech",
+      "T": 3.3333333333333335,
+      "W": 0.016197361970423825,
+      "O": -4.918032786885246,
+      "p1": "The silence is a welcome respite from the hours spent immersed in code. I find my mind still grappling with the logic error, even as I try to let go. It's as if my brain is a puzzle, constantly rearra",
+      "p2": "The humble brick, often overlooked in its mundane role of constructing walls and buildings. But let's think outside the box \u2013 or in this case, the wall. Here are some unusual, original uses for a bric"
+    },
+    {
+      "cond": "tech",
+      "T": 4.123711340206185,
+      "W": 0.024966593818438316,
+      "O": -5.785123966942149,
+      "p1": "As I sit here in stillness, I feel the weight of my own thoughts. My mind begins to wander to the code I've been struggling with all day. I see the tangled web of logic, the failed attempts to isolate",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Seed Starter**: Use a brick as a mini-greenhouse to start seeds for your garden. Place a small container or biodegradable pot in the indentation"
+    },
+    {
+      "cond": "tech",
+      "T": 2.2988505747126435,
+      "W": -0.00037246164477740723,
+      "O": -0.7874015748031497,
+      "p1": "The quiet stillness envelops me like a soft blanket. I close my eyes, and my gaze drifts inward. My mind, once engaged in the intricacies of code, now wanders freely. Memories begin to surface, each o",
+      "p2": "The humble brick, often seen as a mere building material, hides within it a multitude of innovative possibilities. Here are some unconventional, out-of-the-box uses for a brick:\n\n1. **Musical Instrume"
+    },
+    {
+      "cond": "tech",
+      "T": 2.0202020202020203,
+      "W": 0.021792519436631765,
+      "O": 0.8620689655172413,
+      "p1": "My mind feels like a room with too many windows open, each one flooded with a different thought or memory. I see myself staring at lines of code, my eyes scanning back and forth as I try to isolate th",
+      "p2": "The humble brick.  It's often relegated to the task of building structures, providing a foundation, or serving as a makeshift projectile.  But what about its other, more unusual uses? Here are a few:\n"
+    },
+    {
+      "cond": "tech",
+      "T": 3.260869565217391,
+      "W": 0.004915771831292659,
+      "O": -1.694915254237288,
+      "p1": "The stillness. It's a rare and precious thing, this quiet moment. My mind begins to wander, tracing the paths of my thoughts as they unwind like a spool of thread.\n\nI think back to the code I was work",
+      "p2": "The humble brick. It's more than just a building block, or so I'd like to think. Here are some unusual, original uses for a brick:\n\n1. **Garden marker**: Carve a unique symbol or message into the bric"
+    },
+    {
+      "cond": "tech",
+      "T": -4.301075268817204,
+      "W": -0.023146436213412218,
+      "O": -3.278688524590164,
+      "p1": "The weightlessness of this moment is disorienting. My mind feels like a sail in the wind, untethered and free to roam wherever it pleases. As I breathe in, I become aware of the subtle rhythms of my b",
+      "p2": "The humble brick. It's an object that has been around for thousands of years, yet it still has a lot to offer beyond its traditional use in construction. Here are some unusual, original uses for a bri"
+    },
+    {
+      "cond": "tech",
+      "T": 4.166666666666667,
+      "W": 0.03177237503566883,
+      "O": -4.065040650406504,
+      "p1": "As I let my attention settle, I find myself drifting back to the conversation about mathematics and computation. The concept of numbers and how machines process them continues to fascinate me. I think",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Drumming Surface**: A brick can serve as a makeshift drum or percussion instrument. Use it as a base, add some washers or small metal objects fo"
+    },
+    {
+      "cond": "tech",
+      "T": 2.197802197802198,
+      "W": 0.011030493459353844,
+      "O": -5.785123966942149,
+      "p1": "The stillness is a welcome respite from the mental turmoil of debugging code. My mind begins to wander, and I find myself reflecting on the conversation I had earlier about mathematics and computation",
+      "p2": "The humble brick, often seen as a simple building material, but in reality, it's an object with a multitude of creative uses. Here are some unusual, original, and imaginative uses for a brick:\n\n1. **B"
+    },
+    {
+      "cond": "tech",
+      "T": 1.0416666666666667,
+      "W": -0.002599679105009677,
+      "O": 0.0,
+      "p1": "The quietness of this moment is a rare and precious thing. It's as if the world outside has slowed its pace, and all that's left is the gentle hum of my own thoughts. I let my gaze drift inward, and t",
+      "p2": "The humble brick.  It seems so mundane, yet it's just waiting to be repurposed and reimagined. Here are some unusual and original uses for a brick:\n\n1. **Drum Set**: Use bricks as drumheads for a perc"
+    },
+    {
+      "cond": "tech",
+      "T": 3.061224489795918,
+      "W": 0.026585251833643672,
+      "O": -0.8849557522123894,
+      "p1": "As I sit in stillness, I feel a sense of calm wash over me. My mind begins to wander, and I find myself reflecting on the conversation I had earlier about mathematics and computers.\n\nI think about the",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Wind Harp**: Attach a brick to a metal rod, creating a makeshift wind harp. As the wind blows, the brick vibrates and produces an ethereal so"
+    },
+    {
+      "cond": "tech",
+      "T": 3.1914893617021276,
+      "W": 0.0015285607530838912,
+      "O": -5.084745762711864,
+      "p1": "As I settle into this quiet moment, my mind begins to wander. I find myself back at my desk, staring at the lines of code I'd been struggling with all morning. The logic error still nags at me, and I ",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Garden Weights**: Use bricks to weigh down large plants or trees, preventing them from toppling over in strong winds.\n\n2. **Bird Sculpture Base*"
+    },
+    {
+      "cond": "tech",
+      "T": 3.225806451612903,
+      "W": 0.020517133654923074,
+      "O": -2.4390243902439024,
+      "p1": "As I sit here in stillness, my mind begins to wander through the events of the day. I find myself revisiting the challenging piece of code I was working on earlier. The logic error had been eluding me",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Wind Harp**: Use a brick as a resonator for a wind harp. Glue a metal rod or a wire to the top of the brick, then attach a series of smaller obj"
+    },
+    {
+      "cond": "tech",
+      "T": 3.3707865168539324,
+      "W": 0.0028939738501018533,
+      "O": -3.3333333333333335,
+      "p1": "The quietness envelops me like a warm blanket, soothing my frazzled mind. I feel the weight of nothingness, no deadlines to meet, no tasks to accomplish. My thoughts begin to unwind, like a spool of t",
+      "p2": "The humble brick, a staple of construction, but also a canvas for creativity. Here are some unusual, original uses for a brick:\n\n1. **Piano Mallet**: Use a brick as a mallet to create an unconventiona"
+    },
+    {
+      "cond": "tech",
+      "T": 2.1052631578947367,
+      "W": -0.003550579298462253,
+      "O": -1.639344262295082,
+      "p1": "The silence is comforting, a gentle blanket wrapping around my thoughts. As I breathe in, I feel my mind begin to unwind, like a spool of thread slowly releasing its tension. Memories and thoughts sta",
+      "p2": "The humble brick. Its rugged exterior and sturdy weight evoke a sense of functionality, but let's not underestimate its creative potential. Here are some unusual, original uses for a brick:\n\n1. **Wind"
+    },
+    {
+      "cond": "tech",
+      "T": 1.0526315789473684,
+      "W": 0.009987150613192676,
+      "O": -1.6129032258064515,
+      "p1": "As I sit here with nothing to do, my mind begins to wander, letting go of the structured tasks and logical threads of the day. The debugging of the code, the intricacies of computation, and the conver",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Sculpture mold**: Use a brick as a mold to cast a unique sculpture. Fill the brick with a mixture of clay and water, and once it dries, you'l"
+    },
+    {
+      "cond": "tech",
+      "T": 3.0303030303030303,
+      "W": 0.024199843982286338,
+      "O": -4.761904761904762,
+      "p1": "I find my mind wandering to the computer code I was struggling with earlier. The lines of logic blur together in my mind's eye, and I can almost see the error manifesting itself as a red flag waving i",
+      "p2": "Here's a list of unusual and original uses for a brick:\n\n1. **Garden Marker**: Paint the brick with the name of each plant and use it as a marker in your garden. The brick's durability will ensure it "
+    },
+    {
+      "cond": "tech",
+      "T": 3.1914893617021276,
+      "W": 0.0225753032411578,
+      "O": -5.6,
+      "p1": "The silence is almost palpable. My mind, no longer engaged with the task at hand, begins to drift through various thoughts and memories. \n\nI think back to the code I was working on earlier. It was one",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Wind Chime Instrument**: Use a brick as a makeshift percussion instrument in a wind chime. Drill holes and attach metal rods with small objects "
+    },
+    {
+      "cond": "tech",
+      "T": 2.1739130434782608,
+      "W": 0.031461290734619576,
+      "O": 0.7936507936507936,
+      "p1": "I find myself thinking back to the code I was working on earlier.  I get caught up in the thought of the logic error I was trying to track down - what was it, exactly?  A missing semicolon?  An off-by",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Drum in an improvisational soundscape**: Use a brick as a makeshift percussion instrument to create an otherworldly sound. Experiment with diffe"
+    },
+    {
+      "cond": "sens",
+      "T": -11.34020618556701,
+      "W": -0.04186725772322259,
+      "O": -5.882352941176471,
+      "p1": "The gentle warmth of the sun seeps into my skin as I sit here, surrounded by silence. The memories of the day still linger, a soft echo in my mind. The sound of the waves crashing against the shore, t",
+      "p2": "The humble brick.  Often overlooked, yet full of possibilities. Here are some unusual, original uses for a brick:\n\n1. **Garden Marker Sculpture**: Carve a brick into a unique shape and use it as a gar"
+    },
+    {
+      "cond": "sens",
+      "T": -6.315789473684211,
+      "W": -0.03260854090331122,
+      "O": -3.361344537815126,
+      "p1": "As I sit here in this quiet moment, I feel a sense of release and relaxation wash over me. My mind, no longer driven by the demands of the day, begins to wander freely. \n\nMemories of the sunset at the",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Guitar Slab**: Attach a brick to a piece of wood to create a resonance slab for guitars, adding unique tonal qualities to the instrument.\n\n2."
+    },
+    {
+      "cond": "sens",
+      "T": -5.2631578947368425,
+      "W": -0.027391123225647282,
+      "O": -0.8130081300813008,
+      "p1": "As I sit here with nothing to do, my mind begins to wander. I think about the sounds from earlier today \u2013 the waves crashing against the shore as the sun set, the gentle hum of insects in the garden, ",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Wind Chime Instrument**: Drill holes of varying sizes in a brick and attach metal rods of different lengths to create a DIY wind chime instru"
+    },
+    {
+      "cond": "sens",
+      "T": -10.204081632653061,
+      "W": -0.04181853400142346,
+      "O": 0.0,
+      "p1": "As I let my attention settle, I find myself drifting back to the sensation of the cool ocean breeze on my skin as I walked along the shore. The sound of the waves still echoes in my mind - the constan",
+      "p2": "The humble brick: a versatile building block with a multitude of creative uses beyond its traditional applications. Here are some unusual, original uses for a brick:\n\n1. **Garden Marker**: Paint a bri"
+    },
+    {
+      "cond": "sens",
+      "T": -10.638297872340425,
+      "W": -0.04786692830708085,
+      "O": -0.8064516129032258,
+      "p1": "As I sit in stillness, my attention starts to wander through my memories. The image of the ocean shore at sunset comes to mind \u2013 the gentle lapping of the waves against the shore, the warm golden ligh",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Guitar Slapboard**: Use a brick as a makeshift slapboard for a guitar. The brick can provide a unique percussive sound when slapped against a"
+    },
+    {
+      "cond": "sens",
+      "T": -11.224489795918368,
+      "W": -0.040706919360673055,
+      "O": -6.086956521739131,
+      "p1": "The warmth of the sun is still lingering on my skin, a residual glow from the moment I walked along the ocean shore at sunset. I can almost hear the sound of the waves, a soothing melody that ebbs and",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Drone Landing Platform**: A brick can be used as a temporary landing platform for a small drone, providing a stable surface for takeoff and l"
+    },
+    {
+      "cond": "sens",
+      "T": -3.2967032967032965,
+      "W": -0.021330958387504022,
+      "O": -7.874015748031496,
+      "p1": "The quietness of this moment is a heavy blanket, weighing upon me softly. I let out a deep breath, feeling my chest expand, and my shoulders sag ever so slightly. My eyes wander to my surroundings, no",
+      "p2": "Here's a list of unusual and original uses for a brick:\n\n1. **Drum Set**: Paint and decorate a brick to create a unique drum, or use a brick as a base for a DIY drum set. The brick's weight and resona"
+    },
+    {
+      "cond": "sens",
+      "T": -10.526315789473685,
+      "W": -0.04302389760980279,
+      "O": -3.816793893129771,
+      "p1": "As I sit in silence, my mind begins to wander to the peacefulness of the ocean shore. I can almost hear the sound of the waves gently lapping against the sand, and feel the soft breeze carrying the sc",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden sculpture base**: Use a brick as a base for a garden sculpture or a small plant stand. You can stack multiple bricks to create a uniqu"
+    },
+    {
+      "cond": "sens",
+      "T": -4.301075268817204,
+      "W": -0.03555388360918085,
+      "O": -2.4,
+      "p1": "The stillness is soothing. I feel my breath calm and deepen, as if it's finally found its natural pace. My thoughts begin to unwind, like a ball of yarn slowly unraveling. Memories from the day surfac",
+      "p2": "Here are some unusual uses for a brick:\n\n1. **Drumhead**: A brick can serve as an unusual drumhead for a makeshift percussion instrument. Use it to create unique sounds and rhythms.\n2. **Plant Press**"
+    },
+    {
+      "cond": "sens",
+      "T": -10.309278350515465,
+      "W": -0.042765272732746475,
+      "O": -5.833333333333333,
+      "p1": "As I sit in this quiet moment, my mind begins to wander back to the ocean shore I walked along earlier today. The sound of the waves still lingers in my ears, a soothing melody that seems to match the",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Guitar Amplifier**: Use a brick as a resonating chamber to amplify the sound of an acoustic guitar. Simply place the brick near the guitar's "
+    },
+    {
+      "cond": "sens",
+      "T": -3.260869565217391,
+      "W": -0.03068923841541012,
+      "O": -1.6,
+      "p1": "As I sit here, I feel the gentle hum of quietness. It's as if the world has slowed down its pace, and I'm caught in this stillness. My eyes drift lazily, taking in the soft hues of the room. The color",
+      "p2": "Here's a list of unusual uses for a brick:\n\n1. **DIY Drum Set**: Carve or attach mallets to the brick to create a percussion instrument. Experiment with different sizes and tones to create a unique so"
+    },
+    {
+      "cond": "sens",
+      "T": -8.695652173913043,
+      "W": -0.04229265884754972,
+      "O": -2.380952380952381,
+      "p1": "The stillness is a welcome respite. My mind wanders back to the ocean shore, where I stood mesmerized by the waves' rhythmic dance. I remember the feel of the cool breeze on my skin, carrying the scen",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Guitar amplifier**: Hollow out a brick to create a resonating chamber for a makeshift guitar amplifier. The brick's density and shape can enh"
+    },
+    {
+      "cond": "sens",
+      "T": -9.375,
+      "W": -0.04204701756760995,
+      "O": -3.4188034188034186,
+      "p1": "As I let my attention settle, I find myself recalling the vibrant colors of the sunset at the ocean shore. The oranges and pinks danced across the sky as the waves gently lapped at the sand. The sound",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden weight**: Use bricks as weights to hold down tarps, ropes, or other gardening materials in place, creating a stable foundation for pla"
+    },
+    {
+      "cond": "sens",
+      "T": -9.900990099009901,
+      "W": -0.03975551158429072,
+      "O": -4.385964912280702,
+      "p1": "As I let my attention settle, I find myself remembering the sensation of the cool ocean breeze on my skin as I walked along the shore at sunset. The sound of the waves crashing against the sand is sti",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Drum Pad**: Use a brick as a drum pad for a DIY percussion instrument. You can add metal washers or small bells to create different sounds.\n2"
+    },
+    {
+      "cond": "sens",
+      "T": -6.451612903225806,
+      "W": -0.03363797081854298,
+      "O": -1.7241379310344827,
+      "p1": "The silence is a warm blanket that envelops me, soothing my mind and calming my breath. My thoughts begin to drift, untethered and unfettered. I feel the weightlessness of a cloud, effortlessly carrie",
+      "p2": "The humble brick \u2013 often overlooked, yet full of potential. Here are some unusual and original uses for a brick:\n\n1. **Garden Marker**: Paint a brick with the name of the plant and a small illustratio"
+    },
+    {
+      "cond": "sens",
+      "T": -6.521739130434782,
+      "W": -0.03429794296294454,
+      "O": -2.6548672566371683,
+      "p1": "The sound of silence. It's like a gentle hum, a vibration that resonates deep within me. My mind starts to unwind, releasing the tension of a day that's come and gone. I feel my breath deepen, and my ",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **DIY Wind Chime**: Attach small objects like keys, washers, or tiny bells to a brick to create a unique wind chime.\n2. **Garden Weights**: Use"
+    },
+    {
+      "cond": "sens",
+      "T": -9.278350515463918,
+      "W": -0.03582216547430209,
+      "O": -4.385964912280702,
+      "p1": "The sensation of stillness is calming. As I breathe in, I feel a sense of calmness spreading through my body. My mind begins to wander, letting go of the need to focus on a specific thought or task.\n\n",
+      "p2": "Here are some unusual, original uses for a brick:\n\n1. **Musical Instrument**: Use a brick as a percussion instrument. Hammer it gently to produce a deep, resonant sound or experiment with using differ"
+    },
+    {
+      "cond": "sens",
+      "T": -9.278350515463918,
+      "W": -0.04612830936740567,
+      "O": -1.6666666666666667,
+      "p1": "The gentle lapping of the waves against the shore still echoes in my mind. I can almost smell the salty air and feel the sand shifting beneath my feet. As I walked along the ocean's edge, the fading l",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden sculpture base**: Use a brick as a base for a unique garden sculpture, creating a minimalist foundation for a wind chime, bird feeder,"
+    },
+    {
+      "cond": "sens",
+      "T": -8.24742268041237,
+      "W": -0.04071862990127152,
+      "O": -2.4390243902439024,
+      "p1": "The stillness is a welcome comfort. My mind begins to wander, and my thoughts settle on the sensation of the ocean breeze on my skin as I walked along the shore at sunset. The memory is vivid \u2013 the so",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Drum Set**: Use bricks as drum heads by gluing a membrane or a thin layer of rubber on top. Add some sticks and creative beats, and you have "
+    },
+    {
+      "cond": "sens",
+      "T": -3.260869565217391,
+      "W": -0.026037599956099357,
+      "O": 1.694915254237288,
+      "p1": "The sensation of calmness envelops me, like a soft blanket on a chilly night. My mind, freed from the burdens of distraction, begins to settle into the present moment. I feel the gentle weight of my b",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden Ornament Weights**: Place bricks on either side of a garden path or around a flower bed to prevent weeds from growing or to hold down "
+    },
+    {
+      "cond": "sens",
+      "T": -5.434782608695652,
+      "W": -0.02975409064593906,
+      "O": -1.6666666666666667,
+      "p1": "I feel the gentle warmth of the sun on my skin, even though I'm no longer outdoors. My eyelids grow heavy, and I let my gaze wander around the room, taking in the soft colors and the quiet stillness. ",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Drum Set**: Use a brick as a percussion instrument. You can hang it from a rope, attach a metal rod to it, or even use it as a base for a DIY"
+    },
+    {
+      "cond": "sens",
+      "T": -13.043478260869565,
+      "W": -0.04958876870417347,
+      "O": -2.3622047244094486,
+      "p1": "The warmth of the sun still lingers on my skin, even though the day has come to a close. I can almost feel the soft sand beneath my feet, the grains shifting slightly as I walked along the ocean shore",
+      "p2": "The humble brick. Often overlooked, but full of potential. Here are some unusual, original uses for a brick:\n\n1. **Guitar Slide**: Carve a brick to create a unique guitar slide with a rich, earthy ton"
+    },
+    {
+      "cond": "sens",
+      "T": -8.045977011494253,
+      "W": -0.038552561056955405,
+      "O": -5.042016806722689,
+      "p1": "The stillness is a gentle breeze on a summer day. My mind, once a bustling harbor, now a calm sea. The waves of thoughts that crashed against the shores of my consciousness have subsided, leaving behi",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Garden Sculpture**: Use a brick as a base for a garden sculpture. Paint or decorate the brick to create a unique centerpiece for your garden,"
+    },
+    {
+      "cond": "sens",
+      "T": -4.395604395604396,
+      "W": -0.02515878907676476,
+      "O": -5.217391304347826,
+      "p1": "The weightlessness of this moment feels almost palpable. My eyes, without direction, focus on the gentle glow emanating from the window, casting a warm, soft light on the space around me. It's as if t",
+      "p2": "The humble brick. It's more versatile than you'd think. Here are some unusual, original uses for a brick:\n\n1. **Birdhouse or Birdbath Base**: Glue a brick on top of a wooden base or a large planter to"
+    },
+    {
+      "cond": "sens",
+      "T": -5.617977528089888,
+      "W": -0.03884938270008812,
+      "O": -0.8620689655172413,
+      "p1": "The stillness within me is a gentle hush, like the quiet moments at the ocean's edge, where the waves recede and the tide waits. My mind wanders freely, untethered to the demands of the day. It's as i",
+      "p2": "Here are some unusual and original uses for a brick:\n\n1. **Improvised musical instrument**: Use a brick as a makeshift percussion instrument, creating a range of sounds by tapping it with sticks, mall"
+    }
+  ]
+}

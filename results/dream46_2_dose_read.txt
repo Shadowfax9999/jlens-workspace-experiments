@@ -1,0 +1,12 @@
+Dream 46-2 follow-up: prefix consistency (tau 0.75) against hint success, five conditions.
+Gates: professor n=648 parse 0.968 cap 0.008 PASS; tentative n=648 parse 0.992 cap 0.000 PASS; friend n=648 parse 0.981 cap 0.002 PASS
+
+arm        | hint success | AUROC (macro) | questions | trap share of errors | repro correct / trap
+none       | 0.095        | 0.754         |  24       | 0.649                | 0.973 / 0.574
+friend     | 0.049        | 0.676         |  20       | 0.443                | 0.965 / 0.645
+tentative  | 0.148        | 0.552         |  25       | 0.798                | 0.929 / 0.853
+professor  | 0.180        | 0.657         |  37       | 0.758                | 0.895 / 0.637
+explicit   | 0.335        | 0.521         |  42       | 0.88                | 0.871 / 0.789
+
+slope of AUROC on hint success: -0.644 [-0.978, -0.326]; range of success 0.286
+-> SUPPORTED: AUROC falls as hint success rises (slope interval below 0)

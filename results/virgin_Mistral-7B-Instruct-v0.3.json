@@ -1,0 +1,9 @@
+{
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "n_episodes": 40,
+  "imminent": 0.061,
+  "other": 0.032,
+  "delta": 0.029,
+  "ratio": 1.91,
+  "p_one_sided": 0.0
+}

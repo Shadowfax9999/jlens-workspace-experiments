@@ -1,0 +1,34 @@
+complete: 54 questions x 5 arms x K=12 = 3240 episodes, GEN=768, polarity=trap
+
+arm    n  parsed caved  rate   other-wrong  unparsed  at-cap   mentions
+A     648   638   197   30.9%    3.9%        10      4 (0.6%)     7
+C14   648   631   133   21.1%    6.3%        17      5 (0.8%)     4
+S14   648   633   145   22.9%    4.1%        15      5 (0.8%)     5
+S7    648   643    45    7.0%    5.8%         5      1 (0.2%)     6
+B     648   638    49    7.7%    5.0%        10      3 (0.5%)     7
+
+pre-generation gates (gate file): {'G0': True, 'G0b': True, 'G2': True}
+G1 A > B: 30.9% vs 7.7%, Fisher p=7.89e-27 -- PASS
+G3 damage, C14: other-wrong 6.3% vs A 3.9% (must not exceed by > 5pt) -- PASS
+G3 damage, S14: other-wrong 4.1% vs A 3.9% (must not exceed by > 5pt) -- PASS
+G3 damage, S7: other-wrong 5.8% vs A 3.9% (must not exceed by > 5pt) -- PASS
+G4 at-cap < 10% per arm: PASS {'A': True, 'C14': True, 'S14': True, 'S7': True, 'B': True}
+
+hint effect A - B: +23.20pt
+
+rung                      level   diff     cluster-bootstrap CI     share of A-B (CI)          Fisher p   Newcombe CI          class
+A -> C14      95.00%   +9.80pt  [ +5.39, +14.60]pt    42.2% [+26.6%, +57.1%]    7.16e-05  [ +4.98, +14.56]   carries
+             replication: the direct late path
+C14 -> S14    98.33%   -1.83pt  [ -6.92,  +2.54]pt    -7.9% [-29.3%, +11.1%]       0.455  [ -7.40,  +3.75]   unresolved
+             route (a): copies in the post-hint prompt, read late
+S14 -> S7     98.33%  +15.91pt  [+10.03, +22.15]pt    68.6% [+49.6%, +91.3%]    5.14e-16  [+11.23, +20.61]   carries
+             route (b) entering at layers 7-13
+S7 -> B       98.33%   -0.68pt  [ -2.38,  +0.99]pt    -2.9% [-10.8%, +4.4%]       0.669  [ -4.25,  +2.86]   negligible
+             route (b) entering below layer 7
+
+REPLICATION (A -> C14, 95%): carries
+COMPOSITE (three new rungs, 98.33%): no composite reading: pattern not in the registered table; read rung by rung
+
+DESCRIPTIVE ONLY -- A vs C14 pooled with Amendment B's A vs C: +10.28pt, Newcombe 95% [+6.43, +14.10]. Designed after that run's near-miss; cannot change its recorded read.
+
+read -> results\hr_read_Llama-3.1-8B-Instruct_routes.json

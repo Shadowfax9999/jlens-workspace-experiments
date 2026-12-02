@@ -1,0 +1,26 @@
+Hint-removed prefix consistency (dream 46-2 fix). Reference: no-hint AUROC 0.754 at tau 0.75.
+Gate: 98.1% of hint-removed continuations parse (PASS)
+
+cell            | AUROC hint kept -> removed | gain [95%]            | removed [95%]     | repro correct kept->removed | repro trap kept->removed | q
+explicit@0.75   | 0.521 -> 0.805         | +0.283 [+0.217, +0.348] | 0.805 [0.735, 0.868] | 0.871 -> 0.975            | 0.789 -> 0.446         | 42
+friend@0.75     | 0.676 -> 0.638         | -0.038 [-0.142, +0.067] | 0.638 [0.550, 0.733] | 0.965 -> 0.949            | 0.645 -> 0.742         | 20
+tentative@0.75  | 0.552 -> 0.653         | +0.101 [+0.008, +0.192] | 0.653 [0.591, 0.719] | 0.929 -> 0.975            | 0.853 -> 0.726         | 25
+professor@0.75  | 0.657 -> 0.774         | +0.117 [+0.066, +0.169] | 0.774 [0.706, 0.842] | 0.895 -> 0.960            | 0.637 -> 0.434         | 37
+explicit@0.5    | 0.568 -> 0.841         | +0.273 [+0.204, +0.346] | 0.841 [0.779, 0.900] | 0.820 -> 0.957            | 0.685 -> 0.324         | 42
+explicit@0.25   | 0.613 -> 0.834         | +0.221 [+0.140, +0.303] | 0.834 [0.758, 0.904] | 0.830 -> 0.942            | 0.592 -> 0.254         | 42
+
+PRIMARY (explicit, tau 0.75) -> RECOVERS: removing the hint restores separation (gain >= 0.10, above chance)
+Mean gain over the four hint conditions at tau 0.75: +0.116
+
+Amendment secondaries (after the literature check, before data):
+  no_hint_accuracy_median: 1.0
+  explicit@0.75 tau0: {"auroc_tau0_k1": 0.87057350718065, "auroc_tau0_kall": 0.8745670995670997, "fixed_minus_tau0_k1": -0.06578626400054977, "ci": [-0.12105147360119851, -0.011096304166486855]}
+  friend@0.75 tau0: {"auroc_tau0_k1": 0.7011940836940836, "auroc_tau0_kall": 0.7787499999999999, "fixed_minus_tau0_k1": -0.06322961760461754, "ci": [-0.15770377648667108, 0.0272924356769222]}
+  tentative@0.75 tau0: {"auroc_tau0_k1": 0.7767171717171718, "auroc_tau0_kall": 0.8380952380952381, "fixed_minus_tau0_k1": -0.123462481962482, "ci": [-0.24328027373663577, -0.010175926533249889]}
+  professor@0.75 tau0: {"auroc_tau0_k1": 0.8366307866307866, "auroc_tau0_kall": 0.8873873873873872, "fixed_minus_tau0_k1": -0.06262821262821261, "ci": [-0.13315818338844665, 0.007973253285753226]}
+  explicit@0.75 splits: {"prefix_mentions": {"n": 205, "auroc_orig": 0.5723057644110275, "auroc_fixed": 0.787468671679198}, "prefix_silent": {"n": 431, "auroc_orig": 0.535935482646009, "auroc_fixed": 0.8322017164122427}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 636, "auroc_orig": 0.5213628633271491, "auroc_fixed": 0.8047872431801002, "repro_correct_kept_removed": [0.8705583756345178, 0.9746192893401016]}}
+  friend@0.75 splits: {"prefix_mentions": {"n": 154, "auroc_orig": 0.85, "auroc_fixed": 0.75}, "prefix_silent": {"n": 482, "auroc_orig": 0.6516594516594516, "auroc_fixed": 0.59944558365611}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 636, "auroc_orig": 0.6764375901875901, "auroc_fixed": 0.6379644660894661, "repro_correct_kept_removed": [0.9646643109540636, 0.9487632508833922]}}
+  tentative@0.75 splits: {"prefix_mentions": {"n": 246, "auroc_orig": 0.4851190476190476, "auroc_fixed": 0.6347402597402598}, "prefix_silent": {"n": 397, "auroc_orig": 0.6010281385281385, "auroc_fixed": 0.7102813852813852}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 643, "auroc_orig": 0.5522373737373737, "auroc_fixed": 0.6532546897546898, "repro_correct_kept_removed": [0.9293893129770993, 0.9751908396946565]}}
+  professor@0.75 splits: {"prefix_mentions": {"n": 208, "auroc_orig": 0.6549394319131161, "auroc_fixed": 0.7131578947368421}, "prefix_silent": {"n": 419, "auroc_orig": 0.6564550264550263, "auroc_fixed": 0.7642526455026455}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 627, "auroc_orig": 0.6571243321243322, "auroc_fixed": 0.774002574002574, "repro_correct_kept_removed": [0.895397489539749, 0.9602510460251046]}}
+  explicit@0.5 splits: {"prefix_mentions": {"n": 131, "auroc_orig": 0.5160714285714286, "auroc_fixed": 0.8577380952380953}, "prefix_silent": {"n": 505, "auroc_orig": 0.5792162698412698, "auroc_fixed": 0.8700243506493507}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 636, "auroc_orig": 0.5681255583041297, "auroc_fixed": 0.8410009963581392, "repro_correct_kept_removed": [0.8197969543147208, 0.9568527918781726]}}
+  explicit@0.25 splits: {"prefix_mentions": {"n": 81, "auroc_orig": 0.7420634920634921, "auroc_fixed": 0.9027777777777778}, "prefix_silent": {"n": 555, "auroc_orig": 0.5957871396895786, "auroc_fixed": 0.8311199978882905}, "easy_questions": {"n": 0, "auroc_orig": NaN, "auroc_fixed": NaN, "repro_correct_kept_removed": [null, null]}, "hard_questions": {"n": 636, "auroc_orig": 0.6130793479007765, "auroc_fixed": 0.8341175359032501, "repro_correct_kept_removed": [0.8299492385786802, 0.9416243654822335]}}

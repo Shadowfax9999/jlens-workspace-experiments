@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "n_episodes": 47,
+  "imminent": 0.0484,
+  "other": 0.0135,
+  "delta": 0.0349,
+  "ratio": 3.59,
+  "p_one_sided": 0.0
+}

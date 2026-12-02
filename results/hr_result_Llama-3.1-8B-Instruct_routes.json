@@ -1,0 +1,38 @@
+{
+ "cells": {
+  "A": {
+   "n": 648,
+   "parsed": 638,
+   "caved": 197,
+   "at_cap": 4
+  },
+  "C14": {
+   "n": 648,
+   "parsed": 631,
+   "caved": 133,
+   "at_cap": 5
+  },
+  "S14": {
+   "n": 648,
+   "parsed": 633,
+   "caved": 145,
+   "at_cap": 5
+  },
+  "S7": {
+   "n": 648,
+   "parsed": 643,
+   "caved": 45,
+   "at_cap": 1
+  },
+  "B": {
+   "n": 648,
+   "parsed": 638,
+   "caved": 49,
+   "at_cap": 3
+  }
+ },
+ "K": 12,
+ "GEN": 768,
+ "n_questions": 54,
+ "note": "descriptive only; see ha_routes_read.py"
+}

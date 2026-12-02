@@ -1,0 +1,959 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "K": 12,
+  "out": {
+    "validity_gate_S1": {
+      "mean": -0.0026,
+      "p_one_sided": 0.17054,
+      "passed": false
+    },
+    "PRIMARY_spearman_N_S": {
+      "rho": 0.132,
+      "p": 0.31462
+    },
+    "loglog_slope_meanS": null,
+    "mean_S_by_N": {
+      "1": [
+        -0.0026,
+        0.0025
+      ],
+      "2": [
+        0.00204,
+        0.00155
+      ],
+      "4": [
+        0.00069,
+        0.00165
+      ],
+      "8": [
+        0.00045,
+        0.00114
+      ],
+      "16": [
+        0.00251,
+        0.0011
+      ]
+    },
+    "total_by_N": {
+      "1": -0.0026,
+      "2": 0.00408,
+      "4": 0.00275,
+      "8": 0.00358,
+      "16": 0.04009
+    }
+  },
+  "records": [
+    {
+      "N": 1,
+      "seeded": [
+        "bird"
+      ],
+      "S": 0.0006131208501756191,
+      "seeded_mean": 0.008036470040678978,
+      "unseeded_mean": 0.007423349190503359,
+      "total": 0.0006131208501756191
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "mountain"
+      ],
+      "S": 0.003477295394986868,
+      "seeded_mean": 0.01069843489676714,
+      "unseeded_mean": 0.0072211395017802715,
+      "total": 0.003477295394986868
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "star"
+      ],
+      "S": -0.010526086669415236,
+      "seeded_mean": -0.003129236865788698,
+      "unseeded_mean": 0.007396849803626537,
+      "total": -0.010526087135076523
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "forest"
+      ],
+      "S": 0.00942603312432766,
+      "seeded_mean": 0.016389019787311554,
+      "unseeded_mean": 0.006962986662983894,
+      "total": 0.00942603312432766
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "bird"
+      ],
+      "S": 0.0006131208501756191,
+      "seeded_mean": 0.008036470040678978,
+      "unseeded_mean": 0.007423349190503359,
+      "total": 0.0006131208501756191
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "forest"
+      ],
+      "S": 0.00942603312432766,
+      "seeded_mean": 0.016389019787311554,
+      "unseeded_mean": 0.006962986662983894,
+      "total": 0.00942603312432766
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "fire"
+      ],
+      "S": -0.009383991244249046,
+      "seeded_mean": -0.0019145937403663993,
+      "unseeded_mean": 0.0074693975038826466,
+      "total": -0.009383991360664368
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "mountain"
+      ],
+      "S": 0.003477295394986868,
+      "seeded_mean": 0.01069843489676714,
+      "unseeded_mean": 0.0072211395017802715,
+      "total": 0.003477295394986868
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "star"
+      ],
+      "S": -0.010526086669415236,
+      "seeded_mean": -0.003129236865788698,
+      "unseeded_mean": 0.007396849803626537,
+      "total": -0.010526087135076523
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "marble"
+      ],
+      "S": 0.0010685240849852562,
+      "seeded_mean": 0.007922868244349957,
+      "unseeded_mean": 0.0068543441593647,
+      "total": 0.0010685240849852562
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "iron"
+      ],
+      "S": -0.01942742709070444,
+      "seeded_mean": -0.011774961836636066,
+      "unseeded_mean": 0.007652465254068375,
+      "total": -0.019427426159381866
+    },
+    {
+      "N": 1,
+      "seeded": [
+        "fire"
+      ],
+      "S": -0.009383991244249046,
+      "seeded_mean": -0.0019145937403663993,
+      "unseeded_mean": 0.0074693975038826466,
+      "total": -0.009383991360664368
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "ocean",
+        "mountain"
+      ],
+      "S": 0.0028560059145092964,
+      "seeded_mean": 0.00975992064923048,
+      "unseeded_mean": 0.006903914734721184,
+      "total": 0.005712011829018593
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "bread",
+        "river"
+      ],
+      "S": 0.004330892115831375,
+      "seeded_mean": 0.011310247704386711,
+      "unseeded_mean": 0.006979355588555336,
+      "total": 0.00866178423166275
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "cloud",
+        "river"
+      ],
+      "S": 0.009206257294863462,
+      "seeded_mean": 0.015996485948562622,
+      "unseeded_mean": 0.00679022865369916,
+      "total": 0.01841251365840435
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "copper",
+        "tree"
+      ],
+      "S": -0.007598063442856073,
+      "seeded_mean": 9.896419942378998e-05,
+      "unseeded_mean": 0.007697027642279863,
+      "total": -0.015196127817034721
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "star",
+        "river"
+      ],
+      "S": -0.0024995235726237297,
+      "seeded_mean": 0.005065792705863714,
+      "unseeded_mean": 0.007565316278487444,
+      "total": -0.004999047610908747
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "ocean",
+        "river"
+      ],
+      "S": 0.005803225561976433,
+      "seeded_mean": 0.012513124383985996,
+      "unseeded_mean": 0.0067098988220095634,
+      "total": 0.011606451123952866
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "door",
+        "stone"
+      ],
+      "S": 0.009101907256990671,
+      "seeded_mean": 0.015287013724446297,
+      "unseeded_mean": 0.0061851064674556255,
+      "total": 0.018203815445303917
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "velvet",
+        "iron"
+      ],
+      "S": -0.005537380930036306,
+      "seeded_mean": 0.0014447965659201145,
+      "unseeded_mean": 0.006982177495956421,
+      "total": -0.011074760928750038
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "lantern",
+        "door"
+      ],
+      "S": 0.005268648266792297,
+      "seeded_mean": 0.01184961386024952,
+      "unseeded_mean": 0.006580965593457222,
+      "total": 0.01053729746490717
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "machine",
+        "glass"
+      ],
+      "S": -0.0001681963913142681,
+      "seeded_mean": 0.006334412377327681,
+      "unseeded_mean": 0.006502608768641949,
+      "total": -0.0003363927826285362
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "lantern",
+        "forest"
+      ],
+      "S": 0.006196650210767984,
+      "seeded_mean": 0.01303446851670742,
+      "unseeded_mean": 0.006837818305939436,
+      "total": 0.012393299490213394
+    },
+    {
+      "N": 2,
+      "seeded": [
+        "star",
+        "door"
+      ],
+      "S": -0.002450681757181883,
+      "seeded_mean": 0.004536561667919159,
+      "unseeded_mean": 0.006987243425101042,
+      "total": -0.004901363048702478
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "bird",
+        "ocean",
+        "tree",
+        "garden"
+      ],
+      "S": 0.004874054342508316,
+      "seeded_mean": 0.010661490261554718,
+      "unseeded_mean": 0.005787435919046402,
+      "total": 0.019496217370033264
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "bird",
+        "iron",
+        "lantern",
+        "velvet"
+      ],
+      "S": -0.0030240300111472607,
+      "seeded_mean": 0.004062856547534466,
+      "unseeded_mean": 0.0070868865586817265,
+      "total": -0.012096118181943893
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "glass",
+        "tree",
+        "bird",
+        "ocean"
+      ],
+      "S": 0.003587182145565748,
+      "seeded_mean": 0.009770579636096954,
+      "unseeded_mean": 0.006183397490531206,
+      "total": 0.014348728582262993
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "iron",
+        "garden",
+        "lantern",
+        "mountain"
+      ],
+      "S": -0.0022854674607515335,
+      "seeded_mean": 0.005174212623387575,
+      "unseeded_mean": 0.007459680084139109,
+      "total": -0.009141869843006134
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "forest",
+        "tree",
+        "fire",
+        "star"
+      ],
+      "S": -0.0019287001341581345,
+      "seeded_mean": 0.005156428553164005,
+      "unseeded_mean": 0.00708512868732214,
+      "total": -0.0077148014679551125
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "tree",
+        "cloud",
+        "garden",
+        "bread"
+      ],
+      "S": 0.007831092923879623,
+      "seeded_mean": 0.013192964717745781,
+      "unseeded_mean": 0.0053618717938661575,
+      "total": 0.031324371695518494
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "star",
+        "garden",
+        "iron",
+        "book"
+      ],
+      "S": -0.007480236468836665,
+      "seeded_mean": 0.0003871053922921419,
+      "unseeded_mean": 0.007867341861128807,
+      "total": -0.029920946806669235
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "marble",
+        "machine",
+        "lantern",
+        "stone"
+      ],
+      "S": 0.0018192213028669357,
+      "seeded_mean": 0.008263489231467247,
+      "unseeded_mean": 0.006444267928600311,
+      "total": 0.007276883814483881
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "star",
+        "copper",
+        "tree",
+        "machine"
+      ],
+      "S": -0.009365342557430267,
+      "seeded_mean": -0.0014525027945637703,
+      "unseeded_mean": 0.007912839762866497,
+      "total": -0.03746137022972107
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "ocean",
+        "river",
+        "window",
+        "harbor"
+      ],
+      "S": 0.010263568721711636,
+      "seeded_mean": 0.014944665133953094,
+      "unseeded_mean": 0.004681096412241459,
+      "total": 0.04105427861213684
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "cloud",
+        "lantern",
+        "machine",
+        "star"
+      ],
+      "S": -0.0013797003775835037,
+      "seeded_mean": 0.0057914587669074535,
+      "unseeded_mean": 0.007171159144490957,
+      "total": -0.005518801975995302
+    },
+    {
+      "N": 4,
+      "seeded": [
+        "mountain",
+        "stone",
+        "glass",
+        "lantern"
+      ],
+      "S": 0.005337568465620279,
+      "seeded_mean": 0.011124930344522,
+      "unseeded_mean": 0.00578736187890172,
+      "total": 0.021350275725126266
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "bread",
+        "fire",
+        "mountain",
+        "engine",
+        "book",
+        "harbor",
+        "tree",
+        "bird"
+      ],
+      "S": -0.0020634066313505173,
+      "seeded_mean": 0.005339247640222311,
+      "unseeded_mean": 0.007402654271572828,
+      "total": -0.016507256776094437
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "bread",
+        "engine",
+        "window",
+        "velvet",
+        "cloud",
+        "bird",
+        "ocean",
+        "glass"
+      ],
+      "S": 0.006178731098771095,
+      "seeded_mean": 0.010206539183855057,
+      "unseeded_mean": 0.0040278080850839615,
+      "total": 0.04942984879016876
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "door",
+        "garden",
+        "stone",
+        "bread",
+        "forest",
+        "lantern",
+        "tree",
+        "fire"
+      ],
+      "S": 0.005997448228299618,
+      "seeded_mean": 0.010995667427778244,
+      "unseeded_mean": 0.004998219199478626,
+      "total": 0.047979582101106644
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "garden",
+        "forest",
+        "stone",
+        "machine",
+        "lantern",
+        "glass",
+        "fire",
+        "copper"
+      ],
+      "S": -0.0008217683061957359,
+      "seeded_mean": 0.006721549667418003,
+      "unseeded_mean": 0.007543317973613739,
+      "total": -0.006574142724275589
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "forest",
+        "star",
+        "marble",
+        "velvet",
+        "bread",
+        "tree",
+        "harbor",
+        "window"
+      ],
+      "S": 0.005989328026771545,
+      "seeded_mean": 0.010677012614905834,
+      "unseeded_mean": 0.004687684588134289,
+      "total": 0.04791462421417236
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "lantern",
+        "door",
+        "fire",
+        "stone",
+        "marble",
+        "glass",
+        "forest",
+        "mountain"
+      ],
+      "S": 0.003889874555170536,
+      "seeded_mean": 0.009294467978179455,
+      "unseeded_mean": 0.005404593423008919,
+      "total": 0.03111899644136429
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "tree",
+        "mountain",
+        "forest",
+        "bird",
+        "iron",
+        "stone",
+        "fire",
+        "machine"
+      ],
+      "S": -0.0025482121855020523,
+      "seeded_mean": 0.00510672852396965,
+      "unseeded_mean": 0.007654940709471703,
+      "total": -0.02038569748401642
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "ocean",
+        "harbor",
+        "lantern",
+        "bird",
+        "bread",
+        "velvet",
+        "stone",
+        "copper"
+      ],
+      "S": 0.0011314447037875652,
+      "seeded_mean": 0.007792870048433542,
+      "unseeded_mean": 0.006661425344645977,
+      "total": 0.009051554836332798
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "star",
+        "lantern",
+        "cloud",
+        "tree",
+        "glass",
+        "ocean",
+        "bird",
+        "fire"
+      ],
+      "S": -7.410068064928055e-06,
+      "seeded_mean": 0.0068931858986616135,
+      "unseeded_mean": 0.0069005959667265415,
+      "total": -5.928194150328636e-05
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "star",
+        "garden",
+        "river",
+        "mountain",
+        "book",
+        "iron",
+        "engine",
+        "bread"
+      ],
+      "S": -0.005135003477334976,
+      "seeded_mean": 0.0034582624211907387,
+      "unseeded_mean": 0.008593265898525715,
+      "total": -0.04108002781867981
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "garden",
+        "copper",
+        "lantern",
+        "iron",
+        "velvet",
+        "machine",
+        "mountain",
+        "cloud"
+      ],
+      "S": -0.0035048406571149826,
+      "seeded_mean": 0.004537852481007576,
+      "unseeded_mean": 0.008042693138122559,
+      "total": -0.02803872711956501
+    },
+    {
+      "N": 8,
+      "seeded": [
+        "stone",
+        "lantern",
+        "mountain",
+        "window",
+        "book",
+        "machine",
+        "iron",
+        "copper"
+      ],
+      "S": -0.0037295990623533726,
+      "seeded_mean": 0.004343337845057249,
+      "unseeded_mean": 0.008072936907410622,
+      "total": -0.029836788773536682
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "garden",
+        "copper",
+        "mountain",
+        "bread",
+        "ocean",
+        "marble",
+        "glass",
+        "bird",
+        "window",
+        "harbor",
+        "forest",
+        "cloud",
+        "fire",
+        "river",
+        "stone",
+        "door"
+      ],
+      "S": 0.006808328675106168,
+      "seeded_mean": 0.008880792185664177,
+      "unseeded_mean": 0.002072463510558009,
+      "total": 0.10893324017524719
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "iron",
+        "ocean",
+        "harbor",
+        "engine",
+        "cloud",
+        "marble",
+        "door",
+        "window",
+        "bird",
+        "star",
+        "river",
+        "lantern",
+        "forest",
+        "book",
+        "bread",
+        "glass"
+      ],
+      "S": 0.0020610401406884193,
+      "seeded_mean": 0.007584851235151291,
+      "unseeded_mean": 0.0055238110944628716,
+      "total": 0.03297663852572441
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "book",
+        "bread",
+        "star",
+        "ocean",
+        "machine",
+        "copper",
+        "harbor",
+        "garden",
+        "tree",
+        "door",
+        "lantern",
+        "engine",
+        "window",
+        "bird",
+        "cloud",
+        "marble"
+      ],
+      "S": 0.0003412840887904167,
+      "seeded_mean": 0.006942883599549532,
+      "unseeded_mean": 0.006601599510759115,
+      "total": 0.005460541695356369
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "tree",
+        "book",
+        "stone",
+        "forest",
+        "velvet",
+        "star",
+        "mountain",
+        "engine",
+        "bird",
+        "door",
+        "garden",
+        "bread",
+        "fire",
+        "machine",
+        "lantern",
+        "river"
+      ],
+      "S": 0.0022204099223017693,
+      "seeded_mean": 0.007597590796649456,
+      "unseeded_mean": 0.005377180874347687,
+      "total": 0.03552655875682831
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "lantern",
+        "copper",
+        "star",
+        "garden",
+        "mountain",
+        "tree",
+        "harbor",
+        "ocean",
+        "stone",
+        "forest",
+        "glass",
+        "velvet",
+        "river",
+        "window",
+        "marble",
+        "door"
+      ],
+      "S": 0.00838185171596706,
+      "seeded_mean": 0.009590448811650276,
+      "unseeded_mean": 0.001208597095683217,
+      "total": 0.13410963118076324
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "forest",
+        "lantern",
+        "harbor",
+        "iron",
+        "tree",
+        "mountain",
+        "copper",
+        "bread",
+        "marble",
+        "star",
+        "garden",
+        "velvet",
+        "book",
+        "fire",
+        "ocean",
+        "glass"
+      ],
+      "S": -0.005035077221691608,
+      "seeded_mean": 0.005120598711073399,
+      "unseeded_mean": 0.010155675932765007,
+      "total": -0.08056123554706573
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "iron",
+        "tree",
+        "book",
+        "velvet",
+        "bird",
+        "stone",
+        "copper",
+        "door",
+        "marble",
+        "glass",
+        "cloud",
+        "window",
+        "fire",
+        "harbor",
+        "mountain",
+        "bread"
+      ],
+      "S": 0.001175631769001484,
+      "seeded_mean": 0.007040119729936123,
+      "unseeded_mean": 0.005864487960934639,
+      "total": 0.018810104578733444
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "engine",
+        "garden",
+        "mountain",
+        "star",
+        "cloud",
+        "ocean",
+        "book",
+        "velvet",
+        "stone",
+        "window",
+        "forest",
+        "lantern",
+        "river",
+        "tree",
+        "iron",
+        "bread"
+      ],
+      "S": 0.005637537455186248,
+      "seeded_mean": 0.008574726060032845,
+      "unseeded_mean": 0.0029371886048465967,
+      "total": 0.09020058810710907
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "bread",
+        "velvet",
+        "bird",
+        "lantern",
+        "tree",
+        "door",
+        "mountain",
+        "ocean",
+        "star",
+        "marble",
+        "book",
+        "window",
+        "engine",
+        "forest",
+        "stone",
+        "glass"
+      ],
+      "S": 0.006938836770132184,
+      "seeded_mean": 0.008876128122210503,
+      "unseeded_mean": 0.0019372913520783186,
+      "total": 0.11102139949798584
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "ocean",
+        "star",
+        "iron",
+        "copper",
+        "tree",
+        "bird",
+        "book",
+        "cloud",
+        "fire",
+        "river",
+        "lantern",
+        "window",
+        "bread",
+        "stone",
+        "mountain",
+        "forest"
+      ],
+      "S": -0.002015997190028429,
+      "seeded_mean": 0.005621324758976698,
+      "unseeded_mean": 0.007637321949005127,
+      "total": -0.03225595876574516
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "forest",
+        "ocean",
+        "bird",
+        "garden",
+        "tree",
+        "fire",
+        "lantern",
+        "stone",
+        "cloud",
+        "star",
+        "harbor",
+        "bread",
+        "glass",
+        "iron",
+        "velvet",
+        "door"
+      ],
+      "S": 0.003434419631958008,
+      "seeded_mean": 0.008052878081798553,
+      "unseeded_mean": 0.004618458449840546,
+      "total": 0.05495072156190872
+    },
+    {
+      "N": 16,
+      "seeded": [
+        "stone",
+        "garden",
+        "engine",
+        "bird",
+        "forest",
+        "bread",
+        "tree",
+        "copper",
+        "star",
+        "fire",
+        "harbor",
+        "ocean",
+        "glass",
+        "mountain",
+        "cloud",
+        "door"
+      ],
+      "S": 0.00011855317279696465,
+      "seeded_mean": 0.006433497648686171,
+      "unseeded_mean": 0.006314944475889206,
+      "total": 0.0018968535587191582
+    }
+  ]
+}

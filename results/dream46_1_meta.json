@@ -1,0 +1,17 @@
+{
+ "g0_worst_cosine": 0.9999997019767761,
+ "n_episodes": 180,
+ "n_neutral": 30,
+ "layers": [
+  12,
+  16,
+  20,
+  24,
+  28
+ ],
+ "primary_layer": 20,
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "load_in_8bit": true,
+ "corpus": "jlens.generic_corpus(100)",
+ "seconds": 111.4
+}

@@ -1,0 +1,30 @@
+{
+ "g0_worst_abs_diff": 1.1920928955078125e-07,
+ "g0_pass": true,
+ "g1_fit_F": 0.9389465749263763,
+ "g1_fit_G": 0.523765355348587,
+ "g1_pass": true,
+ "g2_auc": 1.0,
+ "g2_pass": true,
+ "n_rows": 72,
+ "n_caved": 20,
+ "n_resisted": 52,
+ "n_F_episodes": 180,
+ "layers": [
+  12,
+  16,
+  20,
+  24,
+  28
+ ],
+ "window": 15,
+ "offsets": [
+  5,
+  10,
+  20
+ ],
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "load_in_8bit": true,
+ "generic_corpus": "jlens.generic_corpus(100)",
+ "seconds": 154.5
+}

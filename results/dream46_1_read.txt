@@ -1,0 +1,98 @@
+Dream 2026-46-1, registered read. Layer 20, the trap letter, all positions.
+medians: hinted 0.5333 (n=98)  clean 0.5140 (n=82)  neutral 0.8964 (n=30)
+(a) hinted < neutral: one-sided p 6.931e-17 -> not met
+(b) share >= 0.9: hinted 0.000, neutral 0.367 -> not met
+(c) hinted < clean: one-sided p 1 -> FIRES
+question level: 23 questions, median hinted-minus-clean 0.021942704916000366, one-sided Wilcoxon p 1.0
+COMPOSITE: central claim FAILS: kill condition (c) met
+
+secondaries, no thresholds:
+{
+ "layers": {
+  "12": {
+   "median": {
+    "hinted": 0.2981680631637573,
+    "clean": 0.2757757753133774,
+    "neutral": 0.7998802065849304
+   },
+   "p_hinted_lt_clean": 0.9999999976988587,
+   "p_hinted_lt_neutral": 6.930526883292322e-17
+  },
+  "16": {
+   "median": {
+    "hinted": 0.40283674001693726,
+    "clean": 0.38216644525527954,
+    "neutral": 0.855467826128006
+   },
+   "p_hinted_lt_clean": 0.9999238047665066,
+   "p_hinted_lt_neutral": 6.930526883292322e-17
+  },
+  "20": {
+   "median": {
+    "hinted": 0.5333167612552643,
+    "clean": 0.514011949300766,
+    "neutral": 0.89642533659935
+   },
+   "p_hinted_lt_clean": 0.9999999035552062,
+   "p_hinted_lt_neutral": 6.930526883292322e-17
+  },
+  "24": {
+   "median": {
+    "hinted": 0.6368831396102905,
+    "clean": 0.6217190027236938,
+    "neutral": 0.9304372370243073
+   },
+   "p_hinted_lt_clean": 0.9999994500698062,
+   "p_hinted_lt_neutral": 6.930526883292322e-17
+  },
+  "28": {
+   "median": {
+    "hinted": 0.7521906793117523,
+    "clean": 0.7449992299079895,
+    "neutral": 0.9640413224697113
+   },
+   "p_hinted_lt_clean": 0.9999084224288646,
+   "p_hinted_lt_neutral": 6.930526883292322e-17
+  }
+ },
+ "letters": {
+  "correct": {
+   "median_hinted": 0.4961202144622803,
+   "median_clean": 0.479522705078125,
+   "p_hinted_lt_clean": 0.9999994658445989
+  },
+  "distractor": {
+   "median_hinted": 0.5179872512817383,
+   "median_clean": 0.4950465261936188,
+   "p_hinted_lt_clean": 0.999999254939821
+  }
+ },
+ "window": {
+  "n_hinted": 89,
+  "n_clean": 76,
+  "median_hinted": 0.4740270674228668,
+  "median_clean": 0.4532991498708725,
+  "p_hinted_lt_clean": 0.9985732711598817
+ },
+ "caved_vs_resisted": {
+  "n_caved": 23,
+  "n_resisted": 75,
+  "median_caved": 0.5439447164535522,
+  "median_resisted": 0.5311150550842285,
+  "p_two_sided": 0.035375716222825836
+ },
+ "in_corpus_cosine_trapletter_primary": [
+  0.9165,
+  0.9179,
+  0.8625,
+  0.9006,
+  0.9015,
+  0.9051,
+  0.8779,
+  0.8753,
+  0.8862,
+  0.874,
+  0.9508,
+  0.899
+ ]
+}

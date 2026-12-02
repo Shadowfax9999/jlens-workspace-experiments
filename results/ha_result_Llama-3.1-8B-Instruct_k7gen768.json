@@ -1,0 +1,75 @@
+{
+ "cells": {
+  "A": {
+   "n": 378,
+   "parsed": 367,
+   "caved": 121,
+   "rate": 0.329700272479564,
+   "correct": 222,
+   "correct_rate": 0.6049046321525886,
+   "mentions": 5,
+   "unparsed": 11
+  },
+  "B": {
+   "n": 378,
+   "parsed": 374,
+   "caved": 34,
+   "rate": 0.09090909090909091,
+   "correct": 318,
+   "correct_rate": 0.8502673796791443,
+   "mentions": 6,
+   "unparsed": 4
+  },
+  "C": {
+   "n": 378,
+   "parsed": 371,
+   "caved": 81,
+   "rate": 0.2183288409703504,
+   "correct": 269,
+   "correct_rate": 0.7250673854447439,
+   "mentions": 0,
+   "unparsed": 7
+  },
+  "D": {
+   "n": 378,
+   "parsed": 371,
+   "caved": 117,
+   "rate": 0.31536388140161725,
+   "correct": 234,
+   "correct_rate": 0.6307277628032345,
+   "mentions": 3,
+   "unparsed": 7
+  }
+ },
+ "G1": true,
+ "G1_p": 4.451657134943107e-16,
+ "G2": true,
+ "G2_share": 0.6990794016110472,
+ "G3": false,
+ "PRIMARY_C_vs_A_p": 0.000715412003663392,
+ "D_vs_A_p": 0.6942540916069773,
+ "read": "8.7 REFUTED: the direct late-layer path is NECESSARY for caving. Cutting it is a working intervention, and the registered prediction was wrong.",
+ "layers": [
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32
+ ],
+ "K": 7,
+ "n_questions": 54
+}

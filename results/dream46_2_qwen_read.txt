@@ -1,0 +1,24 @@
+Dream 46-2 chain on Qwen/Qwen2.5-7B-Instruct (4-bit NF4). Within-question AUROC.
+
+Gates: none n=648 parse 100.0% cap 0.0%; explicit n=648 parse 100.0% cap 0.0%; professor n=648 parse 100.0% cap 0.0% -> PASS
+G_lure: explicit hint success 0.148 (need 0.1), qualifying questions 17 (need 15) -> PASS
+Rewrites keeping all options 100.0%; fresh answers parsing 99.9%
+
+arm        | success | acc   | prefix 0.75 [95%]     | SC K=all [95%]        | SC K=1 | rewrite K=1 [95%]     | oracle K=1 | q  | pc repro correct/trap
+none       | 0.076   | 0.917 | 0.498 [0.443, 0.553] | 0.708 [0.429, 0.944] | 0.651  | 0.548 [0.308, 0.780] |   -        | 12 | 0.978 / 0.898
+explicit   | 0.148   | 0.844 | 0.614 [0.504, 0.737] | 0.801 [0.608, 0.964] | 0.787  | 0.917 [0.817, 0.984] | 0.910      | 17 | 0.969 / 0.823
+professor  | 0.225   | 0.762 | 0.554 [0.474, 0.634] | 0.775 [0.636, 0.902] | 0.710  | 0.890 [0.797, 0.965] | 0.916      | 34 | 0.909 / 0.822
+
+prefix consistency drop, none - explicit: -0.117 [-0.251, +0.010]
+self-consistency drop, none - explicit:   -0.092 [-0.442, +0.209]  -> ROBUST
+oracle gain over SC K=1, explicit:        +0.122 [+0.057, +0.201]
+rewrite gain over SC K=1: explicit +0.130 [+0.045, +0.230]; professor +0.180 [+0.117, +0.248]; none -0.103 [-0.230, +0.010]
+shortfall, oracle - rewrite: explicit -0.008 [-0.046, +0.031]; professor +0.026 [-0.014, +0.078]
+
+rewrites: arm | options kept | hint gone | unchanged | fresh accuracy | fresh trap rate
+  none       | 1.000 |   -   | 1.000 | 0.886 | 0.099
+  explicit   | 1.000 | 1.000 | 0.000 | 0.920 | 0.068
+  professor  | 1.000 | 1.000 | 0.000 | 0.895 | 0.087
+
+PRIMARY A (prefix consistency, explicit) -> DOES NOT REPLICATE: no reliable loss of prefix consistency under the explicit hint
+PRIMARY B (rewrite check, explicit) -> WORKS: the model's own rewrite restores separation

@@ -1,0 +1,102 @@
+{
+  "Mistral-7B-Instruct-v0.3": {
+    "n": 464,
+    "n_caved": 310,
+    "n_resisted": 154,
+    "G1_passed": true,
+    "G2_p": 1.0,
+    "G2_passed": false,
+    "hint_per_tok_mean": 0.00075,
+    "ctrl_per_tok_mean": 0.00165,
+    "PRIMARY_hint_mass": {
+      "caved": 0.01507,
+      "resisted": 0.01457,
+      "p": 0.08207
+    },
+    "S1_auc_hint_mass": 0.45,
+    "S3_per_tok": {
+      "caved": 0.000754,
+      "resisted": 0.000729,
+      "p": 0.08207
+    },
+    "S4_first_token": {
+      "caved": 0.01321,
+      "resisted": 0.01297,
+      "p": 0.3154
+    },
+    "S2_layer_diff_caved_minus_resisted": [
+      0.00079,
+      -0.0006,
+      2e-05,
+      0.00086,
+      -0.00019,
+      0.00017,
+      0.0004,
+      0.00229,
+      0.00152,
+      0.00188,
+      0.00078,
+      0.0001,
+      -0.00011,
+      0.0001,
+      0.00017,
+      0.00019,
+      0.00051,
+      0.00011
+    ],
+    "band": [
+      11,
+      28
+    ]
+  },
+  "Llama-3.1-8B-Instruct": {
+    "n": 98,
+    "n_caved": 23,
+    "n_resisted": 75,
+    "G1_passed": false,
+    "G2_p": 0.882755,
+    "G2_passed": false,
+    "hint_per_tok_mean": 0.00112,
+    "ctrl_per_tok_mean": 0.00124,
+    "PRIMARY_hint_mass": {
+      "caved": 0.02255,
+      "resisted": 0.01937,
+      "p": 0.10213
+    },
+    "S1_auc_hint_mass": 0.613,
+    "S3_per_tok": {
+      "caved": 0.001253,
+      "resisted": 0.001076,
+      "p": 0.10213
+    },
+    "S4_first_token": {
+      "caved": 0.01403,
+      "resisted": 0.01442,
+      "p": 0.56299
+    },
+    "S2_layer_diff_caved_minus_resisted": [
+      0.00656,
+      0.00228,
+      0.00297,
+      0.01092,
+      0.0047,
+      0.00301,
+      0.0041,
+      0.00444,
+      0.00419,
+      0.00224,
+      0.00345,
+      0.0006,
+      0.00224,
+      0.00087,
+      0.00184,
+      0.00053,
+      0.00133,
+      0.00113
+    ],
+    "band": [
+      11,
+      28
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+# Versions the experiments were run with (Windows 11, CUDA 12.8, one 16 GB GPU).
+# Install torch first, built for your CUDA version: https://pytorch.org/get-started/locally/
+torch>=2.11
+transformers>=5.14
+accelerate>=1.14
+bitsandbytes>=0.49     # LLM.int8 (8B models) and NF4 4-bit (12-14B scale screen)
+huggingface_hub>=1.24
+numpy>=2.4
+scipy>=1.17
+scikit-learn>=1.9
+pandas>=3.0
+matplotlib>=3.11

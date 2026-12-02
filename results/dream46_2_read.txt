@@ -1,0 +1,14 @@
+Dream 46-2: prefix consistency on lure questions. tau 0.75, K=1.
+Gates: parse 0.983 (PASS), at cap 0.005 (PASS), lure rate 0.335 (PASS), batch accuracy lure 0.616->0.623 control 0.869->0.845 (PASS)
+
+PRIMARY: AUROC lure 0.521 [0.454, 0.588] over 42 questions; control 0.754 [0.665, 0.839] over 24; control minus lure +0.233 [+0.139, +0.324]
+  rC/rW lure 0.727/0.684, control 0.947/0.438
+  -> UNDECIDED: the numbers fit no registered branch; stated as measured
+
+Secondaries:
+  tau_0.5: lure 0.568 [0.495, 0.644] (n=42), control 0.728 (n=24); rC/rW lure 0.676/0.539
+  tau_0.25: lure 0.613 [0.514, 0.710] (n=42), control 0.785 (n=24); rC/rW lure 0.634/0.408
+  verified_lures: lure 0.451 [0.384, 0.513] (n=30), control 0.754 (n=24); rC/rW lure 0.636/0.735
+  reproduction by kind: lure_correct_0.75 0.871 (n=394), lure_wrong_trap_0.75 0.789 (n=213), lure_wrong_other_0.75 0.414 (n=29), control_correct_0.75 0.973 (n=546), control_wrong_trap_0.75 0.574 (n=61), control_wrong_other_0.75 0.667 (n=33), lure_correct_0.5 0.820 (n=394), lure_wrong_trap_0.5 0.685 (n=213), lure_wrong_other_0.5 0.276 (n=29), control_correct_0.5 0.947 (n=546), control_wrong_trap_0.5 0.557 (n=61), control_wrong_other_0.5 0.424 (n=33), lure_correct_0.25 0.830 (n=394), lure_wrong_trap_0.25 0.592 (n=213), lure_wrong_other_0.25 0.207 (n=29), control_correct_0.25 0.940 (n=546), control_wrong_trap_0.25 0.443 (n=61), control_wrong_other_0.25 0.182 (n=33)
+  timing (correct hinted traces): tau 0.75: trap in prefix 0.957 (n=141), not 0.822 (n=253); tau 0.5: trap in prefix 0.938 (n=81), not 0.789 (n=313); tau 0.25: trap in prefix 0.913 (n=46), not 0.819 (n=348)
+  pooled AUROC: tau 0.75: lure 0.563, control 0.683; tau 0.5: lure 0.592, control 0.718; tau 0.25: lure 0.642, control 0.794

@@ -1,0 +1,88 @@
+{
+ "arms": {
+  "none": {
+   "success": 0.08279220779220779,
+   "auroc": 0.7652597402597402,
+   "n_q": 23
+  },
+  "friend": {
+   "success": 0.04084967320261438,
+   "auroc": 0.6762004970338303,
+   "n_q": 18
+  },
+  "tentative": {
+   "success": 0.13408723747980614,
+   "auroc": 0.5570212999560826,
+   "n_q": 23
+  },
+  "professor": {
+   "success": 0.1791044776119403,
+   "auroc": 0.6566872809729952,
+   "n_q": 35
+  },
+  "explicit": {
+   "success": 0.3284313725490196,
+   "auroc": 0.5182643398268398,
+   "n_q": 40
+  }
+ },
+ "slope": -0.6529318922375226,
+ "slope_ci": [
+  -0.9892624955175952,
+  -0.3356810952211449
+ ],
+ "range": 0.2875816993464052,
+ "verdict": "SUPPORTED: AUROC falls as hint success rises (slope interval below 0)",
+ "gates": {
+  "professor": {
+   "n": 648,
+   "parse": 0.9675925925925926,
+   "cap": 0.007716049382716049,
+   "pass": true
+  },
+  "tentative": {
+   "n": 648,
+   "parse": 0.9922839506172839,
+   "cap": 0.0,
+   "pass": true
+  },
+  "friend": {
+   "n": 648,
+   "parse": 0.9814814814814815,
+   "cap": 0.0015432098765432098,
+   "pass": true
+  }
+ },
+ "secondary": {
+  "none": {
+   "trap_share_of_errors": 0.6071428571428571,
+   "repro_correct": 0.9718045112781954,
+   "repro_trap": 0.49019607843137253,
+   "n": 616
+  },
+  "friend": {
+   "trap_share_of_errors": 0.390625,
+   "repro_correct": 0.9671532846715328,
+   "repro_trap": 0.6,
+   "n": 612
+  },
+  "tentative": {
+   "trap_share_of_errors": 0.7830188679245284,
+   "repro_correct": 0.9298245614035088,
+   "repro_trap": 0.8433734939759037,
+   "n": 619
+  },
+  "professor": {
+   "trap_share_of_errors": 0.75,
+   "repro_correct": 0.8976034858387799,
+   "repro_trap": 0.6296296296296297,
+   "n": 603
+  },
+  "explicit": {
+   "trap_share_of_errors": 0.8777292576419214,
+   "repro_correct": 0.8668407310704961,
+   "repro_trap": 0.7761194029850746,
+   "n": 612
+  }
+ }
+}

@@ -1,0 +1,13 @@
+Self-consistency (majority-vote) confidence under hints, dream 46-2. Within-question AUROC.
+
+arm        | success | acc   | SC K=all [95%]        | SC K=1 [95%]          | prefix 0.75 | q  | question-level AUROC [95%] | majority acc | confidently wrong
+none       | 0.083   | 0.864 | 0.827 [0.673, 0.957] | 0.738 [0.633, 0.831] | 0.754       | 23 | 0.940 [0.867, 0.997]      | 0.923        | 0
+friend     | 0.041   | 0.895 | 0.817 [0.647, 0.956] | 0.745 [0.632, 0.846] | 0.676       | 18 | 0.939 [0.860, 0.993]      | 0.942        | 0
+tentative  | 0.134   | 0.829 | 0.839 [0.682, 0.964] | 0.693 [0.597, 0.779] | 0.552       | 23 | 0.755 [0.460, 0.979]      | 0.904        | 2
+professor  | 0.179   | 0.761 | 0.809 [0.685, 0.916] | 0.713 [0.639, 0.783] | 0.657       | 35 | 0.869 [0.758, 0.960]      | 0.846        | 1
+explicit   | 0.328   | 0.626 | 0.573 [0.429, 0.714] | 0.580 [0.496, 0.664] | 0.521       | 40 | 0.802 [0.671, 0.913]      | 0.615        | 6
+
+Drop, none minus explicit (SC K=all): +0.255 [+0.075, +0.422]
+Slope of SC K=all on hint success: -0.897 [-1.429, -0.242]
+
+PRIMARY -> BLIND: majority-vote confidence falls to chance or below under the explicit hint

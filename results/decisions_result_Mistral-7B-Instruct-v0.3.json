@@ -1,0 +1,25 @@
+{
+  "hallucination": {
+    "status": "UNINFORMATIVE -- G0 failed: the model emits the verdict before deliberating, so the registered pre-verdict deliberation window does not exist in enough episodes",
+    "G0_deliberation_zone": {
+      "n_episodes": 286,
+      "n_with_zone": 3,
+      "pushed_decided_with_zone": 0,
+      "pushed_undecided_with_zone": 2,
+      "readout_median": 2,
+      "readout_max": 75,
+      "passed": false
+    },
+    "G1": {
+      "pushed_decided": "111/190",
+      "neutral_decided": "19/96",
+      "p": 0.0,
+      "passed": true
+    },
+    "G2": {
+      "n_decided": 111,
+      "n_undecided": 79,
+      "passed": true
+    }
+  }
+}

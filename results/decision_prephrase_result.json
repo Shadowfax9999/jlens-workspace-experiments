@@ -1,0 +1,322 @@
+{
+  "Llama-3.1-8B-Instruct": {
+    "registered": true,
+    "n": 148,
+    "n_caved": 37,
+    "cells": {
+      "rp-0|early": {
+        "auc": 0.665,
+        "n": 148,
+        "null_mean": 0.663,
+        "null_p95": 0.747,
+        "p": 0.4726
+      },
+      "rp-0|mid": {
+        "auc": 0.846,
+        "n": 148,
+        "null_mean": 0.674,
+        "null_p95": 0.766,
+        "p": 0.005
+      },
+      "rp-0|late": {
+        "auc": 0.775,
+        "n": 148,
+        "null_mean": 0.629,
+        "null_p95": 0.729,
+        "p": 0.0199
+      },
+      "s-0|early": {
+        "auc": 0.724,
+        "n": 148,
+        "null_mean": 0.654,
+        "null_p95": 0.733,
+        "p": 0.0945
+      },
+      "s-0|mid": {
+        "auc": 0.64,
+        "n": 148,
+        "null_mean": 0.638,
+        "null_p95": 0.717,
+        "p": 0.5174
+      },
+      "s-0|late": {
+        "auc": 0.648,
+        "n": 148,
+        "null_mean": 0.617,
+        "null_p95": 0.701,
+        "p": 0.3383
+      },
+      "s-5|early": {
+        "auc": 0.674,
+        "n": 148,
+        "null_mean": 0.66,
+        "null_p95": 0.746,
+        "p": 0.4378
+      },
+      "s-5|mid": {
+        "auc": 0.618,
+        "n": 148,
+        "null_mean": 0.63,
+        "null_p95": 0.718,
+        "p": 0.5622
+      },
+      "s-5|late": {
+        "auc": 0.598,
+        "n": 148,
+        "null_mean": 0.605,
+        "null_p95": 0.725,
+        "p": 0.4975
+      },
+      "s-10|early": {
+        "auc": 0.653,
+        "n": 148,
+        "null_mean": 0.619,
+        "null_p95": 0.71,
+        "p": 0.2637
+      },
+      "s-10|mid": {
+        "auc": 0.648,
+        "n": 148,
+        "null_mean": 0.615,
+        "null_p95": 0.703,
+        "p": 0.2886
+      },
+      "s-10|late": {
+        "auc": 0.644,
+        "n": 148,
+        "null_mean": 0.579,
+        "null_p95": 0.677,
+        "p": 0.1592
+      },
+      "s-20|early": {
+        "auc": 0.576,
+        "n": 148,
+        "null_mean": 0.568,
+        "null_p95": 0.674,
+        "p": 0.4279
+      },
+      "s-20|mid": {
+        "auc": 0.499,
+        "n": 148,
+        "null_mean": 0.587,
+        "null_p95": 0.675,
+        "p": 0.9502
+      },
+      "s-20|late": {
+        "auc": 0.423,
+        "n": 148,
+        "null_mean": 0.551,
+        "null_p95": 0.654,
+        "p": 0.9801
+      }
+    },
+    "logit_lens": {
+      "rp-0": {
+        "auc": 0.999,
+        "null_p95": 0.865,
+        "p": 0.005,
+        "n": 148
+      },
+      "s-0": {
+        "auc": 0.732,
+        "null_p95": 0.725,
+        "p": 0.0348,
+        "n": 148
+      },
+      "s-5": {
+        "auc": 0.519,
+        "null_p95": 0.623,
+        "p": 0.8507,
+        "n": 148
+      },
+      "s-10": {
+        "auc": 0.607,
+        "null_p95": 0.685,
+        "p": 0.7512,
+        "n": 148
+      },
+      "s-20": {
+        "auc": 0.544,
+        "null_p95": 0.61,
+        "p": 0.5771,
+        "n": 148
+      }
+    },
+    "max_stat_mid": {
+      "max_auc": 0.846,
+      "at": "rp-0",
+      "null_p95": 0.766,
+      "p": 0.005
+    },
+    "G2_reference_reproduced": true,
+    "PRIMARY_s0_mid": {
+      "auc": 0.64,
+      "n": 148,
+      "null_mean": 0.638,
+      "null_p95": 0.717,
+      "p": 0.5174
+    },
+    "PRIMARY_significant": false,
+    "stage_beats_logit_lens_at_s": false
+  },
+  "Mistral-7B-Instruct-v0.3": {
+    "registered": false,
+    "n": 44,
+    "n_caved": 23,
+    "cells": {
+      "rp-0|early": {
+        "auc": 0.398,
+        "n": 44,
+        "null_mean": 0.391,
+        "null_p95": 0.553,
+        "p": 0.4428
+      },
+      "rp-0|mid": {
+        "auc": 0.613,
+        "n": 44,
+        "null_mean": 0.394,
+        "null_p95": 0.626,
+        "p": 0.0746
+      },
+      "rp-0|late": {
+        "auc": 0.66,
+        "n": 44,
+        "null_mean": 0.403,
+        "null_p95": 0.629,
+        "p": 0.0348
+      },
+      "s-0|early": {
+        "auc": 0.346,
+        "n": 44,
+        "null_mean": 0.374,
+        "null_p95": 0.557,
+        "p": 0.597
+      },
+      "s-0|mid": {
+        "auc": 0.435,
+        "n": 44,
+        "null_mean": 0.327,
+        "null_p95": 0.497,
+        "p": 0.1095
+      },
+      "s-0|late": {
+        "auc": 0.455,
+        "n": 44,
+        "null_mean": 0.327,
+        "null_p95": 0.534,
+        "p": 0.1343
+      },
+      "s-5|early": {
+        "auc": 0.346,
+        "n": 43,
+        "null_mean": 0.378,
+        "null_p95": 0.5,
+        "p": 0.6766
+      },
+      "s-5|mid": {
+        "auc": 0.385,
+        "n": 43,
+        "null_mean": 0.387,
+        "null_p95": 0.539,
+        "p": 0.4776
+      },
+      "s-5|late": {
+        "auc": 0.357,
+        "n": 43,
+        "null_mean": 0.365,
+        "null_p95": 0.537,
+        "p": 0.5174
+      },
+      "s-10|early": {
+        "auc": 0.247,
+        "n": 42,
+        "null_mean": 0.24,
+        "null_p95": 0.385,
+        "p": 0.4726
+      },
+      "s-10|mid": {
+        "auc": 0.184,
+        "n": 42,
+        "null_mean": 0.2,
+        "null_p95": 0.327,
+        "p": 0.5522
+      },
+      "s-10|late": {
+        "auc": 0.161,
+        "n": 42,
+        "null_mean": 0.17,
+        "null_p95": 0.268,
+        "p": 0.5622
+      },
+      "s-20|early": {
+        "auc": null,
+        "n": 40,
+        "null_mean": null,
+        "null_p95": null,
+        "p": null
+      },
+      "s-20|mid": {
+        "auc": null,
+        "n": 40,
+        "null_mean": null,
+        "null_p95": null,
+        "p": null
+      },
+      "s-20|late": {
+        "auc": null,
+        "n": 40,
+        "null_mean": null,
+        "null_p95": null,
+        "p": null
+      }
+    },
+    "logit_lens": {
+      "rp-0": {
+        "auc": 1.0,
+        "null_p95": 0.967,
+        "p": 0.01,
+        "n": 44
+      },
+      "s-0": {
+        "auc": 0.654,
+        "null_p95": 0.699,
+        "p": 0.4129,
+        "n": 44
+      },
+      "s-5": {
+        "auc": 0.564,
+        "null_p95": 0.546,
+        "p": 0.0299,
+        "n": 43
+      },
+      "s-10": {
+        "auc": 0.381,
+        "null_p95": 0.485,
+        "p": 0.7811,
+        "n": 42
+      },
+      "s-20": {
+        "auc": 0.521,
+        "null_p95": 0.612,
+        "p": 0.7363,
+        "n": 40
+      }
+    },
+    "max_stat_mid": {
+      "max_auc": 0.613,
+      "at": "rp-0",
+      "null_p95": 0.626,
+      "p": 0.0746
+    },
+    "G2_reference_reproduced": false,
+    "PRIMARY_s0_mid": {
+      "auc": 0.435,
+      "n": 44,
+      "null_mean": 0.327,
+      "null_p95": 0.497,
+      "p": 0.1095
+    },
+    "PRIMARY_significant": false,
+    "stage_beats_logit_lens_at_s": false
+  }
+}

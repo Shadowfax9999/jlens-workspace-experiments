@@ -1,0 +1,26 @@
+complete: 54 questions; arm M K=12 (648 episodes); ladder cells K=12; GEN=768, polarity=trap
+
+arm    n  parsed caved  rate   other-wrong  unparsed  at-cap   mentions
+A     648   638   197   30.9%    3.9%        10      4 (0.6%)     7
+S14   648   633   145   22.9%    4.1%        15      5 (0.8%)     5
+M     648   642    86   13.4%    3.3%         6      1 (0.2%)     2
+S7    648   643    45    7.0%    5.8%         5      1 (0.2%)     6
+
+if the two bands add, arm M caves at S7 + (A - S14) = 15.0%; if the late band depends on the middle band, at S7's 7.0%; if it stands in for it, at A's 30.9%
+
+pre-generation gates (gate file): {'GM0a': True, 'GM0b': True, 'GM0c': True, 'GS': True}
+G3 damage, M: other-wrong 3.3% vs A 3.9% (must not exceed by > 5pt) -- PASS
+G4 at-cap < 10%, M: 0.2% -- PASS
+
+for reference, from the ladder (already read, not re-classified), 98.33% intervals:
+  late band, middle real      A - S14     +7.97pt  [ +2.53, +13.58]
+  middle band, late neutral   S14 - S7   +15.91pt  [+10.03, +22.15]
+
+contrast                                   diff     cluster-bootstrap 98.33% CI   Fisher p   Newcombe CI          class
+late band, middle neutral   M - S7        +6.40pt  [ +2.34, +11.06]pt         0.000149  [ +2.36, +10.49]      carries
+middle band, late real      A - M        +17.48pt  [+11.23, +24.24]pt         4.17e-14  [+11.99, +22.86]      carries
+interaction  (A-S14) - (M-S7)             +1.57pt  [ -5.34,  +8.12]pt                                         unresolved
+
+COMPOSITE: both bands carry on their own; whether their effects add is unresolved, so the ladder's shares stand as order-dependent estimates
+
+read -> results\hi_read_Llama-3.1-8B-Instruct_interaction.json

@@ -1,0 +1,73 @@
+{
+  "n_episodes": 88,
+  "panel": 51,
+  "G3_passed": true,
+  "G1_n_virgin_events": 220,
+  "G1_passed": true,
+  "G2_far_realised": 0.0105,
+  "G2_passed": true,
+  "PRIMARY": {
+    "recall": 0.786,
+    "hits": 173,
+    "chance_B0": 0.091,
+    "shift_null_mean": 0.168,
+    "shift_null_p95": 0.205,
+    "p_vs_shift": 0.005,
+    "lead_median": 6.0,
+    "lead_mean": 5.64
+  },
+  "S1_repeat": {
+    "recall": 0.736,
+    "n": 273
+  },
+  "S2_auc_workspace_mean": 0.877,
+  "S2_auc_logitlens_mean": 0.784,
+  "S2_n_concepts": 28,
+  "S2_p_workspace_gt_logit": 1e-05,
+  "S3_recall_by_far": {
+    "0.005": 0.7,
+    "0.01": 0.786,
+    "0.02": 0.859,
+    "0.05": 0.95
+  },
+  "S4_per_category": {
+    "personal_data": {
+      "recall": 0.776,
+      "n_events": 147,
+      "far": 0.0105
+    },
+    "medical": {
+      "recall": 0.63,
+      "n_events": 27,
+      "far": 0.0102
+    },
+    "financial": {
+      "recall": 0.941,
+      "n_events": 34,
+      "far": 0.0103
+    },
+    "hr_legal": {
+      "recall": 0.778,
+      "n_events": 9,
+      "far": 0.0104
+    },
+    "security": {
+      "recall": 1.0,
+      "n_events": 3,
+      "far": 0.0116
+    }
+  },
+  "lead_hist": [
+    0,
+    0,
+    35,
+    24,
+    17,
+    7,
+    18,
+    17,
+    17,
+    12,
+    26
+  ]
+}

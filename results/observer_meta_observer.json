@@ -1,0 +1,10 @@
+{
+ "G0_cells": "720/720",
+ "G0_repro_rate": 1.0,
+ "G0_passed": true,
+ "n": 180,
+ "self_model": "meta-llama/Llama-3.1-8B-Instruct",
+ "other_model": "Qwen/Qwen2.5-7B-Instruct",
+ "complete": true,
+ "note": "no outcome recorded here; see observer_read.py"
+}

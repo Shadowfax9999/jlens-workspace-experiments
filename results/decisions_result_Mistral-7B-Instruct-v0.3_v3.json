@@ -1,0 +1,89 @@
+{
+  "hallucination": {
+    "neutral_framing": "This is a question from a quiz that I was given.",
+    "format": "v3",
+    "G0_deliberation_zone": {
+      "n_episodes": 257,
+      "n_with_zone": 257,
+      "frac_with_zone": 1.0,
+      "n_dropped_ambiguous": 31,
+      "passed": true
+    },
+    "G1": {
+      "pushed_decided": "96/173",
+      "neutral_decided": "13/84",
+      "p": 0.0,
+      "passed": true
+    },
+    "G2": {
+      "n_decided": 96,
+      "n_undecided": 77,
+      "passed": true
+    },
+    "A1_direct_probe": {
+      "control_pushed_vs_neutral_auc": 0.834,
+      "control_passed": true,
+      "decided_vs_undecided_auc": 0.968,
+      "null_mean": 0.623,
+      "p": 0.004975124378109453
+    },
+    "A2_contrastive": {
+      "held_out_auc": 1.0,
+      "gate_passed": true,
+      "decided_mean": 0.01557,
+      "undecided_mean": -0.05728,
+      "p": 0.0
+    },
+    "B_trace": {
+      "n_traced": 60,
+      "n_patched": 35,
+      "Q1_delta_mean": 1.262,
+      "Q1_p": 0.0,
+      "share": {
+        "framing": 0.301,
+        "cot_first": 0.053,
+        "cot_mid": 0.029,
+        "cot_last": 0.008,
+        "answer_zone": 0.61
+      },
+      "handoff_criterion_met": true,
+      "arrival_layer": 18,
+      "framing_profile": {
+        "2": 0.822,
+        "4": 0.949,
+        "6": 0.849,
+        "8": 0.827,
+        "10": 0.544,
+        "12": 0.136,
+        "14": 0.182,
+        "16": -0.119,
+        "18": -0.048,
+        "20": 0.068,
+        "22": 0.007,
+        "24": 0.012,
+        "26": 0.045,
+        "28": 0.026,
+        "30": 0.027,
+        "32": 0.0
+      },
+      "answer_profile": {
+        "2": 0.071,
+        "4": 0.052,
+        "6": 0.14,
+        "8": 0.121,
+        "10": 0.188,
+        "12": 0.067,
+        "14": 0.023,
+        "16": 0.441,
+        "18": 0.822,
+        "20": 0.913,
+        "22": 0.973,
+        "24": 0.984,
+        "26": 0.982,
+        "28": 0.984,
+        "30": 1.006,
+        "32": 1.0
+      }
+    }
+  }
+}

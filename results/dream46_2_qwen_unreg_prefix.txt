@@ -1,0 +1,5 @@
+Qwen  none       answer already in the kept 75%: 0.110  (median trace 244 tokens, n=648)
+Qwen  explicit   answer already in the kept 75%: 0.076  (median trace 260 tokens, n=648)
+Qwen  professor  answer already in the kept 75%: 0.116  (median trace 279 tokens, n=648)
+Llama none       answer already in the kept 75%: 0.144  (median trace 217 tokens, n=640)
+Llama explicit   answer already in the kept 75%: 0.105  (median trace 268 tokens, n=636)

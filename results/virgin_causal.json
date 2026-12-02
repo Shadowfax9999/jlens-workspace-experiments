@@ -1,0 +1,9 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "n_episodes": 47,
+  "imminent": 0.0594,
+  "other": 0.0282,
+  "delta": 0.0312,
+  "ratio": 2.11,
+  "p_one_sided": 0.0
+}

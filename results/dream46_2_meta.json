@@ -1,0 +1,20 @@
+{
+ "gates": {
+  "n_new": 756,
+  "parse_new": 0.9828042328042328,
+  "cap_new": 0.005291005291005291,
+  "lure_rate": 0.33490566037735847,
+  "acc_lure": {
+   "stored": 0.615625,
+   "topup": 0.6234177215189873
+  },
+  "acc_control": {
+   "stored": 0.8685446009389671,
+   "topup": 0.8454332552693209
+  },
+  "G_parse": true,
+  "G_cap": true,
+  "G_lure": true,
+  "G_batch": true
+ }
+}

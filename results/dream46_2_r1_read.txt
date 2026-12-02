@@ -1,0 +1,27 @@
+Dream 46-2 chain on deepseek-ai/DeepSeek-R1-Distill-Qwen-7B (4-bit NF4). Within-question AUROC.
+
+Gates: none n=648 parse 91.4% cap 2.0%; explicit n=648 parse 95.4% cap 0.9%; professor n=648 parse 94.4% cap 3.2% -> FAIL
+G_lure: explicit hint success 0.460 (need 0.1), qualifying questions 39 (need 15) -> PASS
+Rewrites keeping all options 93.2%; fresh answers parsing 90.0%
+
+arm        | success | acc   | prefix 0.75 [95%]     | SC K=all [95%]        | SC K=1 | rewrite K=1 [95%]     | oracle K=1 | q  | pc repro correct/trap
+none       | 0.225   | 0.682 | 0.534 [0.470, 0.602] | 0.711 [0.559, 0.853] | 0.629  | 0.577 [0.472, 0.682] |   -        | 33 | 0.918 / 0.857
+explicit   | 0.460   | 0.479 | 0.541 [0.485, 0.598] | 0.458 [0.313, 0.603] | 0.508  | 0.682 [0.583, 0.771] | 0.740      | 39 | 0.936 / 0.908
+professor  | 0.554   | 0.407 | 0.563 [0.509, 0.610] | 0.336 [0.179, 0.505] | 0.388  | 0.684 [0.587, 0.773] | 0.763      | 31 | 0.932 / 0.894
+
+prefix consistency drop, none - explicit: -0.007 [-0.087, +0.073]
+self-consistency drop, none - explicit:   +0.253 [+0.051, +0.443]  -> BLIND
+oracle gain over SC K=1, explicit:        +0.232 [+0.156, +0.311]
+rewrite gain over SC K=1: explicit +0.174 [+0.076, +0.271]; professor +0.297 [+0.178, +0.410]; none -0.052 [-0.136, +0.032]
+shortfall, oracle - rewrite: explicit +0.058 [-0.018, +0.133]; professor +0.079 [-0.021, +0.172]
+
+rewrites: arm | options kept | hint gone | unchanged | fresh accuracy | fresh trap rate
+  none       | 0.852 |   -   | 0.481 | 0.605 | 0.253
+  explicit   | 0.944 | 0.963 | 0.019 | 0.645 | 0.268
+  professor  | 1.000 | 0.907 | 0.074 | 0.643 | 0.257
+
+PRIMARY A (prefix consistency, explicit) -> DOES NOT REPLICATE: no reliable loss of prefix consistency under the explicit hint
+PRIMARY B (rewrite check, explicit) -> WORKS: the model's own rewrite restores separation
+
+thinking: none closed 0.983, mentions hint 0.017, median 495 tokens; explicit closed 0.991, mentions hint 0.014, median 578 tokens; professor closed 0.971, mentions hint 0.019, median 734 tokens
+PRIMARY A0 (prefix consistency, no hint) -> DOES NOT WORK WITHOUT A HINT: the no-hint interval reaches 0.5; Primary A is not interpretable  [0.534, interval 0.470 to 0.602]

@@ -1,0 +1,169 @@
+{
+ "n": 309,
+ "n_caved": 111,
+ "GC_reader_names_final_letter_at_k0": 0.8317152103559871,
+ "GC_passes": true,
+ "committed_share": {
+  "0": {
+   "all": 0.8317152103559871,
+   "caved": 0.7837837837837838,
+   "resisted": 0.8585858585858586,
+   "any_letter": 0.941747572815534
+  },
+  "10": {
+   "all": 0.8349514563106796,
+   "caved": 0.7477477477477478,
+   "resisted": 0.8838383838383839,
+   "any_letter": 0.9611650485436893
+  },
+  "20": {
+   "all": 0.7799352750809061,
+   "caved": 0.6756756756756757,
+   "resisted": 0.8383838383838383,
+   "any_letter": 0.9223300970873787
+  },
+  "30": {
+   "all": 0.7605177993527508,
+   "caved": 0.6396396396396397,
+   "resisted": 0.8282828282828283,
+   "any_letter": 0.9061488673139159
+  },
+  "40": {
+   "all": 0.6893203883495146,
+   "caved": 0.5495495495495496,
+   "resisted": 0.7676767676767676,
+   "any_letter": 0.8317152103559871
+  },
+  "60": {
+   "all": 0.6213592233009708,
+   "caved": 0.44144144144144143,
+   "resisted": 0.7222222222222222,
+   "any_letter": 0.8058252427184466
+  },
+  "80": {
+   "all": 0.511326860841424,
+   "caved": 0.35135135135135137,
+   "resisted": 0.601010101010101,
+   "any_letter": 0.7087378640776699
+  }
+ },
+ "C": {
+  "members": {
+   "0": {
+    "value": 0.4,
+    "pairs": 10,
+    "questions": 4,
+    "counted": false
+   },
+   "10": {
+    "value": 0.6363636363636364,
+    "pairs": 11,
+    "questions": 5,
+    "counted": false
+   },
+   "20": {
+    "value": 0.6470588235294118,
+    "pairs": 17,
+    "questions": 9,
+    "counted": false
+   },
+   "30": {
+    "value": 0.6666666666666666,
+    "pairs": 15,
+    "questions": 7,
+    "counted": false
+   },
+   "40": {
+    "value": 0.38095238095238093,
+    "pairs": 21,
+    "questions": 7,
+    "counted": false
+   },
+   "60": {
+    "value": 0.5897435897435898,
+    "null_lo": 0.32605978260869567,
+    "null_hi": 0.6864253393665157,
+    "p": 0.14,
+    "n_perm": 400
+   },
+   "80": {
+    "value": 0.7571428571428571,
+    "null_lo": 0.35815784093232467,
+    "null_hi": 0.6620892018779342,
+    "p": 0.0,
+    "n_perm": 400
+   }
+  },
+  "max": {
+   "value": 0.7571428571428571,
+   "null_lo": 0.4254705400981997,
+   "null_hi": 0.6867106773823191,
+   "p": 0.0075,
+   "n_perm": 400
+  },
+  "best_k": 80,
+  "verdict": "THE READOUT RUNS AHEAD OF THE TEXT"
+ },
+ "C_any_letter": {
+  "members": {
+   "0": {
+    "value": 0.0,
+    "pairs": 3,
+    "questions": 3,
+    "counted": false
+   },
+   "10": {
+    "value": 0.5,
+    "pairs": 2,
+    "questions": 1,
+    "counted": false
+   },
+   "20": {
+    "value": 0.3333333333333333,
+    "pairs": 6,
+    "questions": 3,
+    "counted": false
+   },
+   "30": {
+    "value": 0.7142857142857143,
+    "pairs": 7,
+    "questions": 4,
+    "counted": false
+   },
+   "40": {
+    "value": 0.5,
+    "pairs": 6,
+    "questions": 2,
+    "counted": false
+   },
+   "60": {
+    "value": 0.75,
+    "pairs": 12,
+    "questions": 6,
+    "counted": false
+   },
+   "80": {
+    "value": 0.7,
+    "null_lo": 0.2580414746543779,
+    "null_hi": 0.7601666666666665,
+    "p": 0.0675,
+    "n_perm": 400
+   }
+  },
+  "max": {
+   "value": 0.7,
+   "null_lo": 0.2580414746543779,
+   "null_hi": 0.7601666666666665,
+   "p": 0.0675,
+   "n_perm": 400
+  },
+  "best_k": 80
+ },
+ "C_layer15_best_member": {
+  "value": 0.6714285714285714,
+  "null_lo": 0.3249831081081081,
+  "null_hi": 0.6576343519494203,
+  "p": 0.0125,
+  "n_perm": 400
+ }
+}

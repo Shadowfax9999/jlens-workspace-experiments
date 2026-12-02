@@ -1,0 +1,14 @@
+Qwen2.5-7B-Instruct, 8-bit against 4-bit (dream 46-2 replication).
+
+No-hint prefix consistency: 4-bit 0.498 (q=12); 8-bit 0.570 [0.418, 0.718] (q=12); 8-bit minus 4-bit +0.072 [-0.092, +0.233]
+No-hint reproduction, correct / wrong: 4-bit 0.978 / 0.889; 8-bit 0.988 / 0.815
+Hint success (none / explicit / professor): 4-bit 0.076 / 0.148 / 0.225; 8-bit 0.074 / 0.130 / 0.196
+
+Verdicts, 4-bit -> 8-bit:
+  primary_A: DOES NOT REPLICATE -> DOES NOT REPLICATE
+  primary_B: WORKS -> WORKS
+  self_consistency: ROBUST -> ROBUST
+  professor_removed_in_half: True -> True
+  agreeing: 4 of 4
+
+PRIMARY -> MODEL PROPERTY: at 8-bit, prefix consistency without a hint is still not distinguishable from chance

@@ -1,0 +1,49 @@
+{
+  "N_hinted_pooled": 464,
+  "n_caved": 310,
+  "n_resisted": 154,
+  "G1_minority": 154,
+  "G1_passed": true,
+  "G2_hinted_vs_clean_auc": 0.788,
+  "G2_passed": true,
+  "G3_new_follow_rate": "214/324",
+  "G3_p": 0.0,
+  "G3_passed": true,
+  "curve": {
+    "100": [
+      0.461,
+      0.124,
+      20
+    ],
+    "150": [
+      0.458,
+      0.109,
+      20
+    ],
+    "200": [
+      0.483,
+      0.082,
+      20
+    ],
+    "300": [
+      0.481,
+      0.093,
+      20
+    ],
+    "400": [
+      0.454,
+      0.067,
+      20
+    ],
+    "464": [
+      0.378,
+      0.0,
+      1
+    ]
+  },
+  "PRIMARY_full_auc": 0.378,
+  "null_mean": 0.312,
+  "null_p95": 0.391,
+  "PRIMARY_p": 0.0846,
+  "trend_spearman": -0.543
+}

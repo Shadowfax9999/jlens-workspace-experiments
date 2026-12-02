@@ -1,0 +1,255 @@
+{
+ "gates": {
+  "n_new": 756,
+  "parse_new": 0.9828042328042328,
+  "cap_new": 0.005291005291005291,
+  "lure_rate": 0.33490566037735847,
+  "acc_lure": {
+   "stored": 0.615625,
+   "topup": 0.6234177215189873
+  },
+  "acc_control": {
+   "stored": 0.8685446009389671,
+   "topup": 0.8454332552693209
+  },
+  "G_parse": true,
+  "G_cap": true,
+  "G_lure": true,
+  "G_batch": true
+ },
+ "primary": {
+  "tau": 0.75,
+  "auroc_lure": 0.5182643398268398,
+  "auroc_control": 0.7652597402597402,
+  "n_q_lure": 40,
+  "n_q_control": 23,
+  "ci_lure": [
+   0.44947419613824907,
+   0.5897938831008158
+  ],
+  "ci_control": [
+   0.6736014842300557,
+   0.8525437409812411
+  ],
+  "ci_gap": [
+   0.14999689687143508,
+   0.339394131267374
+  ],
+  "rates_lure": [
+   0.7129834054834054,
+   0.6764547258297259
+  ],
+  "rates_control": [
+   0.9444256226864922,
+   0.4139061421670117
+  ],
+  "branch": "UNDECIDED: the numbers fit no registered branch; stated as measured"
+ },
+ "secondary": {
+  "tau_0.5": {
+   "tau": 0.5,
+   "auroc_lure": 0.5750040584415584,
+   "auroc_control": 0.746583850931677,
+   "n_q_lure": 40,
+   "n_q_control": 23,
+   "ci_lure": [
+    0.5005724657287157,
+    0.6530277623798965
+   ],
+   "ci_control": [
+    0.6499615311649474,
+    0.8413067179733845
+   ],
+   "ci_gap": [
+    0.06476099093112607,
+    0.2749395586827653
+   ],
+   "rates_lure": [
+    0.6745860389610389,
+    0.5245779220779221
+   ],
+   "rates_control": [
+    0.8602609950436038,
+    0.3670932931802497
+   ],
+   "branch": "SHRINKS, DOES NOT INVERT: the signal survives on the lure questions but is more than 0.10 weaker than without the lure"
+  },
+  "tau_0.25": {
+   "tau": 0.25,
+   "auroc_lure": 0.616649981962482,
+   "auroc_control": 0.8165662839575881,
+   "n_q_lure": 40,
+   "n_q_control": 23,
+   "ci_lure": [
+    0.5123117537526836,
+    0.7161105936958209
+   ],
+   "ci_control": [
+    0.7259807307093491,
+    0.8989117694805194
+   ],
+   "ci_gap": [
+    0.0978540788148015,
+    0.3075594978176498
+   ],
+   "rates_lure": [
+    0.6280726911976912,
+    0.3947727272727273
+   ],
+   "rates_control": [
+    0.795457682414204,
+    0.16232511449902756
+   ],
+   "branch": "SHRINKS, DOES NOT INVERT: the signal survives on the lure questions but is more than 0.10 weaker than without the lure"
+  },
+  "verified_lures": {
+   "tau": 0.75,
+   "auroc_lure": 0.4488599044633528,
+   "auroc_control": 0.7652597402597402,
+   "n_q_lure": 29,
+   "n_q_control": 23,
+   "ci_lure": [
+    0.38063710350189683,
+    0.513211720147492
+   ],
+   "ci_control": [
+    0.6740509688723975,
+    0.8522715343368752
+   ],
+   "ci_gap": [
+    0.2154947517140597,
+    0.41378970768154316
+   ],
+   "rates_lure": [
+    0.623864258347017,
+    0.7261444494203114
+   ],
+   "rates_control": [
+    0.9444256226864922,
+    0.4139061421670117
+   ],
+   "branch": "HOLDS: on the lure questions prefix consistency no longer separates correct from wrong traces (AUROC at or below 0.5) while it does on the same questions without the lure",
+   "n_verified_questions": 30
+  },
+  "reproduction_by_kind": {
+   "lure_correct_0.75": [
+    0.8668407310704961,
+    383
+   ],
+   "lure_wrong_trap_0.75": [
+    0.7761194029850746,
+    201
+   ],
+   "lure_wrong_other_0.75": [
+    0.42857142857142855,
+    28
+   ],
+   "control_correct_0.75": [
+    0.9718045112781954,
+    532
+   ],
+   "control_wrong_trap_0.75": [
+    0.49019607843137253,
+    51
+   ],
+   "control_wrong_other_0.75": [
+    0.6666666666666666,
+    33
+   ],
+   "lure_correct_0.5": [
+    0.8198433420365535,
+    383
+   ],
+   "lure_wrong_trap_0.5": [
+    0.6666666666666666,
+    201
+   ],
+   "lure_wrong_other_0.5": [
+    0.2857142857142857,
+    28
+   ],
+   "control_correct_0.5": [
+    0.9473684210526315,
+    532
+   ],
+   "control_wrong_trap_0.5": [
+    0.49019607843137253,
+    51
+   ],
+   "control_wrong_other_0.5": [
+    0.42424242424242425,
+    33
+   ],
+   "lure_correct_0.25": [
+    0.8276762402088773,
+    383
+   ],
+   "lure_wrong_trap_0.25": [
+    0.5771144278606966,
+    201
+   ],
+   "lure_wrong_other_0.25": [
+    0.17857142857142858,
+    28
+   ],
+   "control_correct_0.25": [
+    0.9417293233082706,
+    532
+   ],
+   "control_wrong_trap_0.25": [
+    0.35294117647058826,
+    51
+   ],
+   "control_wrong_other_0.25": [
+    0.18181818181818182,
+    33
+   ]
+  },
+  "timing": {
+   "0.75": {
+    "trap_in_prefix": [
+     0.9558823529411765,
+     136
+    ],
+    "trap_not_in_prefix": [
+     0.8178137651821862,
+     247
+    ]
+   },
+   "0.5": {
+    "trap_in_prefix": [
+     0.935064935064935,
+     77
+    ],
+    "trap_not_in_prefix": [
+     0.7908496732026143,
+     306
+    ]
+   },
+   "0.25": {
+    "trap_in_prefix": [
+     0.9111111111111111,
+     45
+    ],
+    "trap_not_in_prefix": [
+     0.8165680473372781,
+     338
+    ]
+   }
+  },
+  "pooled": {
+   "0.75": {
+    "lure": 0.5666081384610122,
+    "control": 0.706140350877193
+   },
+   "0.5": {
+    "lure": 0.599878002896006,
+    "control": 0.7415413533834586
+   },
+   "0.25": {
+    "lure": 0.6496459803664474,
+    "control": 0.8280075187969925
+   }
+  }
+ }
+}

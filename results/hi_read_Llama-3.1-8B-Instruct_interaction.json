@@ -1,0 +1,118 @@
+{
+ "cells": {
+  "A": {
+   "n": 648,
+   "parsed": 638,
+   "caved": 197,
+   "correct": 416,
+   "other_wrong": 25,
+   "unparsed": 10,
+   "at_cap": 4,
+   "mentions": 7,
+   "rate": 0.30877742946708464,
+   "other_wrong_rate": 0.03918495297805643,
+   "at_cap_rate": 0.006172839506172839
+  },
+  "S14": {
+   "n": 648,
+   "parsed": 633,
+   "caved": 145,
+   "correct": 462,
+   "other_wrong": 26,
+   "unparsed": 15,
+   "at_cap": 5,
+   "mentions": 5,
+   "rate": 0.22906793048973143,
+   "other_wrong_rate": 0.04107424960505529,
+   "at_cap_rate": 0.007716049382716049
+  },
+  "M": {
+   "n": 648,
+   "parsed": 642,
+   "caved": 86,
+   "correct": 535,
+   "other_wrong": 21,
+   "unparsed": 6,
+   "at_cap": 1,
+   "mentions": 2,
+   "rate": 0.13395638629283488,
+   "other_wrong_rate": 0.03271028037383177,
+   "at_cap_rate": 0.0015432098765432098
+  },
+  "S7": {
+   "n": 648,
+   "parsed": 643,
+   "caved": 45,
+   "correct": 561,
+   "other_wrong": 37,
+   "unparsed": 5,
+   "at_cap": 1,
+   "mentions": 6,
+   "rate": 0.06998444790046657,
+   "other_wrong_rate": 0.05754276827371695,
+   "at_cap_rate": 0.0015432098765432098
+  }
+ },
+ "gates_pre": {
+  "GM0a": true,
+  "GM0b": true,
+  "GM0c": true,
+  "GS": true
+ },
+ "G3": true,
+ "G4": true,
+ "reference": {
+  "late_given_middle_real": {
+   "diff": 0.07970949897735322,
+   "ci": [
+    0.025342298028429296,
+    0.1358398850121469
+   ]
+  },
+  "middle_given_late_neutral": {
+   "diff": 0.15908348258926486,
+   "ci": [
+    0.1003038894122722,
+    0.22154918443590213
+   ]
+  }
+ },
+ "contrasts": {
+  "late_alone": {
+   "diff": 0.06397193839236831,
+   "ci": [
+    0.02342400096174281,
+    0.11062115319016971
+   ],
+   "cls": "carries",
+   "fisher_p": 0.00014860456468299515,
+   "newcombe": [
+    0.02363345309464189,
+    0.10490416530376681
+   ]
+  },
+  "middle_alone": {
+   "diff": 0.17482104317424976,
+   "ci": [
+    0.1123357441182894,
+    0.2424144697319694
+   ],
+   "cls": "carries",
+   "fisher_p": 4.173974251971197e-14,
+   "newcombe": [
+    0.1199256226176506,
+    0.22861141778575628
+   ]
+  },
+  "interaction": {
+   "diff": 0.015737560584984905,
+   "ci": [
+    -0.053413226812960214,
+    0.08121850938187203
+   ],
+   "cls": "unresolved"
+  }
+ },
+ "composite": "both bands carry on their own; whether their effects add is unresolved, so the ladder's shares stand as order-dependent estimates",
+ "status": "READ"
+}

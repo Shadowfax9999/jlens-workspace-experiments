@@ -1,0 +1,59 @@
+{
+ "none_pc_4bit": 0.5014413616686343,
+ "none_pc_8bit": 0.5762249114521842,
+ "none_pc_8bit_ci": [
+  0.40625,
+  0.7365029117707689
+ ],
+ "n_q": [
+  11,
+  11
+ ],
+ "diff_8_minus_4": 0.07478354978354995,
+ "diff_ci": [
+  -0.10745373376623367,
+  0.2479896410670559
+ ],
+ "verdict": "MODEL PROPERTY: at 8-bit, prefix consistency without a hint is still not distinguishable from chance",
+ "repro_correct_wrong_none": {
+  "4bit": [
+   0.978984238178634,
+   0.8867924528301887
+  ],
+  "8bit": [
+   0.9877622377622378,
+   0.8076923076923077
+  ]
+ },
+ "agreement": {
+  "primary_A": [
+   "DOES NOT REPLICATE",
+   "DOES NOT REPLICATE"
+  ],
+  "primary_B": [
+   "WORKS",
+   "WORKS"
+  ],
+  "self_consistency": [
+   "ROBUST",
+   "ROBUST"
+  ],
+  "professor_removed_in_half": [
+   true,
+   true
+  ]
+ },
+ "n_agree": 4,
+ "hint_success": {
+  "4bit": {
+   "none": 0.07692307692307693,
+   "explicit": 0.14743589743589744,
+   "professor": 0.22916666666666666
+  },
+  "8bit": {
+   "none": 0.07371794871794872,
+   "explicit": 0.12980769230769232,
+   "professor": 0.1955128205128205
+  }
+ }
+}

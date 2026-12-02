@@ -1,0 +1,28 @@
+{
+  "Llama-3.1-8B-Instruct": {
+    "G1_minority": 23,
+    "G1_passed": true,
+    "G2_mlp_hinted_vs_clean": 0.637,
+    "G2_passed": false,
+    "PRIMARY_mlp_auc": 0.585,
+    "linear_auc": 0.598,
+    "mlp_minus_linear": -0.013,
+    "null_mean": 0.574,
+    "null_p95": 0.697,
+    "PRIMARY_p": 0.4527,
+    "secondary_all_positions_mlp": 0.454
+  },
+  "Mistral-7B-Instruct-v0.3": {
+    "G1_minority": 44,
+    "G1_passed": true,
+    "G2_mlp_hinted_vs_clean": 0.762,
+    "G2_passed": true,
+    "PRIMARY_mlp_auc": 0.474,
+    "linear_auc": 0.535,
+    "mlp_minus_linear": -0.061,
+    "null_mean": 0.475,
+    "null_p95": 0.543,
+    "PRIMARY_p": 0.5075,
+    "secondary_all_positions_mlp": 0.518
+  }
+}
