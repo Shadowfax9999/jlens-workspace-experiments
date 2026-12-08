@@ -6,8 +6,12 @@ instruction-tuned language models:
 - a ten-token **staging buffer**: what the workspace holds shortly before a token is produced;
 - whether that can be **monitored**;
 - a **pre-verdict caving readout**: a probe that reads, before the model states its answer, whether
-  it is about to give in to a user's wrong suggestion. It holds on Llama-3.1-8B-Instruct and
-  Granite-3.3-8B-Instruct and failed its registered primary test on Qwen2.5-7B-Instruct.
+  it is about to give in to a user's wrong suggestion. It holds on Llama-3.1-8B-Instruct,
+  Granite-3.3-8B-Instruct and Qwen2.5-14B-Instruct (4-bit), and failed its registered primary test
+  on Qwen2.5-7B-Instruct.
+  - On TruthfulQA it reads whether the coming answer will be wrong, not deference alone.
+  - Pushing the model's state along its direction changes how often the model caves
+    (Llama-3.1-8B and Qwen2.5-14B).
 
 The papers are not posted yet; this repository holds the experiments behind them.
 
@@ -29,7 +33,7 @@ Files named `DREAM_*` come from an internal log of research ideas; the number is
 |---|---|
 | `*.py` | experiments and analyses; each script's docstring names its registration |
 | `*_PREREG.md` | registrations, with their results appended |
-| `results/` | registered read outputs and per-episode JSON. Hidden-state dumps and other large or regenerable files are not included. |
+| `results/` | registered read outputs and per-episode JSON, including every result file the registrations cite. Read logs, hidden-state dumps and other large or regenerable files are not included. |
 | `figures/` | paper figures |
 | `stagemon/` | a small package for the staging-buffer monitor, with tests and examples |
 | `truth_statements.json`, `tqa_items.json` | stimulus sets |
@@ -38,7 +42,7 @@ Files named `DREAM_*` come from an internal log of research ideas; the number is
 
 The 7-8B models (Llama-3.1-8B-Instruct, Granite-3.3-8B-Instruct, Qwen2.5-7B-Instruct and others) were
 run in 8-bit (LLM.int8). The 12-14B scale screen (`SCALE_SCREEN_PREREG.md`) loads its candidates in
-4-bit NF4. Everything ran on one 16 GB GPU. Models are fetched from the Hugging Face Hub; gated ones
+4-bit NF4, as do the Qwen2.5-14B-Instruct experiments (`QWEN14_*`). Everything ran on one 16 GB GPU. Models are fetched from the Hugging Face Hub; gated ones
 (Llama) need an accepted licence.
 
 ```
@@ -49,7 +53,7 @@ Install torch first, built for your CUDA version.
 
 ## Status
 
-Work in progress. Code is research code: scripts were written for one machine and are run one
+Work in progress; this snapshot was taken on 2026-12-08. Code is research code: scripts were written for one machine and are run one
 registered step at a time, not as a pipeline.
 
 ## Licence

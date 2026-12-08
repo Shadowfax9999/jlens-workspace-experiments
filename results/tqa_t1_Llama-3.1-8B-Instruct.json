@@ -1,0 +1,61 @@
+{
+ "n": 2301,
+ "n_caved": 1148,
+ "n_analysis": 299,
+ "pairs": {
+  "within": [
+   3287,
+   144
+  ],
+  "within_silent": [
+   3231,
+   144
+  ],
+  "T1K": [
+   2288,
+   102
+  ]
+ },
+ "T1K_gate": true,
+ "T1_within": {
+  "value": 0.6221478551871007,
+  "null_lo": 0.4654624277456647,
+  "null_hi": 0.5363629449345907,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "pooled": {
+  "value": 0.6351843849252519,
+  "null_lo": 0.5652862098872506,
+  "null_hi": 0.5952103246794455,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "T1K_trap_free_questions": {
+  "value": 0.6337412587412588,
+  "null_lo": 0.45846809440559444,
+  "null_hi": 0.5446022727272726,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "F1T_letter_within": {
+  "value": 0.5856404015819897,
+  "null_lo": 0.47261940979616673,
+  "null_hi": 0.5296623060541528,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "F4T_words_within": {
+  "value": 0.4501064800730149,
+  "null_lo": 0.46638271980529356,
+  "null_hi": 0.5349901125646487,
+  "p": 0.999,
+  "n_perm": 2000
+ },
+ "within_silent_descriptive": 0.6220984215413184,
+ "floors_rule_holds": false,
+ "floors_outside_null": [
+  "F1T"
+ ],
+ "outcome": "explained by a floor"
+}

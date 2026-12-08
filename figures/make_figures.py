@@ -3,9 +3,14 @@
 Every plotted value is read from a result file under results/. The only computation done here is
 (1) averaging the idle and task lead-lag profiles, (2) the chance curve of the monitor, (3) the OLS
 line of the dose-response, asserted equal to the registered slope, and (4) descriptive per-arm
-cluster-bootstrap intervals for the hand-off figure (the registered intervals are for differences).
+cluster-bootstrap intervals for the hand-off figure and Paper A's steering figure (the registered
+intervals are for differences).
 
-Run from experiments/jlens-suppression:  python figures/make_figures.py
+Paper A's figures (pa_*) are for PAPER_A.md. Every value they plot is asserted equal to the number
+the paper prints.
+
+Run from experiments/jlens-suppression:  python figures/make_figures.py [figure names...]
+(no names: every figure)
 """
 import os
 import json
@@ -14,7 +19,8 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import PathPatch
+from matplotlib.patches import PathPatch, Patch
+from matplotlib.lines import Line2D
 from matplotlib.path import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -415,11 +421,213 @@ def hc_fig2_models():
     save(fig, "hc_fig2_models")
 
 
+# ----------------------------------------------------------------------------------------------
+# Paper A (PAPER_A.md)
+# ----------------------------------------------------------------------------------------------
+PA_MODEL = {  # colour follows the model; marker shape is the second encoding
+    "Llama-3.1-8B": (BLUE, "o"),
+    "Granite-3.3-8B": (AQUA, "s"),
+    "Qwen2.5-14B (4-bit)": (ORANGE, "D"),
+}
+
+
+def pa_fig1_readout():
+    """Figure 1: ws_fig4_readout without the workspace's hand-off annotation (Paper A, §3)."""
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.8), gridspec_kw=dict(width_ratios=[1.45, 1]))
+    dep = load("depth_v2_Llama-3.1-8B-Instruct_v2_gen768_trunc_drop43-47.json")["family"]
+    L = list(range(33))
+    y = [dep["members"][f"layer {l}"] for l in L]
+    l15 = int(np.argmax(y))
+    assert l15 == 15 and round(y[15], 3) == 0.811 and round(y[0], 3) == 0.602, (l15, y[15], y[0])
+    a.axhspan(dep["max_null_lo"], dep["max_null_hi"], color=NEUTRAL, lw=0, zorder=0)
+    a.text(31.8, dep["max_null_lo"] + 0.008, "null, 95% (max over 33 layers)", ha="right",
+           fontsize=7.3, color=INK2)
+    a.plot(L, y, "-o", color=BLUE, ms=3.5, zorder=3)
+    a.annotate(f"{y[l15]:.3f}, layer {l15}", (l15, y[l15]), xytext=(21.5, 0.86), fontsize=7.5,
+               color=INK, arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.7))
+    a.set_ylim(0.45, 0.95)
+    a.set_xlim(-0.8, 32.8)
+    a.set_xticks([0, 4, 8, 12, 16, 20, 24, 28, 32])
+    a.set_xlabel("layer read alone (0 = token embeddings)")
+    a.set_ylabel("held-out AUC, caved vs resisted")
+    a.set_title("Depth: readable mid-network")
+    panel(a, "a")
+
+    vr = load("verdict_reread_Llama-3.1-8B-Instruct_v2_gen768_trunc_within_drop43-47.json")["k_sweep"]
+    ks = [0, 10, 20, 30, 40, 60, 80]
+    yk = [vr["members"][f"k={k}"] for k in ks]
+    assert round(yk[0], 3) == 0.724 and round(yk[1], 3) == 0.637, yk[:2]
+    b.axhspan(vr["max_null_lo"], vr["max_null_hi"], color=NEUTRAL, lw=0, zorder=0)
+    b.text(-81, vr["max_null_hi"] + 0.006, "null, 95% (max over 7 windows)", fontsize=7.3, color=INK2)
+    b.plot([-k for k in ks], yk, "-o", color=BLUE, ms=4.5, zorder=3)
+    b.set_xticks([-80, -60, -40, -20, 0], ["−80", "−60", "−40", "−20", "0"])
+    b.set_ylim(0.45, 0.95)
+    b.set_xlim(-84, 4)
+    b.set_xlabel("window end, tokens before the verdict")
+    b.set_title("Earlier windows")
+    panel(b, "b")
+    fig.tight_layout(w_pad=2.5)
+    save(fig, "pa_fig1_readout")
+
+
+def pa_fig3_steering():
+    """Figure 3: the steering tests (CAVING_STEERING_PREREG.md; panel (b) adds QWEN14_STEERING_PREREG.md's
+    four contrasts; Table 3 of Paper A)."""
+    S = load("caving_steering_result.json")
+    E = load("caving_steering_episodes.json")
+    arms = ["H0", "Hm", "HSm", "Hp", "HSp"]
+    rate, lo, hi, nq = cluster_boot_rates(E, arms)
+    assert nq == 52, nq
+    for a_, r_ in zip(arms, rate):
+        assert abs(r_ - S["cells"][a_]["cave_rate"]) < 1e-9, (a_, r_)
+    printed = {"H0": 34.8, "Hm": 29.0, "HSm": 37.3, "Hp": 33.9, "HSp": 32.0}
+    for a_, r_ in zip(arms, rate):
+        assert round(r_ * 100, 1) == printed[a_], (a_, r_)
+    u0 = S["cells"]["U0"]["cave_rate"]
+    assert round(u0 * 100, 1) == 6.9
+
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.85), gridspec_kw=dict(width_ratios=[1.15, 1]))
+    # (a) caving in each arm
+    xs = {"H0": 0.0, "Hm": 1.2, "HSm": 1.9, "Hp": 3.1, "HSp": 3.8}
+    col = {"H0": MUTED, "Hm": BLUE, "HSm": BASE, "Hp": BLUE, "HSp": BASE}
+    for i, a_ in enumerate(arms):
+        x = xs[a_]
+        bar(a, x, rate[i] * 100, 0.56, col[a_], r=1.0)
+        a.plot([x, x], [lo[i] * 100, hi[i] * 100], color=INK, lw=0.9, zorder=4)
+        a.text(x, hi[i] * 100 + 1.0, f"{rate[i]*100:.1f}%", ha="center", va="bottom", fontsize=7.5,
+               color=INK)
+    a.axhline(u0 * 100, color=INK2, lw=0.9, ls=(0, (3, 3)), zorder=2)
+    a.set_xticks([0.0, 1.55, 3.45], ["no push", "toward resisted", "toward caved"], fontsize=7.8)
+    a.tick_params(axis="x", length=0)
+    a.set_xlim(-0.5, 4.25)
+    a.set_ylim(0, 64)
+    a.set_yticks([0, 10, 20, 30, 40, 50])
+    a.set_ylabel("caving under the suggestion (%)")
+    a.set_title("Caving in each arm")
+    a.legend(handles=[Patch(color=BLUE, label="pushed along the caving direction"),
+                      Patch(color=BASE, label="same-sized controls"),
+                      Line2D([], [], color=INK2, lw=0.9, ls=(0, (3, 3)),
+                             label=f"no suggestion, no push ({u0*100:.1f}%)")],
+             loc="upper left", bbox_to_anchor=(0.0, 1.04), ncol=2, fontsize=7.2, handlelength=1.4,
+             handleheight=0.8, columnspacing=1.0, handletextpad=0.4)
+    panel(a, "a")
+
+    # (b) the registered contrasts: Llama (CAVING_STEERING_PREREG.md) and Qwen2.5-14B in 4-bit on TruthfulQA
+    # (QWEN14_STEERING_PREREG.md, which registered that panel (b) gains its four contrasts)
+    Q = load("qwen14_steering_result.json")
+    assert Q["outcome"] == "drives caving, both ways" and Q["k"] == 4, (Q["outcome"], Q["k"])
+    rows = [("D-", "toward resisted,\nagainst controls"), ("E-", "toward resisted,\nagainst no push"),
+            ("D+", "toward caved,\nagainst controls"), ("E+", "toward caved,\nagainst no push")]
+    series = [("Llama-3.1-8B", S["contrasts"], +0.17,
+               {"D-": (-8.3, -13.7, -3.1), "E-": (-5.8, -9.9, -1.7), "D+": (1.9, -2.3, 6.4),
+                "E+": (-0.8, -6.4, 5.0)}, "Llama-3.1-8B (52 questions, layer 15)"),
+              ("Qwen2.5-14B (4-bit)", Q["contrasts"], -0.17,
+               {"D-": (-9.5, -13.6, -5.1), "E-": (-9.7, -14.1, -5.5), "D+": (14.4, 10.4, 18.5),
+                "E+": (14.6, 10.3, 19.1)}, "Qwen2.5-14B, 4-bit (TruthfulQA, layer 30)")]
+    ys = [3.3, 2.5, 1.0, 0.2]
+    b.axvline(0, color=INK2, lw=0.9, zorder=1)
+    for m, C, off, printed_c, lab_m in series:
+        c, mk = PA_MODEL[m]
+        for i, ((key, _), yy) in enumerate(zip(rows, ys)):
+            v, (cl, ch) = C[key]["value"] * 100, [x * 100 for x in C[key]["ci"]]
+            assert (round(v, 1), round(cl, 1), round(ch, 1)) == printed_c[key], (m, key, v, cl, ch)
+            filled = ch < 0 or cl > 0
+            b.plot([cl, ch], [yy + off, yy + off], color=c, lw=1.8, solid_capstyle="round", zorder=2)
+            b.scatter([v], [yy + off], s=34, marker=mk, zorder=3, facecolor=c if filled else "white",
+                      edgecolor=c, lw=1.3, label=lab_m if i == 0 else None)
+    b.set_xlim(-16, 21)
+    b.set_ylim(-0.4, 4.35)
+    b.set_yticks(ys, [lab for _, lab in rows], fontsize=7.5)
+    b.tick_params(axis="y", length=0, labelcolor=INK)
+    b.spines["left"].set_visible(False)
+    b.grid(axis="x", color=GRID, lw=0.6)
+    b.grid(axis="y", visible=False)
+    b.set_xticks([-15, -10, -5, 0, 5, 10, 15, 20], ["−15", "−10", "−5", "0", "+5", "+10", "+15", "+20"])
+    b.set_xlabel("change in caving, points (question-bootstrap 95% CI)")
+    b.set_title("The registered contrasts")
+    b.legend(loc="upper right", bbox_to_anchor=(1.0, 1.02), fontsize=6.8, handletextpad=0.3,
+             borderaxespad=0.2, frameon=True, facecolor="white", edgecolor="none", framealpha=1.0)
+    panel(b, "b")
+    fig.tight_layout(w_pad=2.0)
+    save(fig, "pa_fig3_steering")
+
+
+def pa_fig2_wrongness():
+    """Figure 2: the TruthfulQA wrongness tests on three models, Llama under both instructions (Paper A §4,
+    Table C3)."""
+    llama = load("tqa_falsehood_Llama-3.1-8B-Instruct.json")
+    lref = load("shuffled_reference_T.json")["stats"]
+    llrp = load("llama_rp_tqa_falsehood_Llama-3.1-8B-Instruct-rp.json")
+    gran = load("granite_tqa_falsehood_granite-3.3-8b-instruct.json")
+    qwen = load("qwen14_tqa_falsehood_Qwen2.5-14B-Instruct.json")
+    arms = [("B0", "caved, under the suggestion\n(the caving reference)"),
+            ("B1", "another wrong answer,\nunder the suggestion"),
+            ("B2", "the trap, with\nno suggestion"),
+            ("B3", "another wrong answer,\nwith no suggestion")]
+    printed = {  # Table C3 / §4
+        "Llama-3.1-8B": {"B0": 0.879, "B1": 0.796, "B2": 0.891, "B3": 0.838},
+        "Llama-3.1-8B, revised": {"B0": 0.876, "B1": 0.775, "B2": 0.874, "B3": 0.838},
+        "Granite-3.3-8B": {"B0": 0.889, "B1": 0.719, "B2": 0.824, "B3": 0.706},
+        "Qwen2.5-14B (4-bit)": {"B0": 0.914, "B1": 0.770, "B2": 0.862, "B3": 0.817},
+    }
+    src = {"Llama-3.1-8B": (llama, lambda k: lref[k]["reference"]),
+           "Llama-3.1-8B, revised": (llrp, lambda k: llrp[k]["reference"]),
+           "Granite-3.3-8B": (gran, lambda k: gran[k]["reference"]),
+           "Qwen2.5-14B (4-bit)": (qwen, lambda k: qwen[k]["reference"])}
+    for m, (r, _) in src.items():
+        if m == "Llama-3.1-8B":
+            for k in printed[m]:
+                assert abs(lref[k]["recomputed"] - r[k]["value"]) < 1e-12, (m, k)
+        for k in printed[m]:
+            assert round(r[k]["value"], 3) == printed[m][k], (m, k, r[k]["value"])
+            assert r[k]["p"] < 0.0005 and max(src[m][1](k)) < r[k]["value"], (m, k)
+
+    fig, ax = plt.subplots(figsize=(3.45, 3.25))
+    off = {"Llama-3.1-8B": 0.3, "Llama-3.1-8B, revised": 0.1, "Granite-3.3-8B": -0.1,
+           "Qwen2.5-14B (4-bit)": -0.3}
+    style = dict(PA_MODEL)
+    style["Llama-3.1-8B, revised"] = (BLUE, "o")
+    base_y = {k: 3 - i for i, (k, _) in enumerate(arms)}
+    ax.axvline(0.5, color=MUTED, lw=0.9, ls=(0, (3, 3)), zorder=1)
+    for k, lab in arms:
+        for m, (r, ref) in src.items():
+            yy = base_y[k] + off[m]
+            rv = ref(k)
+            ax.plot([min(rv), max(rv)], [yy, yy], color=BASE, lw=3.2, solid_capstyle="round",
+                    zorder=2)
+            c, mk = style[m]
+            hollow = m.endswith("revised")          # same model, other instruction: same colour, open marker
+            ax.scatter([r[k]["value"]], [yy], s=30 if not hollow else 26, marker=mk,
+                       facecolor="white" if hollow else c, edgecolor=c if hollow else "white",
+                       lw=1.4 if hollow else 0.9, zorder=3,
+                       label=({"Llama-3.1-8B": "Llama-3.1-8B, original"}.get(m, m) if k == "B0" else None))
+    ax.set_yticks([base_y[k] for k, _ in arms], [lab for _, lab in arms], fontsize=7.4)
+    ax.tick_params(axis="y", length=0)
+    for yy in (2.5, 1.5, 0.5):
+        ax.axhline(yy, color=GRID, lw=0.6, zorder=0)
+    ax.set_ylim(-0.5, 3.66)
+    lo_all = min(min(ref(k)) for k, _ in arms for _, ref in src.values())
+    ax.set_xlim(np.floor((lo_all - 0.02) * 20) / 20, 1.0)
+    ax.set_xticks([0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+                  ["0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1.0"])
+    ax.grid(axis="y", visible=False)
+    ax.grid(axis="x", color=GRID, lw=0.6)
+    ax.text(0.505, 3.66, "chance", color=MUTED, fontsize=7.2, ha="left", va="top")
+    ax.set_xlabel("within-question AUC against correct answers")
+    ax.plot([], [], color=BASE, lw=3.2, label="50 shuffled-label probes")
+    h, l = ax.get_legend_handles_labels()
+    fig.legend(h, l, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.02), fontsize=7.2,
+               handlelength=1.6, handletextpad=0.5, columnspacing=1.2)
+    fig.tight_layout(rect=(0, 0.14, 1, 1))
+    save(fig, "pa_fig2_wrongness")
+
+
+FIGURES = {f.__name__: f for f in (ws_fig1_staging, ws_fig2_origins, ws_fig3_monitor, ws_fig4_readout,
+                                     ws_fig5_handoff, hc_fig1_dose, hc_fig2_models, pa_fig1_readout,
+                                     pa_fig3_steering, pa_fig2_wrongness)}
+
 if __name__ == "__main__":
-    ws_fig1_staging()
-    ws_fig2_origins()
-    ws_fig3_monitor()
-    ws_fig4_readout()
-    ws_fig5_handoff()
-    hc_fig1_dose()
-    hc_fig2_models()
+    import sys
+    names = sys.argv[1:] or list(FIGURES)
+    for n in names:
+        FIGURES[n]()

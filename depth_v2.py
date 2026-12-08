@@ -57,7 +57,7 @@ def extract():
     model, tok = CP.load()
     L = model.config.num_hidden_layers
     d = model.config.hidden_size
-    if CP.IS_GRANITE:
+    if CP.IS_GRANITE or CP.IS_QWEN14:
         print(f"[depth] {len(recs)} episodes from {os.path.basename(EPIS)}, hidden-state indices "
               f"0..{L}", flush=True)
     X = np.full((len(recs), L + 1, d), np.nan, dtype=np.float16)

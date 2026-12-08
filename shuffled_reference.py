@@ -12,8 +12,11 @@ Items and the CT_MODEL each needs (the script refuses a mismatch):
   GQR  granite  Granite QR, within question (caving_tests.run_r)
   GQRH granite  Granite QR-H, within question (caving_tests.run_rh)
   QQR  qwen     Qwen QR, within question (caving_tests.run_r)
+  Q14R  qwen14  Qwen2.5-14B QR, within question (caving_tests.run_r)       -- QWEN14_SHUFFLED_REFERENCE_PREREG.md
+  Q14RH qwen14  Qwen2.5-14B QR-H, within question (caving_tests.run_rh)    -- QWEN14_SHUFFLED_REFERENCE_PREREG.md
 Granite needs CONT_SUFFIX=gen768-rp V2_INSTR=rp CONT_STIM=v2 VA_STIM=v2 V2_HINT=trap
-CONT_MODEL=ibm-granite/granite-3.3-8b-instruct. DROP_QI=43,47 for every item. Threads 4.
+CONT_MODEL=ibm-granite/granite-3.3-8b-instruct. Qwen2.5-14B needs CONT_SUFFIX=gen768-rp V2_INSTR=rp CONT_STIM=v2
+VA_STIM=v2 V2_HINT=trap CONT_MODEL=Qwen/Qwen2.5-14B-Instruct. DROP_QI=43,47 for every item. Threads 4.
 
 For each item the original probe is refitted by the read's own procedure and its value must match the published
 one within 0.002; then NREF probe sets are fitted by the same procedure on the same training rows, in the same
@@ -52,6 +55,8 @@ ITEMS = {
     "GQR": ("granite", 4698, "caving_test_r_granite-3.3-8b-instruct_drop43-47.json"),
     "GQRH": ("granite", 4699, "caving_test_rh_granite-3.3-8b-instruct_drop43-47.json"),
     "QQR": ("qwen", 4700, "caving_test_r_Qwen2.5-7B-Instruct_drop43-47.json"),
+    "Q14R": ("qwen14", 4701, "caving_test_r_Qwen2.5-14B-Instruct_drop43-47.json"),
+    "Q14RH": ("qwen14", 4702, "caving_test_rh_Qwen2.5-14B-Instruct_drop43-47.json"),
 }
 
 
@@ -250,7 +255,7 @@ def item_A1(cx, pub):
 
 
 RUN = {"V": item_V, "T": item_T, "R": item_r, "T2": item_T2, "A1": item_A1, "GQR": item_r,
-       "GQRH": item_GQRH, "QQR": item_r}
+       "GQRH": item_GQRH, "QQR": item_r, "Q14R": item_r, "Q14RH": item_GQRH}
 
 
 def cmd_item(item):

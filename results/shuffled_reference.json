@@ -1,0 +1,54 @@
+{
+ "smoke": false,
+ "missing": [],
+ "items": {
+  "V": {
+   "gate": true,
+   "classes": {
+    "C2": "not decided",
+    "C3": "present"
+   },
+   "outcome": "not decided",
+   "secondary_arms": {
+    "C1": false,
+    "C4": true
+   }
+  },
+  "T": {
+   "gate": true,
+   "classes": {
+    "B1": "present",
+    "B2": "present"
+   },
+   "outcome": "wrongness",
+   "secondary_arms": {
+    "B3": true,
+    "B4": true
+   }
+  },
+  "R": {
+   "reproduces": true,
+   "beats": true
+  },
+  "T2": {
+   "reproduces": true,
+   "beats": true
+  },
+  "A1": {
+   "reproduces": true,
+   "beats": true
+  },
+  "GQR": {
+   "reproduces": true,
+   "beats": true
+  },
+  "GQRH": {
+   "reproduces": true,
+   "beats": true
+  },
+  "QQR": {
+   "reproduces": true,
+   "beats": true
+  }
+ }
+}

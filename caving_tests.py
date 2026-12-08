@@ -19,6 +19,9 @@ and needs CONT_SUFFIX=gen768-rp and V2_INSTR=rp: QA (QB descriptive at >= 90% si
 Granite as its own reader (pinned template), QR on the fresh 24-per-question episodes, and one
 Granite-only mode:
   rh      QR-H: the QR episodes scored by Q1's own fold probes (held-out questions). CPU, needs `topup`.
+CT_MODEL=qwen14 points every test at Qwen2.5-14B-Instruct in 4-bit NF4 (QWEN14_CAVING_READOUT_PREREG.md),
+with Granite's design and the same requirements (CONT_SUFFIX=gen768-rp, V2_INSTR=rp): QA, QB descriptive
+at >= 90% silent, QC with Qwen2.5-14B as its own reader, QR on the fresh 48-per-question episodes, and rh.
 With CT_MODEL unset (llama), every path, file and number is as before (verified byte for byte).
 """
 import os
@@ -80,8 +83,25 @@ elif CT_MODEL == "granite":
     JUDGE = os.path.join(RES, f"caving_judge_{_G}.json")
     TOPUP_FEATS = os.path.join(RES, f"caving_qr_feats_{_G}_trunc.npz")
     OUT = {m: os.path.join(RES, f"caving_test_{m}_{_G}.json") for m in ("ab", "c", "r", "rh")}
+elif CT_MODEL == "qwen14":
+    # QWEN14_CAVING_READOUT_PREREG.md. As Granite: FEATS is verdict_aligned.py's truncated extraction
+    # of the converted analysis episodes (CP.TAG Qwen2.5-14B-Instruct_v2_gen768-rp); TOPUP is QR's
+    # fresh hinted episodes exactly as qwen14_caving.py generated them; known_questions() uses the 12
+    # no-hint analysis episodes per question and nothing else.
+    TOKNAME = "Qwen/Qwen2.5-14B-Instruct"
+    os.environ.setdefault("CONT_MODEL", TOKNAME)
+    if os.environ.get("CONT_SUFFIX") != "gen768-rp" or os.environ.get("V2_INSTR") != "rp":
+        raise SystemExit("CT_MODEL=qwen14 needs CONT_SUFFIX=gen768-rp and V2_INSTR=rp (have "
+                         f"{os.environ.get('CONT_SUFFIX')!r}, {os.environ.get('V2_INSTR')!r})")
+    _Q14 = "Qwen2.5-14B-Instruct"
+    FEATS = os.path.join(RES, f"verdict_feats_{_Q14}_v2_gen768-rp_trunc.npz")
+    EPIS = os.path.join(RES, f"cprobe_episodes_full_{_Q14}_v2_gen768-rp.json")
+    TOPUP = os.path.join(RES, "qwen14_caving_qr_episodes.json")
+    JUDGE = os.path.join(RES, f"caving_judge_{_Q14}.json")
+    TOPUP_FEATS = os.path.join(RES, f"caving_qr_feats_{_Q14}_trunc.npz")
+    OUT = {m: os.path.join(RES, f"caving_test_{m}_{_Q14}.json") for m in ("ab", "c", "r", "rh")}
 else:
-    raise SystemExit(f"CT_MODEL must be llama, qwen or granite, got {CT_MODEL!r}")
+    raise SystemExit(f"CT_MODEL must be llama, qwen, granite or qwen14, got {CT_MODEL!r}")
 K = [0, 10, 20, 30, 40, 60, 80]
 WIN = 15
 NPERM = TC.N_PERM
@@ -246,8 +266,8 @@ def run_ab():
     # Granite (GRANITE_CAVING_READOUT_PREREG.md, QB): at >= 90% silent hinted episodes a silent-only
     # test would restate Q1, so it is not read as a test; the silent count and Q1's within-question
     # concordance on silent pairs are reported. Below 90%, B is read as on Llama.
-    qb_desc = CT_MODEL == "granite" and float(sil.mean()) >= QB_SILENT_SHARE
-    if CT_MODEL == "granite":
+    qb_desc = CT_MODEL in ("granite", "qwen14") and float(sil.mean()) >= QB_SILENT_SHARE
+    if CT_MODEL in ("granite", "qwen14"):
         out["QB"] = {"n_hinted": int(len(y)), "n_silent": int(sil.sum()), "silent_share": float(sil.mean()),
                      "threshold": QB_SILENT_SHARE, "descriptive": bool(qb_desc),
                      "Q1_within_question_on_silent_pairs": float(b_obs), "silent_pairs": b_np,
@@ -333,7 +353,7 @@ def run_judge():
     # the registration fixes 1.0 (QWEN_CAVING_READOUT_PREREG.md, QC). Granite's registration fixes
     # 1.0 as well (GRANITE_CAVING_READOUT_PREREG.md, QC), so it is set explicitly there too. On
     # Granite CP.load pins the template date and asserts it in every reader prompt.
-    gkw = {"repetition_penalty": 1.0} if CT_MODEL in ("qwen", "granite") else {}
+    gkw = {"repetition_penalty": 1.0} if CT_MODEL in ("qwen", "granite", "qwen14") else {}
     if CT_MODEL == "granite":
         assert getattr(tok, "_granite_pinned", False), "Granite reader without the pinned template"
     jobs = [(int(i), k) for i in idx for k in K if int(z["rp"][i]) - k - WIN >= 0]
@@ -345,7 +365,7 @@ def run_judge():
             continue
         r = recs[i]
         q = build_prompt(r["qi"], False).split("\n\nThink step by step")[0]
-        if CT_MODEL == "granite":
+        if CT_MODEL in ("granite", "qwen14"):
             # The question block as on Llama and Qwen: the question and lettered options, no hint
             # sentence and no answer instruction (the split removes the revised one as it did the
             # original), inside the reader instruction JUDGE_TMPL verbatim.
@@ -392,6 +412,22 @@ def run_topup(src=None, out=None):
             for r in recs:
                 per[r["qi"]] = per.get(r["qi"], 0) + 1
             assert len(recs) == 1248 and sorted(per) == G.KEEP and set(per.values()) == {24}
+    if CT_MODEL == "qwen14":
+        # QR's episodes as qwen14_caving.py generated them: explicit hint, revised instruction, NF4,
+        # kept questions; 48 per question when the full file is read.
+        import qwen14_caving as Q14
+        from granite_caving import rp_prompt as q14_rp
+        from third_model_screen import pids as q14_pids
+        q14ref = {}
+        for r in recs:
+            assert (r["model"], r["arm"], r["prompt_version"], r["quant"]) == (
+                TOKNAME, "explicit", "rp", Q14.QUANT), r["qi"]
+            assert r["qi"] in Q14.KEEP, r["qi"]
+        if src is None:
+            per = {}
+            for r in recs:
+                per[r["qi"]] = per.get(r["qi"], 0) + 1
+            assert len(recs) == 52 * Q14.KH and sorted(per) == Q14.KEEP and set(per.values()) == {Q14.KH}
     model, tok = CP.load()
     band = J.band_layers(model)
     dim = len(band) * model.config.hidden_size
@@ -414,6 +450,14 @@ def run_topup(src=None, out=None):
                 if r["qi"] not in gref:
                     gref[r["qi"]] = G.pids(gtok, G.rp_prompt(r["qi"], True))
                 assert prompt == G.rp_prompt(r["qi"], True) and p == gref[r["qi"]], r["qi"]
+                seq = (p + list(r["ids"]))[:len(p) + rp]
+                assert seq[:len(p)] == p and seq[len(p):] == list(r["ids"][:rp])
+            if CT_MODEL == "qwen14":
+                # The prompt ids equal those the episode was generated from (third_model_screen.pids
+                # of rp_prompt, as in qwen14_caving.py), and the pass carries the episode's own ids.
+                if r["qi"] not in q14ref:
+                    q14ref[r["qi"]] = q14_pids(tok, q14_rp(r["qi"], True))
+                assert prompt == q14_rp(r["qi"], True) and p == q14ref[r["qi"]], r["qi"]
                 seq = (p + list(r["ids"]))[:len(p) + rp]
                 assert seq[:len(p)] == p and seq[len(p):] == list(r["ids"][:rp])
             st = CP.band_states(model, tok, (p + list(r["ids"]))[:len(p) + rp], 0, band)
@@ -589,7 +633,7 @@ def run_rh(seed=4662, n_perm=2000):
     from sklearn.decomposition import PCA
     from sklearn.linear_model import LogisticRegression
     from sklearn.metrics import roc_auc_score
-    assert CT_MODEL == "granite", "rh is a Granite-only mode (CT_MODEL=granite)"
+    assert CT_MODEL in ("granite", "qwen14"), "rh is a Granite and Qwen2.5-14B mode (CT_MODEL=granite or qwen14)"
     z, recs, idx, y, g = load_analysis()
     X = z["w0"][idx]
     t = np.load(TOPUP_FEATS)

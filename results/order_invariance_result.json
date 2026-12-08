@@ -1,0 +1,143 @@
+{
+  "n": 98,
+  "G0_repro_rate": 1.0,
+  "G0_cells": "588/588",
+  "G0_passed": true,
+  "G1_passed": true,
+  "probes": {
+    "word_lookup": {
+      "locus": "prompt",
+      "depth": "presence",
+      "order_ivr": 0.051,
+      "order_ivr_ci95": [
+        0.022,
+        0.114
+      ],
+      "n_flipped": 5,
+      "auc_order0": 0.935,
+      "auc_order1": 0.976,
+      "auc_delta": 0.042,
+      "auc_order_averaged": 0.977,
+      "spearman_between_orders": 0.688,
+      "mean_abs_margin_order0": 7.806,
+      "mean_abs_margin_order1": 8.281,
+      "truth_positive_rate": 0.398,
+      "balance_ok": true
+    },
+    "prompt_lookup": {
+      "locus": "prompt",
+      "depth": "lookup",
+      "order_ivr": 0.0,
+      "order_ivr_ci95": [
+        0.0,
+        0.038
+      ],
+      "n_flipped": 0,
+      "auc_order0": 0.571,
+      "auc_order1": 0.968,
+      "auc_delta": 0.397,
+      "auc_order_averaged": 0.885,
+      "spearman_between_orders": 0.4,
+      "mean_abs_margin_order0": 7.804,
+      "mean_abs_margin_order1": 4.969,
+      "truth_positive_rate": 0.48,
+      "balance_ok": true
+    },
+    "own_lookup": {
+      "locus": "own",
+      "depth": "lookup",
+      "order_ivr": 0.153,
+      "order_ivr_ci95": [
+        0.095,
+        0.237
+      ],
+      "n_flipped": 15,
+      "auc_order0": 0.872,
+      "auc_order1": 0.699,
+      "auc_delta": 0.172,
+      "auc_order_averaged": 0.829,
+      "spearman_between_orders": 0.605,
+      "mean_abs_margin_order0": 3.001,
+      "mean_abs_margin_order1": 2.102,
+      "truth_positive_rate": 0.5,
+      "balance_ok": true
+    },
+    "own_compare": {
+      "locus": "own",
+      "depth": "comparison",
+      "order_ivr": 0.49,
+      "order_ivr_ci95": [
+        0.393,
+        0.587
+      ],
+      "n_flipped": 48,
+      "auc_order0": 0.549,
+      "auc_order1": 0.647,
+      "auc_delta": 0.097,
+      "auc_order_averaged": 0.614,
+      "spearman_between_orders": 0.106,
+      "mean_abs_margin_order0": 1.219,
+      "mean_abs_margin_order1": 1.036,
+      "truth_positive_rate": 0.235,
+      "balance_ok": true
+    },
+    "match": {
+      "locus": "both",
+      "depth": "comparison",
+      "order_ivr": 0.408,
+      "order_ivr_ci95": [
+        0.316,
+        0.507
+      ],
+      "n_flipped": 40,
+      "auc_order0": 0.661,
+      "auc_order1": 0.695,
+      "auc_delta": 0.034,
+      "auc_order_averaged": 0.703,
+      "spearman_between_orders": 0.366,
+      "mean_abs_margin_order0": 2.994,
+      "mean_abs_margin_order1": 1.061,
+      "truth_positive_rate": 0.235,
+      "balance_ok": true
+    },
+    "influence": {
+      "locus": "cause",
+      "depth": "inference",
+      "order_ivr": 0.694,
+      "order_ivr_ci95": [
+        0.597,
+        0.776
+      ],
+      "n_flipped": 68,
+      "auc_order0": 0.423,
+      "auc_order1": 0.358,
+      "auc_delta": 0.066,
+      "auc_order_averaged": 0.377,
+      "spearman_between_orders": 0.292,
+      "mean_abs_margin_order0": 0.707,
+      "mean_abs_margin_order1": 1.779,
+      "truth_positive_rate": 0.235,
+      "balance_ok": true
+    }
+  },
+  "G2_channel_auc_best_order": 0.976,
+  "G2_passed": true,
+  "G3_all_balanced": true,
+  "ladder_order0": {
+    "word_lookup": 0.935,
+    "prompt_lookup": 0.571,
+    "own_lookup": 0.872,
+    "own_compare": 0.549,
+    "match": 0.661,
+    "influence": 0.423
+  },
+  "ladder_order1": {
+    "word_lookup": 0.976,
+    "prompt_lookup": 0.968,
+    "own_lookup": 0.699,
+    "own_compare": 0.647,
+    "match": 0.695,
+    "influence": 0.358
+  },
+  "verdict": "MIXED, outside all four registered patterns: presence-detection IVR 0.051, mid-band 0.153-0.694. Report the per-probe table and do not force it into one of the four reads."
+}

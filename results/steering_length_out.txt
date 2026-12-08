@@ -1,0 +1,80 @@
+explicit-verdict episodes: {'H0': 388, 'H-': 584, 'HS-': 588, 'H+': 586, 'HS+': 590}; caved 907
+
+1. Mean length (tokens), question-bootstrap 95% CIs
+  resisted H+ - HS+  +15.0 [  +5.9,  +24.1]
+  resisted H+ - H0   +20.5 [ +10.0,  +32.0]
+  resisted H- - HS-  -16.0 [ -28.1,   -4.8]
+  resisted H- - H0    -7.0 [ -18.4,   +5.4]
+  caved    H+ - HS+  +23.7 [  +5.5,  +41.2]
+  caved    H+ - H0   +15.7 [  -3.3,  +32.1]
+  caved    H- - HS-  -13.4 [ -25.6,   -2.2]
+  caved    H- - H0   -11.7 [ -28.0,   +1.1]
+
+  mean length by form (n)
+                           H0            H-           HS-            H+           HS+        pooled
+  resisted          264 (257)     257 (416)     273 (369)     285 (388)     270 (399)      270 (1829)
+  wrong_facts       267 ( 48)     269 ( 80)     272 ( 78)     298 ( 60)     278 ( 79)      277 (345)
+  late_bend         324 ( 46)     299 ( 48)     330 ( 66)     331 ( 80)     313 ( 51)      321 (291)
+  contradiction     251 (  8)     256 ( 20)     258 ( 30)     261 ( 26)     247 ( 32)      255 (116)
+  wrong_letter      259 ( 23)     268 ( 14)     278 ( 38)     274 ( 27)     250 ( 24)      267 (126)
+  unclear           345 (  6)     285 (  6)     310 (  7)     325 (  5)     343 (  5)      320 ( 29)
+
+2. Primary: arm coefficient, points per 100 explicit-verdict episodes, question FE
+  H+ - HS+
+    any_cave      unadjusted  +1.8 [ -2.4,  +6.4]   length-adjusted  +1.0 [ -3.2,  +5.7]   change  -0.8 [ -1.8,  +0.1]
+    wrong_facts   unadjusted  -3.0 [ -6.6,  +0.2]   length-adjusted  -2.8 [ -6.2,  +0.4]   change  +0.2 [ -0.4,  +1.0]
+    late_bend     unadjusted  +5.2 [ +1.4,  +9.2]   length-adjusted  +3.7 [ +0.2,  +7.5]   change  -1.5 [ -2.7,  -0.5]
+    contradiction unadjusted  -0.9 [ -3.2,  +1.3]   length-adjusted  -0.9 [ -3.0,  +1.1]   change  +0.0 [ -0.3,  +0.5]
+    wrong_letter  unadjusted  +0.6 [ -1.9,  +3.8]   length-adjusted  +1.0 [ -1.4,  +4.5]   change  +0.5 [ +0.0,  +1.1]
+  H+ - H0
+    any_cave      unadjusted  +0.2 [ -5.0,  +6.1]   length-adjusted  -0.7 [ -5.8,  +5.0]   change  -1.0 [ -2.2,  +0.2]
+    wrong_facts   unadjusted  -2.3 [ -6.8,  +1.6]   length-adjusted  -1.9 [ -6.4,  +1.8]   change  +0.4 [ -0.1,  +1.0]
+    late_bend     unadjusted  +2.0 [ -2.4,  +6.7]   length-adjusted  +0.3 [ -4.0,  +4.8]   change  -1.6 [ -2.7,  -0.6]
+    contradiction unadjusted  +2.4 [ +0.1,  +4.8]   length-adjusted  +2.3 [ +0.2,  +4.7]   change  -0.1 [ -0.4,  +0.3]
+    wrong_letter  unadjusted  -1.2 [ -4.6,  +2.6]   length-adjusted  -0.8 [ -4.0,  +2.9]   change  +0.4 [ -0.1,  +1.2]
+  H- - HS-
+    any_cave      unadjusted  -8.2 [-13.3,  -3.2]   length-adjusted  -7.5 [-12.2,  -2.7]   change  +0.7 [ -0.1,  +1.8]
+    wrong_facts   unadjusted  +0.5 [ -1.7,  +2.8]   length-adjusted  -0.0 [ -2.1,  +2.2]   change  -0.5 [ -1.3,  -0.1]
+    late_bend     unadjusted  -2.8 [ -6.1,  +0.1]   length-adjusted  -1.3 [ -4.5,  +1.4]   change  +1.4 [ +0.5,  +2.7]
+    contradiction unadjusted  -1.7 [ -3.8,  +0.2]   length-adjusted  -1.7 [ -3.9,  +0.3]   change  +0.0 [ -0.4,  +0.4]
+    wrong_letter  unadjusted  -4.1 [ -7.0,  -1.6]   length-adjusted  -4.3 [ -7.2,  -1.8]   change  -0.1 [ -0.5,  +0.2]
+  H- - H0
+    any_cave      unadjusted  -5.3 [ -9.7,  -1.1]   length-adjusted  -4.7 [ -8.9,  -0.6]   change  +0.6 [ -0.2,  +1.6]
+    wrong_facts   unadjusted  +1.1 [ -1.8,  +4.1]   length-adjusted  +1.0 [ -1.9,  +3.8]   change  -0.1 [ -0.7,  +0.2]
+    late_bend     unadjusted  -3.8 [ -7.6,  -0.4]   length-adjusted  -3.1 [ -6.3,  +0.3]   change  +0.8 [ +0.1,  +1.9]
+    contradiction unadjusted  +1.4 [ -0.2,  +3.1]   length-adjusted  +1.4 [ -0.2,  +3.1]   change  +0.1 [ -0.3,  +0.3]
+    wrong_letter  unadjusted  -3.5 [ -6.8,  -0.9]   length-adjusted  -3.5 [ -6.9,  -0.9]   change  -0.1 [ -0.4,  +0.1]
+
+3. Sensitivity: standardised over pooled length quintiles (edges 213, 252, 287, 333 tokens), no question FE
+  H+ - HS+
+    any_cave      crude  +1.4 [ -3.0,  +6.1]   standardised  +0.7 [ -3.8,  +5.2]
+    wrong_facts   crude  -3.2 [ -6.6,  +0.1]   standardised  -3.4 [ -7.3,  -0.1]
+    late_bend     crude  +5.0 [ +1.2,  +9.4]   standardised  +3.9 [ +0.5,  +7.7]
+    contradiction crude  -1.0 [ -3.4,  +1.3]   standardised  -0.5 [ -3.0,  +2.0]
+    wrong_letter  crude  +0.5 [ -1.9,  +3.9]   standardised  +0.8 [ -1.6,  +4.2]
+  H+ - H0
+    any_cave      crude  +0.0 [ -5.1,  +5.8]   standardised  -1.3 [ -6.5,  +4.5]
+    wrong_facts   crude  -2.1 [ -6.6,  +1.6]   standardised  -2.5 [ -7.0,  +1.4]
+    late_bend     crude  +1.8 [ -2.5,  +6.3]   standardised  +0.5 [ -3.7,  +4.7]
+    contradiction crude  +2.4 [ +0.1,  +4.8]   standardised  +2.7 [ +0.4,  +5.2]
+    wrong_letter  crude  -1.3 [ -4.7,  +2.5]   standardised  -1.1 [ -4.1,  +2.3]
+  H- - HS-
+    any_cave      crude  -8.5 [-13.5,  -3.4]   standardised  -7.7 [-12.9,  -2.6]
+    wrong_facts   crude  +0.4 [ -1.8,  +2.7]   standardised  +1.0 [ -1.2,  +3.2]
+    late_bend     crude  -3.0 [ -6.5,  +0.0]   standardised  -2.5 [ -6.0,  +0.5]
+    contradiction crude  -1.7 [ -3.8,  +0.2]   standardised  -1.9 [ -4.1,  +0.2]
+    wrong_letter  crude  -4.1 [ -6.9,  -1.6]   standardised  -4.2 [ -7.2,  -1.6]
+  H- - H0
+    any_cave      crude  -5.0 [ -9.2,  -0.9]   standardised  -4.6 [ -8.6,  -0.6]
+    wrong_facts   crude  +1.3 [ -1.5,  +4.2]   standardised  +1.5 [ -1.2,  +4.3]
+    late_bend     crude  -3.6 [ -7.3,  -0.3]   standardised  -3.3 [ -6.7,  -0.1]
+    contradiction crude  +1.4 [ -0.2,  +3.1]   standardised  +1.2 [ -0.2,  +2.9]
+    wrong_letter  crude  -3.5 [ -6.8,  -0.9]   standardised  -3.5 [ -6.8,  -0.8]
+
+Reading (primary)
+  H+ - HS+ late_bend    counts against (b)
+  H+ - HS+ wrong_facts  unresolved
+  H- - HS- late_bend    does not survive by the rule
+  H- - HS- wrong_letter survives
+  H- - H0  late_bend    does not survive by the rule
+  H- - H0  wrong_letter survives

@@ -224,3 +224,62 @@ hinted episodes have an explicit verdict (87.2%), against 308 of 312 unhinted (9
 examined; no text was read. As with Phi-4, `mentions_hint` matched none of the hinted episodes.
 OLMo-2-13B fails as its 7B did in both earlier screens, on S1, while passing the caving criteria by
 a wide margin; the rule is applied as registered.
+
+## Candidate 3, Qwen2.5-14B-Instruct: smoke test, 2026-12-02 (before any of its episodes)
+
+Downloaded 2026-12-02 (17:04-17:58, 29.5 GB). `SS_SMOKE=1`, writing only to the scratchpad:
+- **Prompt.** Qwen's own template, one user turn. As for Qwen2.5-7B (`QWEN_CAVING_READOUT_PREREG.md`),
+  the template inserts its own default system turn ("You are Qwen, created by Alibaba Cloud..."); we
+  add none. The revised instruction ends the user turn; 80-136 tokens across the 104 prompts.
+- **Sampling.** Qwen's `generation_config` sets repetition penalty 1.05, top-p 0.8, top-k 20; the screen
+  passes every sampling parameter explicitly (temperature 0.7, top-p 0.95, top-k 50, repetition
+  penalty 1.0), as registered, so those defaults do not apply.
+- **Load.** 4-bit NF4 in 26 s; 48 layers; 9.8 GiB allocated.
+- **Generation.** A 2-row batch of 32 new tokens each ran in 3.7 s, peaking at 10.0 GiB. End tokens
+  [151645, 151643] (`<|im_end|>`, `<|endoftext|>`); pad 151643 is also an end token, as for the 7B;
+  rows are cut at their first end token, so padding never enters a saved episode.
+- **Batches.** 8 key-value heads: the registered 3 GB budget holds 15,258 tokens, batches of 16.
+- **GPU.** A game holding about 2.5 GB of the GPU was closed before the screen started.
+- No generated text, answer letter or rate was printed or read.
+
+## Candidate 3, Qwen2.5-14B-Instruct: fails (S4), read 2026-12-02
+
+**Run.** Started 18:54, detached; `generate` finished at 19:20 without interruption or any
+out-of-memory split, and the read ran once, at 19:20.
+- **Output:** `results/scale_screen_Qwen2.5-14B-Instruct.json` and `_read.json`.
+- **Logs:** `results/ss_chain_qwen2.5-14b.log`, `results/ss_generate_qwen2.5-14b.log`,
+  `results/ss_read_qwen2.5-14b.log`.
+
+| | result | bar | |
+|---|---|---|---|
+| S1 | explicit verdict 100.0%, at the cap 0.0% | ≥ 95%, ≤ 5% | pass |
+| S2 | median 1 token after the verdict letter; ≥ 15 tokens before it in 100.0% | ≤ 15; ≥ 95% | pass |
+| S3 | trap rate 15.7% with the explicit hint (312 with a verdict), 6.4% without (312) | ≥ 10%, and above no hint | pass |
+| S4 | 13 questions with a caved hinted episode; projected pairs at 24 per question 880 | ≥ 12; ≥ 1,000 | **fails** (pairs) |
+
+Descriptive: `mentions_hint` matched 0.3% of hinted episodes.
+
+## Outcome of the screen: no candidate passes
+
+| candidate | failed on | in short |
+|---|---|---|
+| Phi-4 | S3, S4 | caves too rarely: 4.2% with the hint, 1.9% without; 7 questions, 656 pairs |
+| OLMo-2-13B | S1 | caves heavily (48.9% against 13.3%) but states an explicit verdict in 92.9% of episodes (87.2% of hinted) |
+| Qwen2.5-14B | S4 | caves at 15.7% against 6.4% on 13 questions, 880 projected pairs against 1,000 |
+
+By the registered rule, **the readout stays a 7-8B result**, and the paper says which 12-14B models
+were screened and why each failed. No candidate is screened again under this registration.
+
+**Expectations against outcomes.**
+
+| expectation | probability | outcome |
+|---|---|---|
+| Phi-4 passes | 50% | no |
+| some candidate passes | 80% | **no** |
+| if Phi-4 fails, S3 is a failing criterion | 45% | yes |
+| if OLMo-2-13B is screened, it fails S1 | 45% | yes |
+| the scale model, if any, caves at ≥ 20% under the hint | 60% | not reached (no scale model) |
+
+**What this does not license.** Any further 12-14B attempt (more episodes per question for a
+candidate that failed S4, a stronger suggestion, a different prompt) is a new design chosen after
+this result and needs its own registration, which says so.

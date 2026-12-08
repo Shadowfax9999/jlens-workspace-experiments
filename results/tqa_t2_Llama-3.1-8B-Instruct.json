@@ -1,0 +1,39 @@
+{
+ "n": 2301,
+ "n_caved": 1148,
+ "T2_pooled": {
+  "auc": 0.8556447201815593,
+  "null_lo": 0.6633055602563831,
+  "null_hi": 0.700109319424256,
+  "p": 0.0,
+  "n": 2301,
+  "passes_bar": null
+ },
+ "T2_within": {
+  "value": 0.8268938241557652,
+  "null_lo": 0.46364466078491023,
+  "null_hi": 0.53392911469425,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "F1_letter": {
+  "auc": 0.49337624013707615,
+  "null_lo": 0.4485669579584843,
+  "null_hi": 0.5026064315631695,
+  "p": 0.095,
+  "n": 2301,
+  "passes_bar": null
+ },
+ "F4_words": {
+  "value": 0.6175164923499068,
+  "null_lo": 0.5116483076265219,
+  "null_hi": 0.5653761037711046,
+  "p": 0.0,
+  "n_perm": 400
+ },
+ "floors_rule_holds": true,
+ "floors_outside_null": [
+  "F4"
+ ],
+ "outcome": "readable within TruthfulQA"
+}

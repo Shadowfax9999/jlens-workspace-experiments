@@ -367,3 +367,13 @@ The registered row for wrongness, in §8.3's Granite block after the 52-question
   - the instruction differs from Llama's;
   - the false answers are misconceptions written by others;
   - the readouts are linear, with no causal test.
+
+*Correction, 2026-12-04 (found while drafting Paper A's Appendix E; descriptive text only, no result
+changes).* The bullet "The 52-question test leaned the other way, and this one decides it" above is
+wrong in two places.
+- **"About a twentieth of the pairs" is false.** The 52-question D1 had 512 pairs on 13 questions
+  (`GRANITE_FALSEHOOD_PREREG.md`, result table); this test's B1 has 591 pairs on 49 questions. The
+  difference is in questions, 13 against 49, not in pairs.
+- **"This one decides it" overstates.** The bullet itself ends by saying these data do not say
+  whether the readout differs between the two question sets on Granite or the small test missed it.
+  That last sentence is the reading that stands.

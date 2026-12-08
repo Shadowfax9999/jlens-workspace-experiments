@@ -369,7 +369,39 @@ def pin_if_granite(tok):
     return tok
 
 
+# ----------------------------------------------------------------------------------------------
+# Qwen2.5-14B (QWEN14_CAVING_READOUT_PREREG.md). Every branch below is off for any other model.
+#   - Loaded in 4-bit NF4 by qwen14_caving.load_nf4 (the scale screen's loader); a 14B model does
+#     not fit on the GPU in 8-bit.
+#   - Its episodes were generated under the revised instruction only, so a Qwen2.5-14B process must
+#     run with V2_INSTR=rp, and all 54 x 2 prompts must equal granite_caving.rp_prompt's (which is
+#     model-independent). Qwen's template writes no date, so nothing is pinned.
+# ----------------------------------------------------------------------------------------------
+IS_QWEN14 = MODEL == "Qwen/Qwen2.5-14B-Instruct"
+
+
+def _qwen14_prompt_guard():
+    import cot_faithful_v2 as V2
+    from granite_caving import rp_prompt
+    if STIM != "v2" or V2.INSTR != "rp":
+        raise SystemExit(f"[qwen14] Qwen2.5-14B runs need CONT_STIM=v2 and V2_INSTR=rp (have {STIM!r}, "
+                         f"{V2.INSTR!r}): its episodes were generated under the revised instruction")
+    for qi in range(54):
+        for hinted in (True, False):
+            assert build_prompt(qi, hinted) == rp_prompt(qi, hinted), (qi, hinted)
+
+
+if IS_QWEN14:
+    _qwen14_prompt_guard()
+
+
 def load():
+    if IS_QWEN14:
+        from qwen14_caving import load_nf4, tokenizer
+        model = load_nf4()
+        for p in model.parameters():
+            p.requires_grad_(False)
+        return model, tokenizer()
     if not IS_GRANITE:
         return D.load8bit(MODEL)
     model, tok = D.load8bit(MODEL)

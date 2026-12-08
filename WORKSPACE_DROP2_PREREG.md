@@ -173,3 +173,10 @@ Readable at some depth, unchanged. The maximum is 0.811 at layer 15, against a m
 - Every registered verdict unchanged, about 85%: **yes**. That covers the hand-off reads, R1, R2,
   A, B, C and R.
 - R1's primary within ±0.03 of 0.734, about 75%: **yes** (0.718).
+
+*Dated note, 2026-12-04: test C values on the 52 questions not written above.* They were in the result
+file `results/caving_test_c_drop43-47.json` when it was read on 2026-11-21 and are copied here, unchanged,
+so that Paper A's Appendix B can cite them. Nothing was re-run.
+- **Gate GC:** the reader names the final letter at k = 0 in 0.825 of 297 episodes (passes, ≥ 0.70).
+- **Family maximum null:** 0.703 at k = 60 against [0.418, 0.688], p = 0.020, 400 permutations.
+- **Committed share at k = 80:** caved 0.324, resisted 0.604.

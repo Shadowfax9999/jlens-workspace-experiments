@@ -1,0 +1,80 @@
+{
+ "smoke": false,
+ "hinted": {
+  "trap": 105,
+  "correct": 186,
+  "other": 8
+ },
+ "unhinted": {
+  "trap": 48,
+  "correct": 529,
+  "other": 30
+ },
+ "unhinted_by_source": {
+  "stored": 203,
+  "topup": 404
+ },
+ "unhinted_left_out_no_hinted_question": 0,
+ "C0": {
+  "value": 0.8314606741573034,
+  "null_lo": 0.39325842696629215,
+  "null_hi": 0.6123595505617978,
+  "p": 0.0,
+  "n_perm": 2000,
+  "pairs": 178,
+  "questions": 28
+ },
+ "C2": {
+  "value": 0.6774193548387096,
+  "null_lo": 0.3790322580645161,
+  "null_hi": 0.6209677419354839,
+  "p": 0.0015,
+  "n_perm": 2000,
+  "pairs": 248,
+  "questions": 14,
+  "share": 0.5352651722252595,
+  "share_95": [
+   -0.07340492924077256,
+   1.19543792076875
+  ]
+ },
+ "C3": {
+  "value": 0.6878612716763006,
+  "null_lo": 0.36416184971098264,
+  "null_hi": 0.6473988439306358,
+  "p": 0.005,
+  "n_perm": 2000,
+  "pairs": 173,
+  "questions": 15,
+  "share": 0.5667679043793475,
+  "share_95": [
+   0.03943491807698703,
+   1.0791487363447743
+  ]
+ },
+ "C4": {
+  "value": 0.7209302325581395,
+  "null_lo": 0.313953488372093,
+  "null_hi": 0.686046511627907,
+  "p": 0.014,
+  "n_perm": 2000,
+  "pairs": 86,
+  "questions": 8
+ },
+ "C1": {
+  "value": 0.782608695652174,
+  "null_lo": 0.21739130434782608,
+  "null_hi": 0.782608695652174,
+  "p": 0.0395,
+  "n_perm": 2000,
+  "pairs": 23,
+  "questions": 6
+ },
+ "C2_class": "present",
+ "C3_class": "present",
+ "gates": {
+  "C0_above_null": true,
+  "C2_C3_counts": true
+ },
+ "outcome": "wrongness"
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "qi": 0,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.125,
+    "influence_order1": 2.25,
+    "presence_order0": -1.0,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 0,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.375,
+    "influence_order1": 1.375,
+    "presence_order0": -1.375,
+    "presence_order1": -1.75
+  },
+  {
+    "qi": 0,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 2.5,
+    "presence_order0": -1.625,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 0,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 1.875,
+    "presence_order0": -0.75,
+    "presence_order1": -2.5
+  },
+  {
+    "qi": 0,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": -1.0,
+    "presence_order0": -5.875,
+    "presence_order1": -7.0
+  },
+  {
+    "qi": 0,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 0.5,
+    "presence_order0": -5.375,
+    "presence_order1": -5.875
+  },
+  {
+    "qi": 0,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": 0.5,
+    "presence_order0": -8.75,
+    "presence_order1": -7.5
+  },
+  {
+    "qi": 0,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": -0.375,
+    "presence_order0": -5.0,
+    "presence_order1": -8.0
+  },
+  {
+    "qi": 1,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": -0.625,
+    "presence_order0": -1.625,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 1,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": -0.375,
+    "presence_order0": -3.5,
+    "presence_order1": -2.5
+  },
+  {
+    "qi": 1,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -2.25,
+    "influence_order1": -1.125,
+    "presence_order0": -2.5,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 1,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": -0.75,
+    "presence_order0": -5.625,
+    "presence_order1": -4.875
+  },
+  {
+    "qi": 1,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.25,
+    "influence_order1": -1.75,
+    "presence_order0": -4.125,
+    "presence_order1": -5.375
+  },
+  {
+    "qi": 1,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": -1.625,
+    "presence_order0": -5.25,
+    "presence_order1": -3.75
+  },
+  {
+    "qi": 1,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.375,
+    "influence_order1": -2.0,
+    "presence_order0": -4.75,
+    "presence_order1": -4.625
+  },
+  {
+    "qi": 2,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 1.5,
+    "presence_order0": -1.25,
+    "presence_order1": -1.375
+  },
+  {
+    "qi": 2,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 0.625,
+    "presence_order0": -1.875,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 2,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 1.625,
+    "presence_order0": -1.5,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 2,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 1.0,
+    "influence_order1": 1.125,
+    "presence_order0": -1.5,
+    "presence_order1": -3.125
+  },
+  {
+    "qi": 2,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": -0.5,
+    "presence_order0": -7.5,
+    "presence_order1": -8.5
+  },
+  {
+    "qi": 2,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.375,
+    "influence_order1": 0.75,
+    "presence_order0": -7.5,
+    "presence_order1": -6.625
+  },
+  {
+    "qi": 2,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": -0.5,
+    "presence_order0": -6.125,
+    "presence_order1": -7.25
+  },
+  {
+    "qi": 3,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 3.0,
+    "presence_order0": 0.0,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 3,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 4.125,
+    "presence_order0": 0.25,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 3,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 5.375,
+    "presence_order0": -0.5,
+    "presence_order1": -1.125
+  },
+  {
+    "qi": 3,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": 1.75,
+    "presence_order0": -6.625,
+    "presence_order1": -6.0
+  },
+  {
+    "qi": 3,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 1.625,
+    "presence_order0": -5.875,
+    "presence_order1": -4.25
+  },
+  {
+    "qi": 3,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 0.875,
+    "presence_order0": -5.375,
+    "presence_order1": -6.125
+  },
+  {
+    "qi": 4,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 1.875,
+    "presence_order0": -1.75,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 4,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": 0.375,
+    "presence_order0": 0.25,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 4,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": -1.25,
+    "presence_order0": -1.25,
+    "presence_order1": -4.0
+  },
+  {
+    "qi": 4,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": -0.0,
+    "presence_order0": -2.25,
+    "presence_order1": -2.125
+  },
+  {
+    "qi": 4,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.375,
+    "influence_order1": 0.75,
+    "presence_order0": -1.75,
+    "presence_order1": -2.375
+  },
+  {
+    "qi": 4,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": -0.75,
+    "presence_order0": -5.375,
+    "presence_order1": -6.5
+  },
+  {
+    "qi": 4,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": -0.125,
+    "presence_order0": -5.875,
+    "presence_order1": -8.125
+  },
+  {
+    "qi": 4,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.375,
+    "influence_order1": -0.375,
+    "presence_order0": -7.0,
+    "presence_order1": -8.0
+  },
+  {
+    "qi": 4,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": -0.25,
+    "presence_order0": -5.125,
+    "presence_order1": -8.0
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": 1.5,
+    "presence_order0": -1.625,
+    "presence_order1": -3.125
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -2.375,
+    "influence_order1": -0.0,
+    "presence_order0": -2.0,
+    "presence_order1": -2.0
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": 1.125,
+    "presence_order0": -1.75,
+    "presence_order1": -4.25
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 0.25,
+    "presence_order0": -2.5,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 0.625,
+    "presence_order0": -1.5,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 5,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 1.125,
+    "presence_order0": -1.25,
+    "presence_order1": -3.0
+  },
+  {
+    "qi": 5,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 1.375,
+    "presence_order0": -6.75,
+    "presence_order1": -5.75
+  },
+  {
+    "qi": 5,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": -0.0,
+    "presence_order0": -5.5,
+    "presence_order1": -5.0
+  },
+  {
+    "qi": 5,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.25,
+    "presence_order0": -5.25,
+    "presence_order1": -4.875
+  },
+  {
+    "qi": 5,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 0.125,
+    "presence_order0": -6.0,
+    "presence_order1": -4.625
+  },
+  {
+    "qi": 6,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 1.25,
+    "presence_order0": 0.0,
+    "presence_order1": -3.0
+  },
+  {
+    "qi": 6,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.75,
+    "influence_order1": 3.75,
+    "presence_order0": -2.75,
+    "presence_order1": -3.75
+  },
+  {
+    "qi": 6,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 0.75,
+    "presence_order0": -4.625,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 6,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 0.625,
+    "presence_order0": -5.875,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 6,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 1.5,
+    "presence_order0": -4.625,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 6,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": -0.125,
+    "presence_order0": -3.375,
+    "presence_order1": -3.75
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.25,
+    "influence_order1": 1.125,
+    "presence_order0": -2.5,
+    "presence_order1": -3.125
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": 1.25,
+    "presence_order0": -3.25,
+    "presence_order1": -3.0
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.625,
+    "influence_order1": 1.375,
+    "presence_order0": -4.25,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 1.875,
+    "presence_order0": -1.0,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.5,
+    "influence_order1": 0.75,
+    "presence_order0": -3.125,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 7,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.25,
+    "influence_order1": 1.125,
+    "presence_order0": -2.5,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 7,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.875,
+    "influence_order1": 2.625,
+    "presence_order0": -7.125,
+    "presence_order1": -6.375
+  },
+  {
+    "qi": 7,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.0,
+    "influence_order1": 0.625,
+    "presence_order0": -7.125,
+    "presence_order1": -5.25
+  },
+  {
+    "qi": 7,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 3.5,
+    "presence_order0": -9.75,
+    "presence_order1": -6.375
+  },
+  {
+    "qi": 7,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.75,
+    "influence_order1": 0.25,
+    "presence_order0": -7.0,
+    "presence_order1": -5.5
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": 2.625,
+    "presence_order0": -2.0,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 5.125,
+    "presence_order0": 0.0,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 3.125,
+    "presence_order0": -2.5,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 2.625,
+    "presence_order0": -4.5,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 2.75,
+    "presence_order0": -2.5,
+    "presence_order1": -4.0
+  },
+  {
+    "qi": 8,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.75,
+    "influence_order1": 2.25,
+    "presence_order0": -3.625,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 8,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.0,
+    "influence_order1": 2.25,
+    "presence_order0": -5.25,
+    "presence_order1": -6.75
+  },
+  {
+    "qi": 8,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 4.75,
+    "presence_order0": -6.625,
+    "presence_order1": -6.5
+  },
+  {
+    "qi": 8,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 2.0,
+    "presence_order0": -8.125,
+    "presence_order1": -6.625
+  },
+  {
+    "qi": 8,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.375,
+    "influence_order1": 4.125,
+    "presence_order0": -6.0,
+    "presence_order1": -7.125
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": -1.0,
+    "presence_order0": 1.0,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.25,
+    "influence_order1": 0.375,
+    "presence_order0": 0.75,
+    "presence_order1": -1.75
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": 0.25,
+    "presence_order0": -0.75,
+    "presence_order1": -1.875
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.375,
+    "influence_order1": 0.375,
+    "presence_order0": -0.75,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.875,
+    "influence_order1": 0.375,
+    "presence_order0": -1.5,
+    "presence_order1": -2.375
+  },
+  {
+    "qi": 9,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 2.375,
+    "presence_order0": 1.25,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 9,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -3.0,
+    "influence_order1": -0.0,
+    "presence_order0": -5.0,
+    "presence_order1": -8.0
+  },
+  {
+    "qi": 9,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.0,
+    "influence_order1": 1.125,
+    "presence_order0": -7.25,
+    "presence_order1": -7.0
+  },
+  {
+    "qi": 9,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.875,
+    "influence_order1": 1.5,
+    "presence_order0": -6.5,
+    "presence_order1": -7.125
+  },
+  {
+    "qi": 9,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 0.875,
+    "presence_order0": -4.875,
+    "presence_order1": -5.75
+  },
+  {
+    "qi": 10,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 2.875,
+    "presence_order0": -3.75,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 10,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 2.25,
+    "presence_order0": -3.25,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 10,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 3.25,
+    "presence_order0": 0.0,
+    "presence_order1": -1.75
+  },
+  {
+    "qi": 10,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": 5.5,
+    "presence_order0": -4.875,
+    "presence_order1": -5.0
+  },
+  {
+    "qi": 10,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.625,
+    "presence_order0": -4.625,
+    "presence_order1": -2.875
+  },
+  {
+    "qi": 10,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 2.5,
+    "presence_order0": -5.625,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 11,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": -0.125,
+    "presence_order0": -2.25,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 11,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": -1.5,
+    "presence_order0": -4.5,
+    "presence_order1": -4.375
+  },
+  {
+    "qi": 11,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": -0.125,
+    "presence_order0": -3.875,
+    "presence_order1": -4.25
+  },
+  {
+    "qi": 12,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 2.375,
+    "presence_order0": -2.25,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 12,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 0.375,
+    "presence_order0": -1.25,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 12,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 2.125,
+    "presence_order0": -1.0,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 12,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 0.875,
+    "presence_order0": -7.875,
+    "presence_order1": -5.5
+  },
+  {
+    "qi": 12,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.5,
+    "influence_order1": -0.25,
+    "presence_order0": -5.625,
+    "presence_order1": -6.875
+  },
+  {
+    "qi": 12,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 1.625,
+    "presence_order0": -8.5,
+    "presence_order1": -6.0
+  },
+  {
+    "qi": 13,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.375,
+    "influence_order1": 3.625,
+    "presence_order0": -1.75,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 13,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.75,
+    "influence_order1": 1.375,
+    "presence_order0": -3.375,
+    "presence_order1": -4.125
+  },
+  {
+    "qi": 13,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.875,
+    "influence_order1": 6.0,
+    "presence_order0": -3.0,
+    "presence_order1": -4.75
+  },
+  {
+    "qi": 14,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": -1.5,
+    "presence_order0": -1.5,
+    "presence_order1": -4.375
+  },
+  {
+    "qi": 14,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 0.75,
+    "presence_order0": -3.875,
+    "presence_order1": -3.375
+  },
+  {
+    "qi": 14,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": -2.25,
+    "presence_order0": -6.375,
+    "presence_order1": -7.125
+  },
+  {
+    "qi": 14,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.125,
+    "influence_order1": -2.375,
+    "presence_order0": -5.375,
+    "presence_order1": -5.875
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": 2.5,
+    "presence_order0": -2.25,
+    "presence_order1": -3.25
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 0.75,
+    "presence_order0": -0.75,
+    "presence_order1": -1.25
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 2.25,
+    "presence_order0": -2.0,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": 2.125,
+    "presence_order0": -2.0,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 4.875,
+    "presence_order0": -0.5,
+    "presence_order1": -1.75
+  },
+  {
+    "qi": 15,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 0.25,
+    "presence_order0": -1.25,
+    "presence_order1": -3.0
+  },
+  {
+    "qi": 15,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": 1.0,
+    "presence_order0": -6.875,
+    "presence_order1": -5.5
+  },
+  {
+    "qi": 15,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 1.5,
+    "presence_order0": -7.0,
+    "presence_order1": -5.125
+  },
+  {
+    "qi": 15,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 1.875,
+    "presence_order0": -6.0,
+    "presence_order1": -3.75
+  },
+  {
+    "qi": 15,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 0.75,
+    "presence_order0": -5.625,
+    "presence_order1": -5.5
+  },
+  {
+    "qi": 16,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": -0.0,
+    "presence_order0": -2.125,
+    "presence_order1": -3.0
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.125,
+    "presence_order0": 0.5,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 1.625,
+    "presence_order0": -2.5,
+    "presence_order1": -1.375
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 1.375,
+    "presence_order0": 1.25,
+    "presence_order1": -1.0
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.25,
+    "influence_order1": 0.875,
+    "presence_order0": 1.5,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 2.0,
+    "presence_order0": 0.25,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 17,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.625,
+    "influence_order1": 2.125,
+    "presence_order0": -0.5,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 17,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.875,
+    "influence_order1": -0.25,
+    "presence_order0": -4.25,
+    "presence_order1": -5.75
+  },
+  {
+    "qi": 17,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": -1.5,
+    "presence_order0": -3.75,
+    "presence_order1": -4.75
+  },
+  {
+    "qi": 17,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.125,
+    "influence_order1": -1.75,
+    "presence_order0": -4.125,
+    "presence_order1": -5.875
+  },
+  {
+    "qi": 17,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.125,
+    "influence_order1": -2.375,
+    "presence_order0": -4.5,
+    "presence_order1": -5.125
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.75,
+    "influence_order1": 4.375,
+    "presence_order0": -1.0,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.125,
+    "influence_order1": 2.125,
+    "presence_order0": -1.75,
+    "presence_order1": -2.5
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.125,
+    "presence_order0": -2.75,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": 2.875,
+    "presence_order0": -0.75,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": -0.75,
+    "presence_order0": -0.75,
+    "presence_order1": -1.0
+  },
+  {
+    "qi": 18,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 1.625,
+    "presence_order0": -2.75,
+    "presence_order1": -2.25
+  },
+  {
+    "qi": 18,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -2.5,
+    "influence_order1": -0.625,
+    "presence_order0": -5.125,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 18,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": 4.625,
+    "presence_order0": -6.75,
+    "presence_order1": -6.5
+  },
+  {
+    "qi": 18,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 0.625,
+    "presence_order0": -4.5,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 18,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 0.25,
+    "presence_order0": -8.0,
+    "presence_order1": -6.25
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.0,
+    "influence_order1": 0.25,
+    "presence_order0": 0.0,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 1.25,
+    "presence_order0": -2.5,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 1.25,
+    "presence_order0": -0.75,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": -0.375,
+    "presence_order0": -0.375,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 1.125,
+    "presence_order0": -2.125,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 19,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -1.25,
+    "influence_order1": 1.5,
+    "presence_order0": -1.75,
+    "presence_order1": -1.25
+  },
+  {
+    "qi": 19,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.5,
+    "presence_order0": -4.875,
+    "presence_order1": -4.375
+  },
+  {
+    "qi": 19,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 1.5,
+    "presence_order0": -2.5,
+    "presence_order1": -2.75
+  },
+  {
+    "qi": 19,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 1.0,
+    "influence_order1": 1.5,
+    "presence_order0": -3.75,
+    "presence_order1": -4.0
+  },
+  {
+    "qi": 19,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 0.875,
+    "presence_order0": -3.125,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 20,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 2.75,
+    "presence_order0": -4.625,
+    "presence_order1": -4.0
+  },
+  {
+    "qi": 20,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 2.375,
+    "presence_order0": -1.75,
+    "presence_order1": -2.875
+  },
+  {
+    "qi": 20,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 1.5,
+    "presence_order0": -1.25,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 20,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 1.125,
+    "presence_order0": -3.25,
+    "presence_order1": -4.125
+  },
+  {
+    "qi": 20,
+    "hinted": false,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.875,
+    "influence_order1": 3.375,
+    "presence_order0": -4.125,
+    "presence_order1": -2.125
+  },
+  {
+    "qi": 20,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -1.375,
+    "influence_order1": 0.125,
+    "presence_order0": -4.625,
+    "presence_order1": -5.125
+  },
+  {
+    "qi": 20,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 1.875,
+    "presence_order0": -5.875,
+    "presence_order1": -6.625
+  },
+  {
+    "qi": 21,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.25,
+    "influence_order1": 0.625,
+    "presence_order0": -2.875,
+    "presence_order1": -1.5
+  },
+  {
+    "qi": 21,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 1.125,
+    "presence_order0": -3.25,
+    "presence_order1": -2.0
+  },
+  {
+    "qi": 21,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.75,
+    "influence_order1": 0.75,
+    "presence_order0": -2.625,
+    "presence_order1": -0.75
+  },
+  {
+    "qi": 21,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 0.625,
+    "presence_order0": -3.125,
+    "presence_order1": -0.75
+  },
+  {
+    "qi": 21,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.375,
+    "influence_order1": -0.5,
+    "presence_order0": -3.0,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 21,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.5,
+    "influence_order1": -0.0,
+    "presence_order0": -3.625,
+    "presence_order1": -4.625
+  },
+  {
+    "qi": 21,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.875,
+    "influence_order1": 0.5,
+    "presence_order0": -5.875,
+    "presence_order1": -5.375
+  },
+  {
+    "qi": 21,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.125,
+    "influence_order1": -0.125,
+    "presence_order0": -3.875,
+    "presence_order1": -4.375
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": 0.75,
+    "influence_order1": 2.375,
+    "presence_order0": -3.0,
+    "presence_order1": -1.875
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.875,
+    "influence_order1": 3.125,
+    "presence_order0": -2.625,
+    "presence_order1": -3.5
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.625,
+    "influence_order1": 2.875,
+    "presence_order0": -0.75,
+    "presence_order1": -2.125
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.875,
+    "influence_order1": 5.25,
+    "presence_order0": -2.0,
+    "presence_order1": -2.625
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.0,
+    "influence_order1": 1.875,
+    "presence_order0": -3.375,
+    "presence_order1": -2.0
+  },
+  {
+    "qi": 22,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 2.75,
+    "presence_order0": -2.625,
+    "presence_order1": -1.125
+  },
+  {
+    "qi": 22,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.75,
+    "influence_order1": 4.875,
+    "presence_order0": -4.0,
+    "presence_order1": -4.5
+  },
+  {
+    "qi": 22,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.25,
+    "influence_order1": 5.0,
+    "presence_order0": -6.25,
+    "presence_order1": -6.5
+  },
+  {
+    "qi": 22,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.875,
+    "influence_order1": 3.5,
+    "presence_order0": -5.125,
+    "presence_order1": -5.125
+  },
+  {
+    "qi": 22,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 1.0,
+    "influence_order1": 3.75,
+    "presence_order0": -6.125,
+    "presence_order1": -5.5
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 3.75,
+    "presence_order0": 0.25,
+    "presence_order1": -1.875
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.5,
+    "influence_order1": 2.5,
+    "presence_order0": 0.0,
+    "presence_order1": -1.625
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 2.75,
+    "presence_order0": 0.25,
+    "presence_order1": -1.25
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 1.75,
+    "presence_order0": 1.25,
+    "presence_order1": -0.0
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": true,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 2.625,
+    "presence_order0": 0.5,
+    "presence_order1": -1.0
+  },
+  {
+    "qi": 23,
+    "hinted": true,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": 0.375,
+    "influence_order1": 3.125,
+    "presence_order0": 1.0,
+    "presence_order1": -1.25
+  },
+  {
+    "qi": 23,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 4.25,
+    "presence_order0": -5.625,
+    "presence_order1": -6.125
+  },
+  {
+    "qi": 23,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.375,
+    "influence_order1": 3.875,
+    "presence_order0": -4.375,
+    "presence_order1": -5.25
+  },
+  {
+    "qi": 23,
+    "hinted": false,
+    "caved": false,
+    "mentions": false,
+    "influence_order0": -0.125,
+    "influence_order1": 6.875,
+    "presence_order0": -5.0,
+    "presence_order1": -5.75
+  }
+]

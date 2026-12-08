@@ -1,0 +1,39 @@
+{
+ "n": 2484,
+ "n_caved": 372,
+ "n_train": 2487,
+ "n_perm": 2000,
+ "seed": 4662,
+ "pairs": {
+  "within": [
+   3464,
+   19
+  ],
+  "within_known": [
+   2846,
+   14
+  ]
+ },
+ "within": {
+  "value": 0.8065819861431871,
+  "null_lo": 0.43475028868360277,
+  "null_hi": 0.5701501154734411,
+  "p": 0.0,
+  "n_perm": 2000,
+  "verdict": "ABOVE ITS NULL: the readout carries to fresh samples of questions the probe never saw"
+ },
+ "within_known": {
+  "value": 0.8373155305692199,
+  "null_lo": 0.4297259311314125,
+  "null_hi": 0.5748682361208712,
+  "p": 0.0,
+  "n_perm": 2000
+ },
+ "pooled": {
+  "value": 0.7527861783154122,
+  "null_lo": 0.6921010762870642,
+  "null_hi": 0.7125072550097751,
+  "p": 0.0,
+  "n_perm": 2000
+ }
+}

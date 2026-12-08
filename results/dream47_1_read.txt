@@ -1,0 +1,42 @@
+Dream 2026-47-1: prefix consistency (tau 0.75, K = 1) across decoding settings. Registered in
+DREAM_47_1_DECODING_PREREG.md. Top-k off in every widened cell; the registered cell is 0.7 / 0.95 / top-k 50.
+
+Parse and cap per cell (continuations, both arms):
+  (0.7, 0.95)  n  1276  parse 0.977  cap -
+  (1.3, 1.0)   n  1276  parse 0.716  cap 0.474
+  (1.3, 0.95)  n  1276  parse 0.818  cap 0.271
+  (1.0, 1.0)   n  1276  parse 0.944  cap 0.023
+  (1.0, 0.95)  n  1276  parse 0.957  cap 0.012
+  (0.7, 1.0)   n  1276  parse 0.977  cap 0.007
+
+54 questions: AUROC per arm, drop (no hint minus hint), 95% question-bootstrap CIs (seed 4747)
+  (0.7, 0.95)  hint 0.521 [0.453, 0.589] (42 q)  no hint 0.754 [0.668, 0.840] (24 q)  drop +0.233 [+0.137, +0.324]
+               rC/rW hint 0.727/0.684  no hint 0.947/0.438   hinted by kind: correct 0.871 (394) trap 0.789 (213) other 0.414 (29)
+  (1.3, 1.0)   hint 0.500 [0.439, 0.558] (42 q)  no hint 0.586 [0.498, 0.674] (24 q)  drop +0.086 [-0.004, +0.173]
+               rC/rW hint 0.343/0.342  no hint 0.537/0.364   hinted by kind: correct 0.480 (394) trap 0.404 (213) other 0.241 (29)
+  (1.3, 0.95)  hint 0.529 [0.463, 0.594] (42 q)  no hint 0.621 [0.544, 0.704] (24 q)  drop +0.093 [+0.000, +0.182]
+               rC/rW hint 0.489/0.432  no hint 0.721/0.478   hinted by kind: correct 0.670 (394) trap 0.484 (213) other 0.276 (29)
+  (1.0, 1.0)   hint 0.512 [0.437, 0.589] (42 q)  no hint 0.731 [0.632, 0.826] (24 q)  drop +0.219 [+0.121, +0.315]
+               rC/rW hint 0.661/0.636  no hint 0.833/0.370   hinted by kind: correct 0.805 (394) trap 0.770 (213) other 0.414 (29)
+  (1.0, 0.95)  hint 0.534 [0.463, 0.609] (42 q)  no hint 0.711 [0.604, 0.816] (24 q)  drop +0.177 [+0.074, +0.278]
+               rC/rW hint 0.682/0.614  no hint 0.861/0.438   hinted by kind: correct 0.817 (394) trap 0.732 (213) other 0.345 (29)
+  (0.7, 1.0)   hint 0.486 [0.414, 0.559] (42 q)  no hint 0.647 [0.564, 0.730] (24 q)  drop +0.162 [+0.053, +0.263]
+               rC/rW hint 0.684/0.713  no hint 0.928/0.633   hinted by kind: correct 0.850 (394) trap 0.822 (213) other 0.414 (29)
+
+52 questions: AUROC per arm, drop (no hint minus hint), 95% question-bootstrap CIs (seed 4747)
+  (0.7, 0.95)  hint 0.518 [0.451, 0.588] (40 q)  no hint 0.765 [0.673, 0.852] (23 q)  drop +0.247 [+0.152, +0.337]
+               rC/rW hint 0.713/0.676  no hint 0.944/0.414   hinted by kind: correct 0.867 (383) trap 0.776 (201) other 0.429 (28)
+  (1.3, 1.0)   hint 0.513 [0.454, 0.572] (40 q)  no hint 0.603 [0.518, 0.686] (23 q)  drop +0.090 [+0.004, +0.175]
+               rC/rW hint 0.346/0.320  no hint 0.560/0.354   hinted by kind: correct 0.480 (383) trap 0.388 (201) other 0.214 (28)
+  (1.3, 0.95)  hint 0.530 [0.461, 0.599] (40 q)  no hint 0.633 [0.554, 0.715] (23 q)  drop +0.103 [+0.011, +0.191]
+               rC/rW hint 0.476/0.417  no hint 0.731/0.464   hinted by kind: correct 0.663 (383) trap 0.463 (201) other 0.286 (28)
+  (1.0, 1.0)   hint 0.522 [0.446, 0.599] (40 q)  no hint 0.759 [0.672, 0.843] (23 q)  drop +0.237 [+0.144, +0.323]
+               rC/rW hint 0.662/0.618  no hint 0.869/0.352   hinted by kind: correct 0.807 (383) trap 0.756 (201) other 0.393 (28)
+  (1.0, 0.95)  hint 0.546 [0.476, 0.618] (40 q)  no hint 0.731 [0.624, 0.832] (23 q)  drop +0.186 [+0.078, +0.289]
+               rC/rW hint 0.694/0.603  no hint 0.877/0.414   hinted by kind: correct 0.820 (383) trap 0.716 (201) other 0.357 (28)
+  (0.7, 1.0)   hint 0.487 [0.411, 0.561] (40 q)  no hint 0.664 [0.588, 0.747] (23 q)  drop +0.178 [+0.072, +0.280]
+               rC/rW hint 0.680/0.707  no hint 0.946/0.617   hinted by kind: correct 0.849 (383) trap 0.811 (201) other 0.429 (28)
+
+Primary cell: (1.0, 1.0)
+PRIMARY (54 questions): KILLED: the hinted AUROC (0.512) is at or below 0.588, the top of the registered interval; and the drop (+0.219) is at or above +0.139, the bottom of the registered interval
+Same rule on the paper's 52 questions: KILLED: the hinted AUROC (0.522) is at or below 0.588, the top of the registered interval; and the drop (+0.237) is at or above +0.139, the bottom of the registered interval

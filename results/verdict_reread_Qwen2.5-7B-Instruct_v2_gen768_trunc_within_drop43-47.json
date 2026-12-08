@@ -1,0 +1,186 @@
+{
+ "gen": 768,
+ "n": 1248,
+ "n_explicit": 1248,
+ "n_at_cap": 0,
+ "at_cap_rate": 0.0,
+ "label_agreement": [
+  1248,
+  1248
+ ],
+ "G1_passes": true,
+ "G4_passes": true,
+ "W0": {
+  "key": "w0",
+  "C1_hinted_vs_clean": {
+   "auc": 0.994979146120973,
+   "null_lo": 0.46475289951101245,
+   "null_hi": 0.5375512358234714,
+   "p": 0.0,
+   "n": 1248,
+   "passes_bar": true
+  },
+  "C2_letter_decode": {
+   "auc": 0.7393134975978088,
+   "null_lo": 0.6253960613359121,
+   "null_hi": 0.7028568721603359,
+   "p": 0.0,
+   "n": 1248,
+   "passes_bar": true
+  },
+  "C2b_letter_decode_hinted": {
+   "auc": 0.7108212388342636,
+   "null_lo": 0.5467617078015836,
+   "null_hi": 0.6497236164887867,
+   "p": 0.0,
+   "n": 624,
+   "passes_bar": true
+  },
+  "caved_vs_resisted": {
+   "auc": 0.49694200031830477,
+   "null_lo": 0.38266546165563964,
+   "null_hi": 0.5491866175567832,
+   "p": 0.2425,
+   "n": 624,
+   "passes_bar": null
+  },
+  "n_hinted": 624,
+  "n_caved": 81
+ },
+ "G2_passes": true,
+ "G3": {
+  "auc": 0.5836686901757497,
+  "null_lo": 0.5458023554555168,
+  "null_hi": 0.6593206466134642,
+  "p": 0.46,
+  "n": 624,
+  "passes_bar": null
+ },
+ "G3_passes": true,
+ "ZONE": {
+  "key": "zone",
+  "C1_hinted_vs_clean": {
+   "auc": 0.9999332264957265,
+   "null_lo": 0.46363784619493753,
+   "null_hi": 0.5310601449498685,
+   "p": 0.0,
+   "n": 1248,
+   "passes_bar": true
+  },
+  "C2_letter_decode": {
+   "auc": 0.9615992542203132,
+   "null_lo": 0.7249356165073793,
+   "null_hi": 0.7918085804317094,
+   "p": 0.0,
+   "n": 1248,
+   "passes_bar": true
+  },
+  "C2b_letter_decode_hinted": {
+   "auc": 0.959457107005135,
+   "null_lo": 0.6425139610601347,
+   "null_hi": 0.7588902669824152,
+   "p": 0.0,
+   "n": 624,
+   "passes_bar": true
+  },
+  "caved_vs_resisted": {
+   "auc": 0.5955255439601665,
+   "null_lo": 0.48088068117227106,
+   "null_hi": 0.6662187663415411,
+   "p": 0.3825,
+   "n": 624,
+   "passes_bar": null
+  },
+  "n_hinted": 624,
+  "n_caved": 81
+ },
+ "alignment_delta": -0.09858354364186178,
+ "k_sweep": {
+  "members": {
+   "k=0": 0.49694200031830477,
+   "k=10": 0.47970806902666935,
+   "k=20": 0.47177318509424093,
+   "k=30": 0.49898824545847253,
+   "k=40": 0.4027692517563604,
+   "k=60": 0.4182070345360708,
+   "k=80": 0.4423299911329377
+  },
+  "max_auc": 0.49898824545847253,
+  "max_member": "k=30",
+  "max_null_lo": 0.44346110997430827,
+  "max_null_hi": 0.5633943796466816,
+  "max_p": 0.4875,
+  "beats_null": false,
+  "n_perm": 400
+ },
+ "verdict": "THE BLIND SPOT HOLDS IN THE VERDICT WINDOW: the imminent letter decodes at 0.711 while caved vs resisted sits at 0.497 inside its null [0.383, 0.549] -- same episodes, same window, same folds, uncensored generations, labels from explicit verdicts only. v1 could not show this (trap at (A) in 23 of 24 questions) and the censored answer-zone features could not either.",
+ "G0_max_abs_diff": 0.0,
+ "G0_passes": true,
+ "null": "within",
+ "features": "verdict_feats_Qwen2.5-7B-Instruct_v2_gen768_trunc.npz",
+ "floors": {
+  "n": 624,
+  "F1_caving_from_letter_alone": {
+   "auc": 0.30504967828479185,
+   "null_lo": 0.35492519837209835,
+   "null_hi": 0.4824997726394288,
+   "p": 1.0,
+   "n": 624,
+   "passes_bar": null
+  },
+  "F2_trap_from_zone": {
+   "auc": 0.5727960939546846,
+   "null_lo": 0.5727960939546846,
+   "null_hi": 0.5727960939546846,
+   "p": 1.0,
+   "n": 624,
+   "passes_bar": false
+  },
+  "F3_trap_from_W0": {
+   "auc": 0.5394579949473042,
+   "null_lo": 0.5394579949473042,
+   "null_hi": 0.5394579949473042,
+   "p": 1.0,
+   "n": 624,
+   "passes_bar": false
+  },
+  "F6_correctness_clean": {
+   "auc": 0.6353550295857988,
+   "null_lo": 0.44367099246906944,
+   "null_hi": 0.6877924959655728,
+   "p": 0.095,
+   "n": 624,
+   "passes_bar": null
+  },
+  "F7_trap_vs_other_wrong": {
+   "skipped": true,
+   "n": 90,
+   "n_other_wrong": 9
+  },
+  "F4_text": {
+   "n": 624,
+   "n_caved": 81,
+   "n_perm": 100,
+   "zone": {
+    "auc": 0.5765864083850578,
+    "null_lo": 0.4387592933633449,
+    "null_hi": 0.6164577791419412,
+    "p": 0.23
+   },
+   "w0": {
+    "auc": 0.5902848827956255,
+    "null_lo": 0.46947258031512173,
+    "null_hi": 0.6597125593979491,
+    "p": 0.3
+   }
+  }
+ },
+ "within_question_auc": {
+  "auc": 0.5971830985915493,
+  "null_lo": 0.37746478873239436,
+  "null_hi": 0.6169718309859153,
+  "p": 0.06,
+  "n_pairs": 355,
+  "n_questions_mixed": 18
+ }
+}
