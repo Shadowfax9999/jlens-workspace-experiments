@@ -15,6 +15,15 @@ instruction-tuned language models:
 
 The papers are not posted yet; this repository holds the experiments behind them.
 
+## Author and AI assistance
+
+Charlie Murray, independent researcher.
+
+The experiments were designed, coded and run with substantial help from Claude (Anthropic), used
+as a research assistant through Claude Code. Claude also classified some model outputs where a
+registration says so. Charlie chose the questions, reviewed the registrations and results, and is
+responsible for the claims.
+
 ## How the work is registered
 
 Almost every experiment has a `*_PREREG.md` file, committed **before** the data it describes. Each
