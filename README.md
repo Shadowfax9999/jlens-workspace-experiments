@@ -19,10 +19,9 @@ The papers are not posted yet; this repository holds the experiments behind them
 
 Charlie Murray, independent researcher.
 
-The experiments were designed, coded and run with substantial help from Claude (Anthropic), used
-as a research assistant through Claude Code. Claude also classified some model outputs where a
-registration says so. Charlie chose the questions, reviewed the registrations and results, and is
-responsible for the claims.
+The experiments were designed, coded and run with assistance from Claude (Anthropic), used as a
+research assistant through Claude Code. Claude also classified some model outputs where a
+registration says so. Everything was reviewed by a person and all questions written by a person.
 
 ## How the work is registered
 
